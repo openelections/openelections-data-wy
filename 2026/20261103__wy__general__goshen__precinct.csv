@@ -1,0 +1,813 @@
+county,precinct,office,district,party,candidate,votes
+Goshen,01-1,U.S. Senate,,REP,Harriet Hageman,54
+Goshen,01-1,U.S. Senate,,DEM,James Byrd,2
+Goshen,01-1,U.S. Senate,,,Write-ins,0
+Goshen,01-1,U.S. Senate,,,Over Votes,0
+Goshen,01-1,U.S. Senate,,,Under Votes,0
+Goshen,01-1,U.S. House,,REP,Chuck Gray,50
+Goshen,01-1,U.S. House,,DEM,Lisa Kinney,2
+Goshen,01-1,U.S. House,,LIB,Shawn Johnson,3
+Goshen,01-1,U.S. House,,CTRY,Jeffrey Haggit,0
+Goshen,01-1,U.S. House,,,Write-ins,0
+Goshen,01-1,U.S. House,,,Over Votes,0
+Goshen,01-1,U.S. House,,,Under Votes,1
+Goshen,01-1,Governor,,REP,Eric Barlow,43
+Goshen,01-1,Governor,,DEM,Kenneth R. Casner,2
+Goshen,01-1,Governor,,CTRY,Rebecca Bextel,6
+Goshen,01-1,Governor,,,Write-ins,1
+Goshen,01-1,Governor,,,Over Votes,0
+Goshen,01-1,Governor,,,Under Votes,4
+Goshen,01-1,Secretary of State,,REP,Robert Short,48
+Goshen,01-1,Secretary of State,,DEM,Bryan McCarty,2
+Goshen,01-1,Secretary of State,,CTRY,Tamara Trujillo,5
+Goshen,01-1,Secretary of State,,,Write-ins,0
+Goshen,01-1,Secretary of State,,,Over Votes,0
+Goshen,01-1,Secretary of State,,,Under Votes,1
+Goshen,01-1,State Auditor,,REP,Kristi Racines,55
+Goshen,01-1,State Auditor,,,Write-ins,0
+Goshen,01-1,State Auditor,,,Over Votes,0
+Goshen,01-1,State Auditor,,,Under Votes,1
+Goshen,01-1,State Treasurer,,REP,Curt Meier,52
+Goshen,01-1,State Treasurer,,,Write-ins,0
+Goshen,01-1,State Treasurer,,,Over Votes,0
+Goshen,01-1,State Treasurer,,,Under Votes,4
+Goshen,01-1,Superintendent of Public Instruction,,REP,Steve Harshman,52
+Goshen,01-1,Superintendent of Public Instruction,,DEM,Ana Cordova,2
+Goshen,01-1,Superintendent of Public Instruction,,,Write-ins,0
+Goshen,01-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,01-1,Superintendent of Public Instruction,,,Under Votes,2
+Goshen,01-1,State Senate,3,REP,Cheri E Steinmetz,48
+Goshen,01-1,State Senate,3,,Write-ins,4
+Goshen,01-1,State Senate,3,,Over Votes,0
+Goshen,01-1,State Senate,3,,Under Votes,4
+Goshen,01-1,State House,2,REP,JD Williams,51
+Goshen,01-1,State House,2,,Write-ins,0
+Goshen,01-1,State House,2,,Over Votes,0
+Goshen,01-1,State House,2,,Under Votes,5
+Goshen,01-1,Ballots Cast,,,Ballots Cast,56
+Goshen,01-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,01-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,9
+Goshen,01-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,01-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,10
+Goshen,01-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,01-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,10
+Goshen,01-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,01-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,2
+Goshen,01-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,01-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,9
+Goshen,01-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,01-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,10
+Goshen,02-1,U.S. Senate,,REP,Harriet Hageman,73
+Goshen,02-1,U.S. Senate,,DEM,James Byrd,11
+Goshen,02-1,U.S. Senate,,,Write-ins,0
+Goshen,02-1,U.S. Senate,,,Over Votes,0
+Goshen,02-1,U.S. Senate,,,Under Votes,0
+Goshen,02-1,U.S. House,,REP,Chuck Gray,65
+Goshen,02-1,U.S. House,,DEM,Lisa Kinney,10
+Goshen,02-1,U.S. House,,LIB,Shawn Johnson,2
+Goshen,02-1,U.S. House,,CTRY,Jeffrey Haggit,5
+Goshen,02-1,U.S. House,,,Write-ins,0
+Goshen,02-1,U.S. House,,,Over Votes,0
+Goshen,02-1,U.S. House,,,Under Votes,2
+Goshen,02-1,Governor,,REP,Eric Barlow,56
+Goshen,02-1,Governor,,DEM,Kenneth R. Casner,3
+Goshen,02-1,Governor,,CTRY,Rebecca Bextel,21
+Goshen,02-1,Governor,,,Write-ins,1
+Goshen,02-1,Governor,,,Over Votes,0
+Goshen,02-1,Governor,,,Under Votes,3
+Goshen,02-1,Secretary of State,,REP,Robert Short,59
+Goshen,02-1,Secretary of State,,DEM,Bryan McCarty,8
+Goshen,02-1,Secretary of State,,CTRY,Tamara Trujillo,15
+Goshen,02-1,Secretary of State,,,Write-ins,0
+Goshen,02-1,Secretary of State,,,Over Votes,0
+Goshen,02-1,Secretary of State,,,Under Votes,2
+Goshen,02-1,State Auditor,,REP,Kristi Racines,67
+Goshen,02-1,State Auditor,,,Write-ins,0
+Goshen,02-1,State Auditor,,,Over Votes,0
+Goshen,02-1,State Auditor,,,Under Votes,17
+Goshen,02-1,State Treasurer,,REP,Curt Meier,69
+Goshen,02-1,State Treasurer,,,Write-ins,0
+Goshen,02-1,State Treasurer,,,Over Votes,0
+Goshen,02-1,State Treasurer,,,Under Votes,15
+Goshen,02-1,Superintendent of Public Instruction,,REP,Steve Harshman,67
+Goshen,02-1,Superintendent of Public Instruction,,DEM,Ana Cordova,10
+Goshen,02-1,Superintendent of Public Instruction,,,Write-ins,0
+Goshen,02-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,02-1,Superintendent of Public Instruction,,,Under Votes,7
+Goshen,02-1,State Senate,3,REP,Cheri E Steinmetz,71
+Goshen,02-1,State Senate,3,,Write-ins,0
+Goshen,02-1,State Senate,3,,Over Votes,0
+Goshen,02-1,State Senate,3,,Under Votes,13
+Goshen,02-1,State House,2,REP,JD Williams,60
+Goshen,02-1,State House,2,,Write-ins,2
+Goshen,02-1,State House,2,,Over Votes,0
+Goshen,02-1,State House,2,,Under Votes,22
+Goshen,02-1,Ballots Cast,,,Ballots Cast,84
+Goshen,02-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,02-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,17
+Goshen,02-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,02-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,19
+Goshen,02-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,02-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,20
+Goshen,02-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,02-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,3
+Goshen,02-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,02-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,13
+Goshen,02-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,02-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,17
+Goshen,07-1,U.S. Senate,,REP,Harriet Hageman,1210
+Goshen,07-1,U.S. Senate,,DEM,James Byrd,520
+Goshen,07-1,U.S. Senate,,,Write-ins,9
+Goshen,07-1,U.S. Senate,,,Over Votes,2
+Goshen,07-1,U.S. Senate,,,Under Votes,23
+Goshen,07-1,U.S. House,,REP,Chuck Gray,1003
+Goshen,07-1,U.S. House,,DEM,Lisa Kinney,503
+Goshen,07-1,U.S. House,,LIB,Shawn Johnson,105
+Goshen,07-1,U.S. House,,CTRY,Jeffrey Haggit,80
+Goshen,07-1,U.S. House,,,Write-ins,6
+Goshen,07-1,U.S. House,,,Over Votes,9
+Goshen,07-1,U.S. House,,,Under Votes,58
+Goshen,07-1,Governor,,REP,Eric Barlow,1197
+Goshen,07-1,Governor,,DEM,Kenneth R. Casner,231
+Goshen,07-1,Governor,,CTRY,Rebecca Bextel,311
+Goshen,07-1,Governor,,,Write-ins,8
+Goshen,07-1,Governor,,,Over Votes,1
+Goshen,07-1,Governor,,,Under Votes,16
+Goshen,07-1,Secretary of State,,REP,Robert Short,1214
+Goshen,07-1,Secretary of State,,DEM,Bryan McCarty,348
+Goshen,07-1,Secretary of State,,CTRY,Tamara Trujillo,151
+Goshen,07-1,Secretary of State,,,Write-ins,2
+Goshen,07-1,Secretary of State,,,Over Votes,1
+Goshen,07-1,Secretary of State,,,Under Votes,48
+Goshen,07-1,State Auditor,,REP,Kristi Racines,1533
+Goshen,07-1,State Auditor,,,Write-ins,18
+Goshen,07-1,State Auditor,,,Over Votes,0
+Goshen,07-1,State Auditor,,,Under Votes,213
+Goshen,07-1,State Treasurer,,REP,Curt Meier,1552
+Goshen,07-1,State Treasurer,,,Write-ins,29
+Goshen,07-1,State Treasurer,,,Over Votes,0
+Goshen,07-1,State Treasurer,,,Under Votes,183
+Goshen,07-1,Superintendent of Public Instruction,,REP,Steve Harshman,1322
+Goshen,07-1,Superintendent of Public Instruction,,DEM,Ana Cordova,373
+Goshen,07-1,Superintendent of Public Instruction,,,Write-ins,6
+Goshen,07-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,07-1,Superintendent of Public Instruction,,,Under Votes,63
+Goshen,07-1,State Senate,3,REP,Cheri E Steinmetz,1394
+Goshen,07-1,State Senate,3,,Write-ins,56
+Goshen,07-1,State Senate,3,,Over Votes,0
+Goshen,07-1,State Senate,3,,Under Votes,314
+Goshen,07-1,State House,5,REP,Joe Speckner,1566
+Goshen,07-1,State House,5,,Write-ins,20
+Goshen,07-1,State House,5,,Over Votes,2
+Goshen,07-1,State House,5,,Under Votes,176
+Goshen,07-1,Ballots Cast,,,Ballots Cast,1764
+Goshen,07-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,07-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,205
+Goshen,07-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,07-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,212
+Goshen,07-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,2
+Goshen,07-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,187
+Goshen,07-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,3
+Goshen,07-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,53
+Goshen,07-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,07-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,189
+Goshen,07-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Goshen,07-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,195
+Goshen,07-2,U.S. Senate,,REP,Harriet Hageman,589
+Goshen,07-2,U.S. Senate,,DEM,James Byrd,129
+Goshen,07-2,U.S. Senate,,,Write-ins,3
+Goshen,07-2,U.S. Senate,,,Over Votes,0
+Goshen,07-2,U.S. Senate,,,Under Votes,7
+Goshen,07-2,U.S. House,,REP,Chuck Gray,472
+Goshen,07-2,U.S. House,,DEM,Lisa Kinney,124
+Goshen,07-2,U.S. House,,LIB,Shawn Johnson,54
+Goshen,07-2,U.S. House,,CTRY,Jeffrey Haggit,43
+Goshen,07-2,U.S. House,,,Write-ins,2
+Goshen,07-2,U.S. House,,,Over Votes,7
+Goshen,07-2,U.S. House,,,Under Votes,26
+Goshen,07-2,Governor,,REP,Eric Barlow,487
+Goshen,07-2,Governor,,DEM,Kenneth R. Casner,42
+Goshen,07-2,Governor,,CTRY,Rebecca Bextel,176
+Goshen,07-2,Governor,,,Write-ins,7
+Goshen,07-2,Governor,,,Over Votes,0
+Goshen,07-2,Governor,,,Under Votes,16
+Goshen,07-2,Secretary of State,,REP,Robert Short,572
+Goshen,07-2,Secretary of State,,DEM,Bryan McCarty,66
+Goshen,07-2,Secretary of State,,CTRY,Tamara Trujillo,71
+Goshen,07-2,Secretary of State,,,Write-ins,1
+Goshen,07-2,Secretary of State,,,Over Votes,0
+Goshen,07-2,Secretary of State,,,Under Votes,18
+Goshen,07-2,State Auditor,,REP,Kristi Racines,665
+Goshen,07-2,State Auditor,,,Write-ins,2
+Goshen,07-2,State Auditor,,,Over Votes,0
+Goshen,07-2,State Auditor,,,Under Votes,61
+Goshen,07-2,State Treasurer,,REP,Curt Meier,664
+Goshen,07-2,State Treasurer,,,Write-ins,17
+Goshen,07-2,State Treasurer,,,Over Votes,0
+Goshen,07-2,State Treasurer,,,Under Votes,47
+Goshen,07-2,Superintendent of Public Instruction,,REP,Steve Harshman,625
+Goshen,07-2,Superintendent of Public Instruction,,DEM,Ana Cordova,73
+Goshen,07-2,Superintendent of Public Instruction,,,Write-ins,5
+Goshen,07-2,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,07-2,Superintendent of Public Instruction,,,Under Votes,25
+Goshen,07-2,State Senate,3,REP,Cheri E Steinmetz,618
+Goshen,07-2,State Senate,3,,Write-ins,24
+Goshen,07-2,State Senate,3,,Over Votes,0
+Goshen,07-2,State Senate,3,,Under Votes,86
+Goshen,07-2,State House,2,REP,JD Williams,633
+Goshen,07-2,State House,2,,Write-ins,20
+Goshen,07-2,State House,2,,Over Votes,0
+Goshen,07-2,State House,2,,Under Votes,75
+Goshen,07-2,Ballots Cast,,,Ballots Cast,728
+Goshen,07-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,07-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,115
+Goshen,07-2,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,07-2,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,117
+Goshen,07-2,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,07-2,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,104
+Goshen,07-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Goshen,07-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,22
+Goshen,07-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,07-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,106
+Goshen,07-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,07-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,108
+Goshen,07-3,U.S. Senate,,REP,Harriet Hageman,372
+Goshen,07-3,U.S. Senate,,DEM,James Byrd,129
+Goshen,07-3,U.S. Senate,,,Write-ins,2
+Goshen,07-3,U.S. Senate,,,Over Votes,0
+Goshen,07-3,U.S. Senate,,,Under Votes,6
+Goshen,07-3,U.S. House,,REP,Chuck Gray,308
+Goshen,07-3,U.S. House,,DEM,Lisa Kinney,134
+Goshen,07-3,U.S. House,,LIB,Shawn Johnson,33
+Goshen,07-3,U.S. House,,CTRY,Jeffrey Haggit,20
+Goshen,07-3,U.S. House,,,Write-ins,2
+Goshen,07-3,U.S. House,,,Over Votes,0
+Goshen,07-3,U.S. House,,,Under Votes,12
+Goshen,07-3,Governor,,REP,Eric Barlow,347
+Goshen,07-3,Governor,,DEM,Kenneth R. Casner,61
+Goshen,07-3,Governor,,CTRY,Rebecca Bextel,90
+Goshen,07-3,Governor,,,Write-ins,3
+Goshen,07-3,Governor,,,Over Votes,0
+Goshen,07-3,Governor,,,Under Votes,8
+Goshen,07-3,Secretary of State,,REP,Robert Short,360
+Goshen,07-3,Secretary of State,,DEM,Bryan McCarty,84
+Goshen,07-3,Secretary of State,,CTRY,Tamara Trujillo,50
+Goshen,07-3,Secretary of State,,,Write-ins,1
+Goshen,07-3,Secretary of State,,,Over Votes,0
+Goshen,07-3,Secretary of State,,,Under Votes,14
+Goshen,07-3,State Auditor,,REP,Kristi Racines,451
+Goshen,07-3,State Auditor,,,Write-ins,2
+Goshen,07-3,State Auditor,,,Over Votes,0
+Goshen,07-3,State Auditor,,,Under Votes,56
+Goshen,07-3,State Treasurer,,REP,Curt Meier,441
+Goshen,07-3,State Treasurer,,,Write-ins,17
+Goshen,07-3,State Treasurer,,,Over Votes,0
+Goshen,07-3,State Treasurer,,,Under Votes,51
+Goshen,07-3,Superintendent of Public Instruction,,REP,Steve Harshman,391
+Goshen,07-3,Superintendent of Public Instruction,,DEM,Ana Cordova,98
+Goshen,07-3,Superintendent of Public Instruction,,,Write-ins,4
+Goshen,07-3,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,07-3,Superintendent of Public Instruction,,,Under Votes,16
+Goshen,07-3,State Senate,3,REP,Cheri E Steinmetz,396
+Goshen,07-3,State Senate,3,,Write-ins,23
+Goshen,07-3,State Senate,3,,Over Votes,0
+Goshen,07-3,State Senate,3,,Under Votes,90
+Goshen,07-3,State House,5,REP,Joe Speckner,457
+Goshen,07-3,State House,5,,Write-ins,6
+Goshen,07-3,State House,5,,Over Votes,0
+Goshen,07-3,State House,5,,Under Votes,46
+Goshen,07-3,Ballots Cast,,,Ballots Cast,509
+Goshen,07-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,07-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,53
+Goshen,07-3,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,07-3,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,57
+Goshen,07-3,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,07-3,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,54
+Goshen,07-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,07-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,7
+Goshen,07-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,07-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,46
+Goshen,07-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,07-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,48
+Goshen,08-1,U.S. Senate,,REP,Harriet Hageman,240
+Goshen,08-1,U.S. Senate,,DEM,James Byrd,53
+Goshen,08-1,U.S. Senate,,,Write-ins,2
+Goshen,08-1,U.S. Senate,,,Over Votes,0
+Goshen,08-1,U.S. Senate,,,Under Votes,3
+Goshen,08-1,U.S. House,,REP,Chuck Gray,195
+Goshen,08-1,U.S. House,,DEM,Lisa Kinney,56
+Goshen,08-1,U.S. House,,LIB,Shawn Johnson,25
+Goshen,08-1,U.S. House,,CTRY,Jeffrey Haggit,11
+Goshen,08-1,U.S. House,,,Write-ins,0
+Goshen,08-1,U.S. House,,,Over Votes,0
+Goshen,08-1,U.S. House,,,Under Votes,11
+Goshen,08-1,Governor,,REP,Eric Barlow,229
+Goshen,08-1,Governor,,DEM,Kenneth R. Casner,20
+Goshen,08-1,Governor,,CTRY,Rebecca Bextel,45
+Goshen,08-1,Governor,,,Write-ins,2
+Goshen,08-1,Governor,,,Over Votes,0
+Goshen,08-1,Governor,,,Under Votes,2
+Goshen,08-1,Secretary of State,,REP,Robert Short,246
+Goshen,08-1,Secretary of State,,DEM,Bryan McCarty,29
+Goshen,08-1,Secretary of State,,CTRY,Tamara Trujillo,15
+Goshen,08-1,Secretary of State,,,Write-ins,0
+Goshen,08-1,Secretary of State,,,Over Votes,0
+Goshen,08-1,Secretary of State,,,Under Votes,8
+Goshen,08-1,State Auditor,,REP,Kristi Racines,274
+Goshen,08-1,State Auditor,,,Write-ins,1
+Goshen,08-1,State Auditor,,,Over Votes,0
+Goshen,08-1,State Auditor,,,Under Votes,23
+Goshen,08-1,State Treasurer,,REP,Curt Meier,280
+Goshen,08-1,State Treasurer,,,Write-ins,3
+Goshen,08-1,State Treasurer,,,Over Votes,0
+Goshen,08-1,State Treasurer,,,Under Votes,15
+Goshen,08-1,Superintendent of Public Instruction,,REP,Steve Harshman,256
+Goshen,08-1,Superintendent of Public Instruction,,DEM,Ana Cordova,28
+Goshen,08-1,Superintendent of Public Instruction,,,Write-ins,2
+Goshen,08-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,08-1,Superintendent of Public Instruction,,,Under Votes,12
+Goshen,08-1,State Senate,3,REP,Cheri E Steinmetz,248
+Goshen,08-1,State Senate,3,,Write-ins,14
+Goshen,08-1,State Senate,3,,Over Votes,0
+Goshen,08-1,State Senate,3,,Under Votes,36
+Goshen,08-1,State House,5,REP,Joe Speckner,281
+Goshen,08-1,State House,5,,Write-ins,5
+Goshen,08-1,State House,5,,Over Votes,0
+Goshen,08-1,State House,5,,Under Votes,12
+Goshen,08-1,Ballots Cast,,,Ballots Cast,298
+Goshen,08-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,08-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,41
+Goshen,08-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,08-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,40
+Goshen,08-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,08-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,38
+Goshen,08-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,08-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,3
+Goshen,08-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,08-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,34
+Goshen,08-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,08-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,38
+Goshen,08-2,U.S. Senate,,REP,Harriet Hageman,100
+Goshen,08-2,U.S. Senate,,DEM,James Byrd,15
+Goshen,08-2,U.S. Senate,,,Write-ins,3
+Goshen,08-2,U.S. Senate,,,Over Votes,0
+Goshen,08-2,U.S. Senate,,,Under Votes,1
+Goshen,08-2,U.S. House,,REP,Chuck Gray,85
+Goshen,08-2,U.S. House,,DEM,Lisa Kinney,15
+Goshen,08-2,U.S. House,,LIB,Shawn Johnson,7
+Goshen,08-2,U.S. House,,CTRY,Jeffrey Haggit,10
+Goshen,08-2,U.S. House,,,Write-ins,2
+Goshen,08-2,U.S. House,,,Over Votes,0
+Goshen,08-2,U.S. House,,,Under Votes,0
+Goshen,08-2,Governor,,REP,Eric Barlow,66
+Goshen,08-2,Governor,,DEM,Kenneth R. Casner,5
+Goshen,08-2,Governor,,CTRY,Rebecca Bextel,48
+Goshen,08-2,Governor,,,Write-ins,0
+Goshen,08-2,Governor,,,Over Votes,0
+Goshen,08-2,Governor,,,Under Votes,0
+Goshen,08-2,Secretary of State,,REP,Robert Short,83
+Goshen,08-2,Secretary of State,,DEM,Bryan McCarty,10
+Goshen,08-2,Secretary of State,,CTRY,Tamara Trujillo,26
+Goshen,08-2,Secretary of State,,,Write-ins,0
+Goshen,08-2,Secretary of State,,,Over Votes,0
+Goshen,08-2,Secretary of State,,,Under Votes,0
+Goshen,08-2,State Auditor,,REP,Kristi Racines,109
+Goshen,08-2,State Auditor,,,Write-ins,0
+Goshen,08-2,State Auditor,,,Over Votes,0
+Goshen,08-2,State Auditor,,,Under Votes,10
+Goshen,08-2,State Treasurer,,REP,Curt Meier,104
+Goshen,08-2,State Treasurer,,,Write-ins,5
+Goshen,08-2,State Treasurer,,,Over Votes,0
+Goshen,08-2,State Treasurer,,,Under Votes,10
+Goshen,08-2,Superintendent of Public Instruction,,REP,Steve Harshman,105
+Goshen,08-2,Superintendent of Public Instruction,,DEM,Ana Cordova,9
+Goshen,08-2,Superintendent of Public Instruction,,,Write-ins,3
+Goshen,08-2,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,08-2,Superintendent of Public Instruction,,,Under Votes,2
+Goshen,08-2,State Senate,3,REP,Cheri E Steinmetz,99
+Goshen,08-2,State Senate,3,,Write-ins,4
+Goshen,08-2,State Senate,3,,Over Votes,0
+Goshen,08-2,State Senate,3,,Under Votes,16
+Goshen,08-2,State House,2,REP,JD Williams,95
+Goshen,08-2,State House,2,,Write-ins,8
+Goshen,08-2,State House,2,,Over Votes,0
+Goshen,08-2,State House,2,,Under Votes,16
+Goshen,08-2,Ballots Cast,,,Ballots Cast,119
+Goshen,08-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,08-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,9
+Goshen,08-2,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,08-2,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,10
+Goshen,08-2,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,08-2,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,9
+Goshen,08-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,08-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,0
+Goshen,08-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,08-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,8
+Goshen,08-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,08-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,9
+Goshen,09-1,U.S. Senate,,REP,Harriet Hageman,193
+Goshen,09-1,U.S. Senate,,DEM,James Byrd,26
+Goshen,09-1,U.S. Senate,,,Write-ins,3
+Goshen,09-1,U.S. Senate,,,Over Votes,0
+Goshen,09-1,U.S. Senate,,,Under Votes,1
+Goshen,09-1,U.S. House,,REP,Chuck Gray,163
+Goshen,09-1,U.S. House,,DEM,Lisa Kinney,32
+Goshen,09-1,U.S. House,,LIB,Shawn Johnson,6
+Goshen,09-1,U.S. House,,CTRY,Jeffrey Haggit,16
+Goshen,09-1,U.S. House,,,Write-ins,1
+Goshen,09-1,U.S. House,,,Over Votes,0
+Goshen,09-1,U.S. House,,,Under Votes,5
+Goshen,09-1,Governor,,REP,Eric Barlow,128
+Goshen,09-1,Governor,,DEM,Kenneth R. Casner,16
+Goshen,09-1,Governor,,CTRY,Rebecca Bextel,65
+Goshen,09-1,Governor,,,Write-ins,5
+Goshen,09-1,Governor,,,Over Votes,0
+Goshen,09-1,Governor,,,Under Votes,9
+Goshen,09-1,Secretary of State,,REP,Robert Short,154
+Goshen,09-1,Secretary of State,,DEM,Bryan McCarty,24
+Goshen,09-1,Secretary of State,,CTRY,Tamara Trujillo,34
+Goshen,09-1,Secretary of State,,,Write-ins,0
+Goshen,09-1,Secretary of State,,,Over Votes,0
+Goshen,09-1,Secretary of State,,,Under Votes,11
+Goshen,09-1,State Auditor,,REP,Kristi Racines,198
+Goshen,09-1,State Auditor,,,Write-ins,2
+Goshen,09-1,State Auditor,,,Over Votes,0
+Goshen,09-1,State Auditor,,,Under Votes,23
+Goshen,09-1,State Treasurer,,REP,Curt Meier,195
+Goshen,09-1,State Treasurer,,,Write-ins,7
+Goshen,09-1,State Treasurer,,,Over Votes,0
+Goshen,09-1,State Treasurer,,,Under Votes,21
+Goshen,09-1,Superintendent of Public Instruction,,REP,Steve Harshman,178
+Goshen,09-1,Superintendent of Public Instruction,,DEM,Ana Cordova,30
+Goshen,09-1,Superintendent of Public Instruction,,,Write-ins,4
+Goshen,09-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,09-1,Superintendent of Public Instruction,,,Under Votes,11
+Goshen,09-1,State Senate,3,REP,Cheri E Steinmetz,197
+Goshen,09-1,State Senate,3,,Write-ins,5
+Goshen,09-1,State Senate,3,,Over Votes,0
+Goshen,09-1,State Senate,3,,Under Votes,21
+Goshen,09-1,State House,5,REP,Joe Speckner,200
+Goshen,09-1,State House,5,,Write-ins,2
+Goshen,09-1,State House,5,,Over Votes,0
+Goshen,09-1,State House,5,,Under Votes,21
+Goshen,09-1,Ballots Cast,,,Ballots Cast,223
+Goshen,09-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,09-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,34
+Goshen,09-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,09-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,32
+Goshen,09-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,09-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,30
+Goshen,09-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,09-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,5
+Goshen,09-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,09-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,30
+Goshen,09-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,09-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,33
+Goshen,13-1,U.S. Senate,,REP,Harriet Hageman,89
+Goshen,13-1,U.S. Senate,,DEM,James Byrd,14
+Goshen,13-1,U.S. Senate,,,Write-ins,0
+Goshen,13-1,U.S. Senate,,,Over Votes,0
+Goshen,13-1,U.S. Senate,,,Under Votes,0
+Goshen,13-1,U.S. House,,REP,Chuck Gray,69
+Goshen,13-1,U.S. House,,DEM,Lisa Kinney,13
+Goshen,13-1,U.S. House,,LIB,Shawn Johnson,7
+Goshen,13-1,U.S. House,,CTRY,Jeffrey Haggit,8
+Goshen,13-1,U.S. House,,,Write-ins,1
+Goshen,13-1,U.S. House,,,Over Votes,0
+Goshen,13-1,U.S. House,,,Under Votes,5
+Goshen,13-1,Governor,,REP,Eric Barlow,71
+Goshen,13-1,Governor,,DEM,Kenneth R. Casner,8
+Goshen,13-1,Governor,,CTRY,Rebecca Bextel,22
+Goshen,13-1,Governor,,,Write-ins,0
+Goshen,13-1,Governor,,,Over Votes,0
+Goshen,13-1,Governor,,,Under Votes,2
+Goshen,13-1,Secretary of State,,REP,Robert Short,82
+Goshen,13-1,Secretary of State,,DEM,Bryan McCarty,11
+Goshen,13-1,Secretary of State,,CTRY,Tamara Trujillo,8
+Goshen,13-1,Secretary of State,,,Write-ins,0
+Goshen,13-1,Secretary of State,,,Over Votes,0
+Goshen,13-1,Secretary of State,,,Under Votes,2
+Goshen,13-1,State Auditor,,REP,Kristi Racines,92
+Goshen,13-1,State Auditor,,,Write-ins,0
+Goshen,13-1,State Auditor,,,Over Votes,0
+Goshen,13-1,State Auditor,,,Under Votes,11
+Goshen,13-1,State Treasurer,,REP,Curt Meier,93
+Goshen,13-1,State Treasurer,,,Write-ins,2
+Goshen,13-1,State Treasurer,,,Over Votes,0
+Goshen,13-1,State Treasurer,,,Under Votes,8
+Goshen,13-1,Superintendent of Public Instruction,,REP,Steve Harshman,87
+Goshen,13-1,Superintendent of Public Instruction,,DEM,Ana Cordova,14
+Goshen,13-1,Superintendent of Public Instruction,,,Write-ins,0
+Goshen,13-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,13-1,Superintendent of Public Instruction,,,Under Votes,2
+Goshen,13-1,State Senate,3,REP,Cheri E Steinmetz,89
+Goshen,13-1,State Senate,3,,Write-ins,3
+Goshen,13-1,State Senate,3,,Over Votes,0
+Goshen,13-1,State Senate,3,,Under Votes,11
+Goshen,13-1,State House,5,REP,Joe Speckner,94
+Goshen,13-1,State House,5,,Write-ins,0
+Goshen,13-1,State House,5,,Over Votes,0
+Goshen,13-1,State House,5,,Under Votes,9
+Goshen,13-1,Ballots Cast,,,Ballots Cast,103
+Goshen,13-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,13-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,9
+Goshen,13-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,13-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,10
+Goshen,13-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,13-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,10
+Goshen,13-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,13-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,1
+Goshen,13-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,13-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,7
+Goshen,13-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,13-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,9
+Goshen,15-1,U.S. Senate,,REP,Harriet Hageman,168
+Goshen,15-1,U.S. Senate,,DEM,James Byrd,35
+Goshen,15-1,U.S. Senate,,,Write-ins,0
+Goshen,15-1,U.S. Senate,,,Over Votes,0
+Goshen,15-1,U.S. Senate,,,Under Votes,4
+Goshen,15-1,U.S. House,,REP,Chuck Gray,143
+Goshen,15-1,U.S. House,,DEM,Lisa Kinney,37
+Goshen,15-1,U.S. House,,LIB,Shawn Johnson,9
+Goshen,15-1,U.S. House,,CTRY,Jeffrey Haggit,10
+Goshen,15-1,U.S. House,,,Write-ins,0
+Goshen,15-1,U.S. House,,,Over Votes,1
+Goshen,15-1,U.S. House,,,Under Votes,7
+Goshen,15-1,Governor,,REP,Eric Barlow,129
+Goshen,15-1,Governor,,DEM,Kenneth R. Casner,12
+Goshen,15-1,Governor,,CTRY,Rebecca Bextel,60
+Goshen,15-1,Governor,,,Write-ins,2
+Goshen,15-1,Governor,,,Over Votes,0
+Goshen,15-1,Governor,,,Under Votes,4
+Goshen,15-1,Secretary of State,,REP,Robert Short,163
+Goshen,15-1,Secretary of State,,DEM,Bryan McCarty,17
+Goshen,15-1,Secretary of State,,CTRY,Tamara Trujillo,20
+Goshen,15-1,Secretary of State,,,Write-ins,1
+Goshen,15-1,Secretary of State,,,Over Votes,0
+Goshen,15-1,Secretary of State,,,Under Votes,6
+Goshen,15-1,State Auditor,,REP,Kristi Racines,182
+Goshen,15-1,State Auditor,,,Write-ins,0
+Goshen,15-1,State Auditor,,,Over Votes,0
+Goshen,15-1,State Auditor,,,Under Votes,25
+Goshen,15-1,State Treasurer,,REP,Curt Meier,180
+Goshen,15-1,State Treasurer,,,Write-ins,4
+Goshen,15-1,State Treasurer,,,Over Votes,0
+Goshen,15-1,State Treasurer,,,Under Votes,23
+Goshen,15-1,Superintendent of Public Instruction,,REP,Steve Harshman,178
+Goshen,15-1,Superintendent of Public Instruction,,DEM,Ana Cordova,21
+Goshen,15-1,Superintendent of Public Instruction,,,Write-ins,1
+Goshen,15-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,15-1,Superintendent of Public Instruction,,,Under Votes,7
+Goshen,15-1,State Senate,3,REP,Cheri E Steinmetz,178
+Goshen,15-1,State Senate,3,,Write-ins,4
+Goshen,15-1,State Senate,3,,Over Votes,0
+Goshen,15-1,State Senate,3,,Under Votes,25
+Goshen,15-1,State House,5,REP,Joe Speckner,188
+Goshen,15-1,State House,5,,Write-ins,3
+Goshen,15-1,State House,5,,Over Votes,0
+Goshen,15-1,State House,5,,Under Votes,16
+Goshen,15-1,Ballots Cast,,,Ballots Cast,207
+Goshen,15-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,15-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,28
+Goshen,15-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,15-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,29
+Goshen,15-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,15-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,26
+Goshen,15-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,15-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Goshen,15-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,15-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,24
+Goshen,15-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,15-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,25
+Goshen,16-1,U.S. Senate,,REP,Harriet Hageman,161
+Goshen,16-1,U.S. Senate,,DEM,James Byrd,12
+Goshen,16-1,U.S. Senate,,,Write-ins,0
+Goshen,16-1,U.S. Senate,,,Over Votes,0
+Goshen,16-1,U.S. Senate,,,Under Votes,0
+Goshen,16-1,U.S. House,,REP,Chuck Gray,133
+Goshen,16-1,U.S. House,,DEM,Lisa Kinney,12
+Goshen,16-1,U.S. House,,LIB,Shawn Johnson,9
+Goshen,16-1,U.S. House,,CTRY,Jeffrey Haggit,11
+Goshen,16-1,U.S. House,,,Write-ins,0
+Goshen,16-1,U.S. House,,,Over Votes,1
+Goshen,16-1,U.S. House,,,Under Votes,7
+Goshen,16-1,Governor,,REP,Eric Barlow,130
+Goshen,16-1,Governor,,DEM,Kenneth R. Casner,2
+Goshen,16-1,Governor,,CTRY,Rebecca Bextel,37
+Goshen,16-1,Governor,,,Write-ins,1
+Goshen,16-1,Governor,,,Over Votes,0
+Goshen,16-1,Governor,,,Under Votes,3
+Goshen,16-1,Secretary of State,,REP,Robert Short,147
+Goshen,16-1,Secretary of State,,DEM,Bryan McCarty,5
+Goshen,16-1,Secretary of State,,CTRY,Tamara Trujillo,16
+Goshen,16-1,Secretary of State,,,Write-ins,0
+Goshen,16-1,Secretary of State,,,Over Votes,0
+Goshen,16-1,Secretary of State,,,Under Votes,5
+Goshen,16-1,State Auditor,,REP,Kristi Racines,157
+Goshen,16-1,State Auditor,,,Write-ins,0
+Goshen,16-1,State Auditor,,,Over Votes,0
+Goshen,16-1,State Auditor,,,Under Votes,16
+Goshen,16-1,State Treasurer,,REP,Curt Meier,158
+Goshen,16-1,State Treasurer,,,Write-ins,1
+Goshen,16-1,State Treasurer,,,Over Votes,0
+Goshen,16-1,State Treasurer,,,Under Votes,14
+Goshen,16-1,Superintendent of Public Instruction,,REP,Steve Harshman,163
+Goshen,16-1,Superintendent of Public Instruction,,DEM,Ana Cordova,6
+Goshen,16-1,Superintendent of Public Instruction,,,Write-ins,0
+Goshen,16-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,16-1,Superintendent of Public Instruction,,,Under Votes,4
+Goshen,16-1,State Senate,3,REP,Cheri E Steinmetz,153
+Goshen,16-1,State Senate,3,,Write-ins,3
+Goshen,16-1,State Senate,3,,Over Votes,0
+Goshen,16-1,State Senate,3,,Under Votes,17
+Goshen,16-1,State House,5,REP,Joe Speckner,159
+Goshen,16-1,State House,5,,Write-ins,2
+Goshen,16-1,State House,5,,Over Votes,0
+Goshen,16-1,State House,5,,Under Votes,12
+Goshen,16-1,Ballots Cast,,,Ballots Cast,173
+Goshen,16-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,16-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,19
+Goshen,16-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,16-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,18
+Goshen,16-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,16-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,18
+Goshen,16-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,16-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,5
+Goshen,16-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Goshen,16-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,18
+Goshen,16-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,16-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,19
+Goshen,17-1,U.S. Senate,,REP,Harriet Hageman,82
+Goshen,17-1,U.S. Senate,,DEM,James Byrd,5
+Goshen,17-1,U.S. Senate,,,Write-ins,1
+Goshen,17-1,U.S. Senate,,,Over Votes,0
+Goshen,17-1,U.S. Senate,,,Under Votes,0
+Goshen,17-1,U.S. House,,REP,Chuck Gray,58
+Goshen,17-1,U.S. House,,DEM,Lisa Kinney,8
+Goshen,17-1,U.S. House,,LIB,Shawn Johnson,5
+Goshen,17-1,U.S. House,,CTRY,Jeffrey Haggit,13
+Goshen,17-1,U.S. House,,,Write-ins,1
+Goshen,17-1,U.S. House,,,Over Votes,0
+Goshen,17-1,U.S. House,,,Under Votes,3
+Goshen,17-1,Governor,,REP,Eric Barlow,55
+Goshen,17-1,Governor,,DEM,Kenneth R. Casner,0
+Goshen,17-1,Governor,,CTRY,Rebecca Bextel,32
+Goshen,17-1,Governor,,,Write-ins,0
+Goshen,17-1,Governor,,,Over Votes,0
+Goshen,17-1,Governor,,,Under Votes,1
+Goshen,17-1,Secretary of State,,REP,Robert Short,69
+Goshen,17-1,Secretary of State,,DEM,Bryan McCarty,1
+Goshen,17-1,Secretary of State,,CTRY,Tamara Trujillo,15
+Goshen,17-1,Secretary of State,,,Write-ins,0
+Goshen,17-1,Secretary of State,,,Over Votes,0
+Goshen,17-1,Secretary of State,,,Under Votes,3
+Goshen,17-1,State Auditor,,REP,Kristi Racines,78
+Goshen,17-1,State Auditor,,,Write-ins,1
+Goshen,17-1,State Auditor,,,Over Votes,0
+Goshen,17-1,State Auditor,,,Under Votes,9
+Goshen,17-1,State Treasurer,,REP,Curt Meier,73
+Goshen,17-1,State Treasurer,,,Write-ins,6
+Goshen,17-1,State Treasurer,,,Over Votes,0
+Goshen,17-1,State Treasurer,,,Under Votes,9
+Goshen,17-1,Superintendent of Public Instruction,,REP,Steve Harshman,79
+Goshen,17-1,Superintendent of Public Instruction,,DEM,Ana Cordova,3
+Goshen,17-1,Superintendent of Public Instruction,,,Write-ins,2
+Goshen,17-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,17-1,Superintendent of Public Instruction,,,Under Votes,4
+Goshen,17-1,State Senate,3,REP,Cheri E Steinmetz,76
+Goshen,17-1,State Senate,3,,Write-ins,4
+Goshen,17-1,State Senate,3,,Over Votes,0
+Goshen,17-1,State Senate,3,,Under Votes,8
+Goshen,17-1,State House,5,REP,Joe Speckner,76
+Goshen,17-1,State House,5,,Write-ins,3
+Goshen,17-1,State House,5,,Over Votes,0
+Goshen,17-1,State House,5,,Under Votes,9
+Goshen,17-1,Ballots Cast,,,Ballots Cast,88
+Goshen,17-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,17-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,11
+Goshen,17-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,17-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,11
+Goshen,17-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,17-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,11
+Goshen,17-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,17-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,3
+Goshen,17-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,17-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,10
+Goshen,17-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,17-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,11
+Goshen,18-1,U.S. Senate,,REP,Harriet Hageman,189
+Goshen,18-1,U.S. Senate,,DEM,James Byrd,12
+Goshen,18-1,U.S. Senate,,,Write-ins,0
+Goshen,18-1,U.S. Senate,,,Over Votes,0
+Goshen,18-1,U.S. Senate,,,Under Votes,5
+Goshen,18-1,U.S. House,,REP,Chuck Gray,166
+Goshen,18-1,U.S. House,,DEM,Lisa Kinney,15
+Goshen,18-1,U.S. House,,LIB,Shawn Johnson,6
+Goshen,18-1,U.S. House,,CTRY,Jeffrey Haggit,10
+Goshen,18-1,U.S. House,,,Write-ins,4
+Goshen,18-1,U.S. House,,,Over Votes,0
+Goshen,18-1,U.S. House,,,Under Votes,5
+Goshen,18-1,Governor,,REP,Eric Barlow,135
+Goshen,18-1,Governor,,DEM,Kenneth R. Casner,2
+Goshen,18-1,Governor,,CTRY,Rebecca Bextel,60
+Goshen,18-1,Governor,,,Write-ins,5
+Goshen,18-1,Governor,,,Over Votes,0
+Goshen,18-1,Governor,,,Under Votes,4
+Goshen,18-1,Secretary of State,,REP,Robert Short,146
+Goshen,18-1,Secretary of State,,DEM,Bryan McCarty,7
+Goshen,18-1,Secretary of State,,CTRY,Tamara Trujillo,46
+Goshen,18-1,Secretary of State,,,Write-ins,0
+Goshen,18-1,Secretary of State,,,Over Votes,0
+Goshen,18-1,Secretary of State,,,Under Votes,7
+Goshen,18-1,State Auditor,,REP,Kristi Racines,184
+Goshen,18-1,State Auditor,,,Write-ins,3
+Goshen,18-1,State Auditor,,,Over Votes,0
+Goshen,18-1,State Auditor,,,Under Votes,19
+Goshen,18-1,State Treasurer,,REP,Curt Meier,183
+Goshen,18-1,State Treasurer,,,Write-ins,6
+Goshen,18-1,State Treasurer,,,Over Votes,0
+Goshen,18-1,State Treasurer,,,Under Votes,17
+Goshen,18-1,Superintendent of Public Instruction,,REP,Steve Harshman,188
+Goshen,18-1,Superintendent of Public Instruction,,DEM,Ana Cordova,5
+Goshen,18-1,Superintendent of Public Instruction,,,Write-ins,5
+Goshen,18-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,18-1,Superintendent of Public Instruction,,,Under Votes,8
+Goshen,18-1,State Senate,3,REP,Cheri E Steinmetz,191
+Goshen,18-1,State Senate,3,,Write-ins,2
+Goshen,18-1,State Senate,3,,Over Votes,0
+Goshen,18-1,State Senate,3,,Under Votes,13
+Goshen,18-1,State House,5,REP,Joe Speckner,186
+Goshen,18-1,State House,5,,Write-ins,6
+Goshen,18-1,State House,5,,Over Votes,0
+Goshen,18-1,State House,5,,Under Votes,14
+Goshen,18-1,Ballots Cast,,,Ballots Cast,206
+Goshen,18-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,18-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,28
+Goshen,18-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,18-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,29
+Goshen,18-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,18-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,27
+Goshen,18-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,18-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,10
+Goshen,18-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,18-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,24
+Goshen,18-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,18-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,27
+Goshen,20-1,U.S. Senate,,REP,Harriet Hageman,19
+Goshen,20-1,U.S. Senate,,DEM,James Byrd,3
+Goshen,20-1,U.S. Senate,,,Write-ins,1
+Goshen,20-1,U.S. Senate,,,Over Votes,0
+Goshen,20-1,U.S. Senate,,,Under Votes,0
+Goshen,20-1,U.S. House,,REP,Chuck Gray,17
+Goshen,20-1,U.S. House,,DEM,Lisa Kinney,3
+Goshen,20-1,U.S. House,,LIB,Shawn Johnson,1
+Goshen,20-1,U.S. House,,CTRY,Jeffrey Haggit,1
+Goshen,20-1,U.S. House,,,Write-ins,0
+Goshen,20-1,U.S. House,,,Over Votes,0
+Goshen,20-1,U.S. House,,,Under Votes,1
+Goshen,20-1,Governor,,REP,Eric Barlow,11
+Goshen,20-1,Governor,,DEM,Kenneth R. Casner,3
+Goshen,20-1,Governor,,CTRY,Rebecca Bextel,8
+Goshen,20-1,Governor,,,Write-ins,0
+Goshen,20-1,Governor,,,Over Votes,0
+Goshen,20-1,Governor,,,Under Votes,1
+Goshen,20-1,Secretary of State,,REP,Robert Short,13
+Goshen,20-1,Secretary of State,,DEM,Bryan McCarty,3
+Goshen,20-1,Secretary of State,,CTRY,Tamara Trujillo,7
+Goshen,20-1,Secretary of State,,,Write-ins,0
+Goshen,20-1,Secretary of State,,,Over Votes,0
+Goshen,20-1,Secretary of State,,,Under Votes,0
+Goshen,20-1,State Auditor,,REP,Kristi Racines,21
+Goshen,20-1,State Auditor,,,Write-ins,0
+Goshen,20-1,State Auditor,,,Over Votes,0
+Goshen,20-1,State Auditor,,,Under Votes,2
+Goshen,20-1,State Treasurer,,REP,Curt Meier,18
+Goshen,20-1,State Treasurer,,,Write-ins,1
+Goshen,20-1,State Treasurer,,,Over Votes,0
+Goshen,20-1,State Treasurer,,,Under Votes,4
+Goshen,20-1,Superintendent of Public Instruction,,REP,Steve Harshman,14
+Goshen,20-1,Superintendent of Public Instruction,,DEM,Ana Cordova,5
+Goshen,20-1,Superintendent of Public Instruction,,,Write-ins,0
+Goshen,20-1,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,20-1,Superintendent of Public Instruction,,,Under Votes,4
+Goshen,20-1,State Senate,3,REP,Cheri E Steinmetz,19
+Goshen,20-1,State Senate,3,,Write-ins,2
+Goshen,20-1,State Senate,3,,Over Votes,0
+Goshen,20-1,State Senate,3,,Under Votes,2
+Goshen,20-1,State House,5,REP,Joe Speckner,19
+Goshen,20-1,State House,5,,Write-ins,2
+Goshen,20-1,State House,5,,Over Votes,0
+Goshen,20-1,State House,5,,Under Votes,2
+Goshen,20-1,Ballots Cast,,,Ballots Cast,23
+Goshen,20-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,20-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,1
+Goshen,20-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,20-1,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,1
+Goshen,20-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Goshen,20-1,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,1
+Goshen,20-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Goshen,20-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,1
+Goshen,20-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Goshen,20-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,1
+Goshen,20-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Goshen,20-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,1

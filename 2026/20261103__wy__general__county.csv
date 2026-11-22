@@ -1,0 +1,1598 @@
+county,office,district,party,candidate,votes
+Albany,U.S. Senate,,REP,Harriet Hageman,5450
+Albany,U.S. Senate,,DEM,James Byrd,7678
+Albany,U.S. Senate,,,Write-ins,92
+Albany,U.S. Senate,,,Over Votes,2
+Albany,U.S. Senate,,,Under Votes,186
+Albany,U.S. House,,REP,Chuck Gray,4495
+Albany,U.S. House,,DEM,Lisa Kinney,7469
+Albany,U.S. House,,LIB,Shawn Johnson,784
+Albany,U.S. House,,CTRY,Jeffrey Haggit,273
+Albany,U.S. House,,,Write-ins,55
+Albany,U.S. House,,,Over Votes,88
+Albany,U.S. House,,,Under Votes,244
+Albany,Governor,,REP,Eric Barlow,8442
+Albany,Governor,,DEM,Kenneth R. Casner,3298
+Albany,Governor,,CTRY,Rebecca Bextel,1411
+Albany,Governor,,,Write-ins,71
+Albany,Governor,,,Over Votes,6
+Albany,Governor,,,Under Votes,180
+Albany,Secretary of State,,REP,Robert Short,6690
+Albany,Secretary of State,,DEM,Bryan McCarty,5563
+Albany,Secretary of State,,CTRY,Tamara Trujillo,682
+Albany,Secretary of State,,,Write-ins,25
+Albany,Secretary of State,,,Over Votes,6
+Albany,Secretary of State,,,Under Votes,442
+Albany,State Auditor,,REP,Kristi Racines,9587
+Albany,State Auditor,,,Write-ins,281
+Albany,State Auditor,,,Over Votes,2
+Albany,State Auditor,,,Under Votes,3538
+Albany,State Treasurer,,REP,Curt Meier,9621
+Albany,State Treasurer,,,Write-ins,308
+Albany,State Treasurer,,,Over Votes,2
+Albany,State Treasurer,,,Under Votes,3477
+Albany,Superintendent of Public Instruction,,REP,Steve Harshman,7290
+Albany,Superintendent of Public Instruction,,DEM,Ana Cordova,5563
+Albany,Superintendent of Public Instruction,,,Write-ins,89
+Albany,Superintendent of Public Instruction,,,Over Votes,1
+Albany,Superintendent of Public Instruction,,,Under Votes,465
+Albany,State Senate,9,DEM,Chris Rothfuss,4432
+Albany,State Senate,9,,Write-ins,236
+Albany,State Senate,9,,Over Votes,1
+Albany,State Senate,9,,Under Votes,1090
+Albany,State House,13,REP,Shane Swett,850
+Albany,State House,13,DEM,Ken Chestek,1682
+Albany,State House,13,,Write-ins,7
+Albany,State House,13,,Over Votes,1
+Albany,State House,13,,Under Votes,86
+Albany,State House,14,REP,Emily Study,1399
+Albany,State House,14,DEM,Trey Sherwood,2268
+Albany,State House,14,,Write-ins,11
+Albany,State House,14,,Over Votes,0
+Albany,State House,14,,Under Votes,64
+Albany,State House,45,REP,Ross Davenport,770
+Albany,State House,45,DEM,Karlee Provenza,2275
+Albany,State House,45,,Write-ins,10
+Albany,State House,45,,Over Votes,0
+Albany,State House,45,,Under Votes,78
+Albany,State House,46,REP,Cam Wright,2787
+Albany,State House,46,DEM,Gary Wilken,972
+Albany,State House,46,,Write-ins,31
+Albany,State House,46,,Over Votes,2
+Albany,State House,46,,Under Votes,115
+Albany,Ballots Cast,,,Ballots Cast,13408
+Albany,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,3
+Albany,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,3155
+Albany,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,3016
+Albany,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,18
+Albany,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,470
+Albany,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,10
+Albany,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,2712
+Albany,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,4
+Albany,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,2875
+Big Horn,U.S. Senate,,REP,Harriet Hageman,3297
+Big Horn,U.S. Senate,,DEM,James Byrd,805
+Big Horn,U.S. Senate,,,Write-ins,16
+Big Horn,U.S. Senate,,,Over Votes,1
+Big Horn,U.S. Senate,,,Under Votes,81
+Big Horn,U.S. House,,REP,Chuck Gray,2798
+Big Horn,U.S. House,,DEM,Lisa Kinney,712
+Big Horn,U.S. House,,LIB,Shawn Johnson,222
+Big Horn,U.S. House,,CTRY,Jeffrey Haggit,246
+Big Horn,U.S. House,,,Write-ins,22
+Big Horn,U.S. House,,,Over Votes,37
+Big Horn,U.S. House,,,Under Votes,163
+Big Horn,Governor,,REP,Eric Barlow,3053
+Big Horn,Governor,,DEM,Kenneth R. Casner,333
+Big Horn,Governor,,CTRY,Rebecca Bextel,720
+Big Horn,Governor,,,Write-ins,23
+Big Horn,Governor,,,Over Votes,2
+Big Horn,Governor,,,Under Votes,69
+Big Horn,Secretary of State,,REP,Robert Short,3272
+Big Horn,Secretary of State,,DEM,Bryan McCarty,496
+Big Horn,Secretary of State,,CTRY,Tamara Trujillo,304
+Big Horn,Secretary of State,,,Write-ins,8
+Big Horn,Secretary of State,,,Over Votes,0
+Big Horn,Secretary of State,,,Under Votes,120
+Big Horn,State Auditor,,REP,Kristi Racines,3723
+Big Horn,State Auditor,,,Write-ins,17
+Big Horn,State Auditor,,,Over Votes,0
+Big Horn,State Auditor,,,Under Votes,460
+Big Horn,State Treasurer,,REP,Curt Meier,3717
+Big Horn,State Treasurer,,,Write-ins,20
+Big Horn,State Treasurer,,,Over Votes,0
+Big Horn,State Treasurer,,,Under Votes,463
+Big Horn,Superintendent of Public Instruction,,REP,Steve Harshman,3528
+Big Horn,Superintendent of Public Instruction,,DEM,Ana Cordova,499
+Big Horn,Superintendent of Public Instruction,,,Write-ins,19
+Big Horn,Superintendent of Public Instruction,,,Over Votes,1
+Big Horn,Superintendent of Public Instruction,,,Under Votes,153
+Big Horn,State Senate,19,REP,R. J. Kost,2562
+Big Horn,State Senate,19,,Write-ins,72
+Big Horn,State Senate,19,,Over Votes,0
+Big Horn,State Senate,19,,Under Votes,326
+Big Horn,State House,26,REP,Dalton Banks,2301
+Big Horn,State House,26,DEM,Ralph Nieder-Westermann,538
+Big Horn,State House,26,,Write-ins,7
+Big Horn,State House,26,,Over Votes,3
+Big Horn,State House,26,,Under Votes,111
+Big Horn,State House,27,REP,Martha Lawley,418
+Big Horn,State House,27,DEM,Theresa Livingston,60
+Big Horn,State House,27,,Write-ins,1
+Big Horn,State House,27,,Over Votes,0
+Big Horn,State House,27,,Under Votes,18
+Big Horn,State House,28,REP,Allen Hogg,655
+Big Horn,State House,28,DEM,Larry Alwin,66
+Big Horn,State House,28,,Write-ins,3
+Big Horn,State House,28,,Over Votes,1
+Big Horn,State House,28,,Under Votes,18
+Big Horn,Ballots Cast,,,Ballots Cast,4200
+Big Horn,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,2
+Big Horn,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,723
+Big Horn,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,602
+Big Horn,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,3
+Big Horn,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,159
+Big Horn,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Big Horn,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,636
+Big Horn,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Big Horn,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,696
+Campbell,U.S. Senate,,REP,Harriet Hageman,9095
+Campbell,U.S. Senate,,DEM,James Byrd,2025
+Campbell,U.S. Senate,,,Write-ins,48
+Campbell,U.S. Senate,,,Over Votes,2
+Campbell,U.S. Senate,,,Under Votes,261
+Campbell,U.S. House,,REP,Chuck Gray,7642
+Campbell,U.S. House,,DEM,Lisa Kinney,1921
+Campbell,U.S. House,,LIB,Shawn Johnson,696
+Campbell,U.S. House,,CTRY,Jeffrey Haggit,474
+Campbell,U.S. House,,,Write-ins,49
+Campbell,U.S. House,,,Over Votes,91
+Campbell,U.S. House,,,Under Votes,558
+Campbell,Governor,,REP,Eric Barlow,8254
+Campbell,Governor,,DEM,Kenneth R. Casner,585
+Campbell,Governor,,CTRY,Rebecca Bextel,2297
+Campbell,Governor,,,Write-ins,69
+Campbell,Governor,,,Over Votes,6
+Campbell,Governor,,,Under Votes,220
+Campbell,Secretary of State,,REP,Robert Short,8701
+Campbell,Secretary of State,,DEM,Bryan McCarty,1185
+Campbell,Secretary of State,,CTRY,Tamara Trujillo,911
+Campbell,Secretary of State,,,Write-ins,32
+Campbell,Secretary of State,,,Over Votes,5
+Campbell,Secretary of State,,,Under Votes,597
+Campbell,State Auditor,,REP,Kristi Racines,9781
+Campbell,State Auditor,,,Write-ins,67
+Campbell,State Auditor,,,Over Votes,2
+Campbell,State Auditor,,,Under Votes,1581
+Campbell,State Treasurer,,REP,Curt Meier,9712
+Campbell,State Treasurer,,,Write-ins,107
+Campbell,State Treasurer,,,Over Votes,2
+Campbell,State Treasurer,,,Under Votes,1610
+Campbell,Superintendent of Public Instruction,,REP,Steve Harshman,9525
+Campbell,Superintendent of Public Instruction,,DEM,Ana Cordova,1245
+Campbell,Superintendent of Public Instruction,,,Write-ins,81
+Campbell,Superintendent of Public Instruction,,,Over Votes,3
+Campbell,Superintendent of Public Instruction,,,Under Votes,577
+Campbell,State Senate,1,REP,Ogden Driskill,1858
+Campbell,State Senate,1,,Write-ins,109
+Campbell,State Senate,1,,Over Votes,2
+Campbell,State Senate,1,,Under Votes,349
+Campbell,State Senate,23,REP,Abby Angelos,4015
+Campbell,State Senate,23,,Write-ins,134
+Campbell,State Senate,23,,Over Votes,0
+Campbell,State Senate,23,,Under Votes,655
+Campbell,State House,3,REP,Earl Collier,2288
+Campbell,State House,3,,Write-ins,87
+Campbell,State House,3,,Over Votes,1
+Campbell,State House,3,,Under Votes,410
+Campbell,State House,31,REP,Douglas Moore,1521
+Campbell,State House,31,IND,Dave Hardesty,358
+Campbell,State House,31,,Write-ins,30
+Campbell,State House,31,,Over Votes,3
+Campbell,State House,31,,Under Votes,106
+Campbell,State House,32,REP,Ken Clouston,2124
+Campbell,State House,32,,Write-ins,38
+Campbell,State House,32,,Over Votes,0
+Campbell,State House,32,,Under Votes,333
+Campbell,State House,52,REP,Ronda Boller,1989
+Campbell,State House,52,,Write-ins,41
+Campbell,State House,52,,Over Votes,1
+Campbell,State House,52,,Under Votes,287
+Campbell,State House,53,REP,Christopher R Knapp,1407
+Campbell,State House,53,,Write-ins,59
+Campbell,State House,53,,Over Votes,0
+Campbell,State House,53,,Under Votes,348
+Campbell,Ballots Cast,,,Ballots Cast,11431
+Campbell,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,3
+Campbell,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,2141
+Campbell,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,2089
+Campbell,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,1
+Campbell,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,1893
+Campbell,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,14
+Campbell,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,438
+Campbell,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,6
+Campbell,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,1953
+Campbell,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,4
+Campbell,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,2054
+Carbon,U.S. Senate,,REP,Harriet Hageman,3060
+Carbon,U.S. Senate,,DEM,James Byrd,1188
+Carbon,U.S. Senate,,,Write-ins,14
+Carbon,U.S. Senate,,,Over Votes,2
+Carbon,U.S. Senate,,,Under Votes,85
+Carbon,U.S. House,,REP,Chuck Gray,2565
+Carbon,U.S. House,,DEM,Lisa Kinney,1110
+Carbon,U.S. House,,LIB,Shawn Johnson,311
+Carbon,U.S. House,,CTRY,Jeffrey Haggit,198
+Carbon,U.S. House,,,Write-ins,20
+Carbon,U.S. House,,,Over Votes,31
+Carbon,U.S. House,,,Under Votes,114
+Carbon,Governor,,REP,Eric Barlow,3101
+Carbon,Governor,,DEM,Kenneth R. Casner,611
+Carbon,Governor,,CTRY,Rebecca Bextel,535
+Carbon,Governor,,,Write-ins,26
+Carbon,Governor,,,Over Votes,3
+Carbon,Governor,,,Under Votes,73
+Carbon,Secretary of State,,REP,Robert Short,3010
+Carbon,Secretary of State,,DEM,Bryan McCarty,840
+Carbon,Secretary of State,,CTRY,Tamara Trujillo,325
+Carbon,Secretary of State,,,Write-ins,7
+Carbon,Secretary of State,,,Over Votes,2
+Carbon,Secretary of State,,,Under Votes,165
+Carbon,State Auditor,,REP,Kristi Racines,3679
+Carbon,State Auditor,,,Write-ins,47
+Carbon,State Auditor,,,Over Votes,2
+Carbon,State Auditor,,,Under Votes,621
+Carbon,State Treasurer,,REP,Curt Meier,3692
+Carbon,State Treasurer,,,Write-ins,47
+Carbon,State Treasurer,,,Over Votes,0
+Carbon,State Treasurer,,,Under Votes,610
+Carbon,Superintendent of Public Instruction,,REP,Steve Harshman,3310
+Carbon,Superintendent of Public Instruction,,DEM,Ana Cordova,870
+Carbon,Superintendent of Public Instruction,,,Write-ins,15
+Carbon,Superintendent of Public Instruction,,,Over Votes,1
+Carbon,Superintendent of Public Instruction,,,Under Votes,153
+Carbon,State Senate,11,REP,Bob Davis,3080
+Carbon,State Senate,11,DEM,Jim Wilson,863
+Carbon,State Senate,11,CTRY,Don VanMatre,246
+Carbon,State Senate,11,,Write-ins,12
+Carbon,State Senate,11,,Over Votes,2
+Carbon,State Senate,11,,Under Votes,146
+Carbon,State House,15,REP,Pamela Thayer,1471
+Carbon,State House,15,CTRY,Cheryl Hulme,392
+Carbon,State House,15,,Write-ins,33
+Carbon,State House,15,,Over Votes,0
+Carbon,State House,15,,Under Votes,139
+Carbon,State House,47,REP,Eamon O'Toole,1920
+Carbon,State House,47,,Write-ins,48
+Carbon,State House,47,,Over Votes,0
+Carbon,State House,47,,Under Votes,346
+Carbon,Ballots Cast,,,Ballots Cast,4349
+Carbon,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Carbon,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,684
+Carbon,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,1
+Carbon,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,662
+Carbon,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,10
+Carbon,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,160
+Carbon,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,2
+Carbon,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,491
+Carbon,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,2
+Carbon,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,567
+Converse,U.S. Senate,,REP,Harriet Hageman,3515
+Converse,U.S. Senate,,DEM,James Byrd,846
+Converse,U.S. Senate,,,Write-ins,17
+Converse,U.S. Senate,,,Over Votes,3
+Converse,U.S. Senate,,,Under Votes,110
+Converse,U.S. House,,REP,Chuck Gray,2825
+Converse,U.S. House,,DEM,Lisa Kinney,836
+Converse,U.S. House,,LIB,Shawn Johnson,322
+Converse,U.S. House,,CTRY,Jeffrey Haggit,223
+Converse,U.S. House,,,Write-ins,24
+Converse,U.S. House,,,Over Votes,34
+Converse,U.S. House,,,Under Votes,227
+Converse,Governor,,REP,Eric Barlow,2915
+Converse,Governor,,DEM,Kenneth R. Casner,316
+Converse,Governor,,CTRY,Rebecca Bextel,1128
+Converse,Governor,,,Write-ins,35
+Converse,Governor,,,Over Votes,5
+Converse,Governor,,,Under Votes,92
+Converse,Secretary of State,,REP,Robert Short,3329
+Converse,Secretary of State,,DEM,Bryan McCarty,400
+Converse,Secretary of State,,CTRY,Tamara Trujillo,619
+Converse,Secretary of State,,,Write-ins,3
+Converse,Secretary of State,,,Over Votes,0
+Converse,Secretary of State,,,Under Votes,140
+Converse,State Auditor,,REP,Kristi Racines,3870
+Converse,State Auditor,,,Write-ins,22
+Converse,State Auditor,,,Over Votes,1
+Converse,State Auditor,,,Under Votes,598
+Converse,State Treasurer,,REP,Curt Meier,3826
+Converse,State Treasurer,,,Write-ins,43
+Converse,State Treasurer,,,Over Votes,0
+Converse,State Treasurer,,,Under Votes,622
+Converse,Superintendent of Public Instruction,,REP,Steve Harshman,3743
+Converse,Superintendent of Public Instruction,,DEM,Ana Cordova,502
+Converse,Superintendent of Public Instruction,,,Write-ins,20
+Converse,Superintendent of Public Instruction,,,Over Votes,0
+Converse,Superintendent of Public Instruction,,,Under Votes,226
+Converse,State House,6,REP,Tomi Strock,2175
+Converse,State House,6,,Write-ins,298
+Converse,State House,6,,Over Votes,0
+Converse,State House,6,,Under Votes,625
+Converse,State House,62,REP,Kevin J. Campbell,1175
+Converse,State House,62,,Write-ins,27
+Converse,State House,62,,Over Votes,0
+Converse,State House,62,,Under Votes,191
+Converse,Ballots Cast,,,Ballots Cast,4491
+Converse,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Converse,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,827
+Converse,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,1
+Converse,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,736
+Converse,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,1
+Converse,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,798
+Converse,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,3
+Converse,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,126
+Converse,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,2
+Converse,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,702
+Converse,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Converse,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,795
+Crook,U.S. Senate,,REP,Harriet Hageman,2659
+Crook,U.S. Senate,,DEM,James Byrd,427
+Crook,U.S. Senate,,,Write-ins,20
+Crook,U.S. Senate,,,Over Votes,0
+Crook,U.S. Senate,,,Under Votes,56
+Crook,U.S. House,,REP,Chuck Gray,2205
+Crook,U.S. House,,DEM,Lisa Kinney,421
+Crook,U.S. House,,LIB,Shawn Johnson,231
+Crook,U.S. House,,CTRY,Jeffrey Haggit,147
+Crook,U.S. House,,,Write-ins,13
+Crook,U.S. House,,,Over Votes,24
+Crook,U.S. House,,,Under Votes,121
+Crook,Governor,,REP,Eric Barlow,2201
+Crook,Governor,,DEM,Kenneth R. Casner,143
+Crook,Governor,,CTRY,Rebecca Bextel,703
+Crook,Governor,,,Write-ins,24
+Crook,Governor,,,Over Votes,5
+Crook,Governor,,,Under Votes,86
+Crook,Secretary of State,,REP,Robert Short,2457
+Crook,Secretary of State,,DEM,Bryan McCarty,262
+Crook,Secretary of State,,CTRY,Tamara Trujillo,303
+Crook,Secretary of State,,,Write-ins,2
+Crook,Secretary of State,,,Over Votes,1
+Crook,Secretary of State,,,Under Votes,137
+Crook,State Auditor,,REP,Kristi Racines,2838
+Crook,State Auditor,,,Write-ins,10
+Crook,State Auditor,,,Over Votes,0
+Crook,State Auditor,,,Under Votes,314
+Crook,State Treasurer,,REP,Curt Meier,2774
+Crook,State Treasurer,,,Write-ins,53
+Crook,State Treasurer,,,Over Votes,0
+Crook,State Treasurer,,,Under Votes,335
+Crook,Superintendent of Public Instruction,,REP,Steve Harshman,2651
+Crook,Superintendent of Public Instruction,,DEM,Ana Cordova,289
+Crook,Superintendent of Public Instruction,,,Write-ins,54
+Crook,Superintendent of Public Instruction,,,Over Votes,2
+Crook,Superintendent of Public Instruction,,,Under Votes,166
+Crook,State Senate,1,REP,Ogden Driskill,2313
+Crook,State Senate,1,,Write-ins,394
+Crook,State Senate,1,,Over Votes,0
+Crook,State Senate,1,,Under Votes,455
+Crook,State House,1,REP,Troy Claycomb,2701
+Crook,State House,1,,Write-ins,134
+Crook,State House,1,,Over Votes,2
+Crook,State House,1,,Under Votes,325
+Crook,Ballots Cast,,,Ballots Cast,3162
+Crook,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Crook,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,595
+Crook,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Crook,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,610
+Crook,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,1
+Crook,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,585
+Crook,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,5
+Crook,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,118
+Crook,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Crook,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,570
+Crook,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Crook,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,615
+Fremont,U.S. Senate,,REP,Harriet Hageman,7981
+Fremont,U.S. Senate,,DEM,James Byrd,4936
+Fremont,U.S. Senate,,,Write-ins,63
+Fremont,U.S. Senate,,,Over Votes,5
+Fremont,U.S. Senate,,,Under Votes,251
+Fremont,U.S. House,,REP,Chuck Gray,6339
+Fremont,U.S. House,,DEM,Lisa Kinney,4608
+Fremont,U.S. House,,LIB,Shawn Johnson,1181
+Fremont,U.S. House,,CTRY,Jeffrey Haggit,541
+Fremont,U.S. House,,,Write-ins,53
+Fremont,U.S. House,,,Over Votes,92
+Fremont,U.S. House,,,Under Votes,422
+Fremont,Governor,,REP,Eric Barlow,8831
+Fremont,Governor,,DEM,Kenneth R. Casner,1825
+Fremont,Governor,,CTRY,Rebecca Bextel,2230
+Fremont,Governor,,,Write-ins,67
+Fremont,Governor,,,Over Votes,12
+Fremont,Governor,,,Under Votes,271
+Fremont,Secretary of State,,REP,Robert Short,8557
+Fremont,Secretary of State,,DEM,Bryan McCarty,3036
+Fremont,Secretary of State,,CTRY,Tamara Trujillo,1113
+Fremont,Secretary of State,,,Write-ins,19
+Fremont,Secretary of State,,,Over Votes,7
+Fremont,Secretary of State,,,Under Votes,504
+Fremont,State Auditor,,REP,Kristi Racines,10519
+Fremont,State Auditor,,,Write-ins,107
+Fremont,State Auditor,,,Over Votes,2
+Fremont,State Auditor,,,Under Votes,2608
+Fremont,State Treasurer,,REP,Curt Meier,10464
+Fremont,State Treasurer,,,Write-ins,149
+Fremont,State Treasurer,,,Over Votes,2
+Fremont,State Treasurer,,,Under Votes,2621
+Fremont,Superintendent of Public Instruction,,REP,Steve Harshman,9210
+Fremont,Superintendent of Public Instruction,,DEM,Ana Cordova,3314
+Fremont,Superintendent of Public Instruction,,,Write-ins,77
+Fremont,Superintendent of Public Instruction,,,Over Votes,3
+Fremont,Superintendent of Public Instruction,,,Under Votes,632
+Fremont,State Senate,25,REP,Cale Case,4670
+Fremont,State Senate,25,,Write-ins,236
+Fremont,State Senate,25,,Over Votes,0
+Fremont,State Senate,25,,Under Votes,1604
+Fremont,State House,28,REP,Allen Hogg,237
+Fremont,State House,28,DEM,Larry Alwin,22
+Fremont,State House,28,,Write-ins,1
+Fremont,State House,28,,Over Votes,0
+Fremont,State House,28,,Under Votes,14
+Fremont,State House,33,REP,Justin Morgan,741
+Fremont,State House,33,DEM,Ivan D. Posey,1383
+Fremont,State House,33,,Write-ins,1
+Fremont,State House,33,,Over Votes,0
+Fremont,State House,33,,Under Votes,54
+Fremont,State House,34,REP,Pepper L Ottman,2930
+Fremont,State House,34,,Write-ins,124
+Fremont,State House,34,,Over Votes,0
+Fremont,State House,34,,Under Votes,591
+Fremont,State House,54,REP,Lloyd Charles Larsen,3156
+Fremont,State House,54,LIB,Holly M. Butler,794
+Fremont,State House,54,,Write-ins,61
+Fremont,State House,54,,Over Votes,4
+Fremont,State House,54,,Under Votes,316
+Fremont,State House,55,REP,Carl Manning,2334
+Fremont,State House,55,,Write-ins,59
+Fremont,State House,55,,Over Votes,0
+Fremont,State House,55,,Under Votes,414
+Fremont,Ballots Cast,,,Ballots Cast,13236
+Fremont,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,3
+Fremont,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,2701
+Fremont,"Circuit Court Judge, Ninth Judicial District Erin E. Weisman",,,Over Votes,4
+Fremont,"Circuit Court Judge, Ninth Judicial District Erin E. Weisman",,,Under Votes,2648
+Fremont,"Circuit Court Judge, Ninth Judicial District Jefferson Boone Coombs",,,Over Votes,2
+Fremont,"Circuit Court Judge, Ninth Judicial District Jefferson Boone Coombs",,,Under Votes,2724
+Fremont,"District Court Judge, Ninth Judicial District Jason M. Conder",,,Over Votes,8
+Fremont,"District Court Judge, Ninth Judicial District Jason M. Conder",,,Under Votes,2358
+Fremont,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,26
+Fremont,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,598
+Fremont,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,6
+Fremont,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,2381
+Fremont,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,2
+Fremont,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,2525
+Goshen,U.S. Senate,,REP,Harriet Hageman,3539
+Goshen,U.S. Senate,,DEM,James Byrd,966
+Goshen,U.S. Senate,,,Write-ins,24
+Goshen,U.S. Senate,,,Over Votes,2
+Goshen,U.S. Senate,,,Under Votes,50
+Goshen,U.S. House,,REP,Chuck Gray,2927
+Goshen,U.S. House,,DEM,Lisa Kinney,964
+Goshen,U.S. House,,LIB,Shawn Johnson,272
+Goshen,U.S. House,,CTRY,Jeffrey Haggit,238
+Goshen,U.S. House,,,Write-ins,19
+Goshen,U.S. House,,,Over Votes,18
+Goshen,U.S. House,,,Under Votes,143
+Goshen,Governor,,REP,Eric Barlow,3084
+Goshen,Governor,,DEM,Kenneth R. Casner,407
+Goshen,Governor,,CTRY,Rebecca Bextel,981
+Goshen,Governor,,,Write-ins,35
+Goshen,Governor,,,Over Votes,1
+Goshen,Governor,,,Under Votes,73
+Goshen,Secretary of State,,REP,Robert Short,3356
+Goshen,Secretary of State,,DEM,Bryan McCarty,615
+Goshen,Secretary of State,,CTRY,Tamara Trujillo,479
+Goshen,Secretary of State,,,Write-ins,5
+Goshen,Secretary of State,,,Over Votes,1
+Goshen,Secretary of State,,,Under Votes,125
+Goshen,State Auditor,,REP,Kristi Racines,4066
+Goshen,State Auditor,,,Write-ins,29
+Goshen,State Auditor,,,Over Votes,0
+Goshen,State Auditor,,,Under Votes,486
+Goshen,State Treasurer,,REP,Curt Meier,4062
+Goshen,State Treasurer,,,Write-ins,98
+Goshen,State Treasurer,,,Over Votes,0
+Goshen,State Treasurer,,,Under Votes,421
+Goshen,Superintendent of Public Instruction,,REP,Steve Harshman,3705
+Goshen,Superintendent of Public Instruction,,DEM,Ana Cordova,677
+Goshen,Superintendent of Public Instruction,,,Write-ins,32
+Goshen,Superintendent of Public Instruction,,,Over Votes,0
+Goshen,Superintendent of Public Instruction,,,Under Votes,167
+Goshen,State Senate,3,REP,Cheri E Steinmetz,3777
+Goshen,State Senate,3,,Write-ins,148
+Goshen,State Senate,3,,Over Votes,0
+Goshen,State Senate,3,,Under Votes,656
+Goshen,State House,2,REP,JD Williams,839
+Goshen,State House,2,,Write-ins,30
+Goshen,State House,2,,Over Votes,0
+Goshen,State House,2,,Under Votes,118
+Goshen,State House,5,REP,Joe Speckner,3226
+Goshen,State House,5,,Write-ins,49
+Goshen,State House,5,,Over Votes,2
+Goshen,State House,5,,Under Votes,317
+Goshen,Ballots Cast,,,Ballots Cast,4581
+Goshen,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Goshen,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,579
+Goshen,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Goshen,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,595
+Goshen,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,2
+Goshen,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,545
+Goshen,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,4
+Goshen,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,128
+Goshen,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Goshen,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,519
+Goshen,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Goshen,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,550
+Hot Springs,U.S. Senate,,REP,Harriet Hageman,1578
+Hot Springs,U.S. Senate,,DEM,James Byrd,501
+Hot Springs,U.S. Senate,,,Write-ins,14
+Hot Springs,U.S. Senate,,,Over Votes,2
+Hot Springs,U.S. Senate,,,Under Votes,60
+Hot Springs,U.S. House,,REP,Chuck Gray,1255
+Hot Springs,U.S. House,,DEM,Lisa Kinney,463
+Hot Springs,U.S. House,,LIB,Shawn Johnson,187
+Hot Springs,U.S. House,,CTRY,Jeffrey Haggit,132
+Hot Springs,U.S. House,,,Write-ins,9
+Hot Springs,U.S. House,,,Over Votes,17
+Hot Springs,U.S. House,,,Under Votes,92
+Hot Springs,Governor,,REP,Eric Barlow,1486
+Hot Springs,Governor,,DEM,Kenneth R. Casner,192
+Hot Springs,Governor,,CTRY,Rebecca Bextel,405
+Hot Springs,Governor,,,Write-ins,14
+Hot Springs,Governor,,,Over Votes,0
+Hot Springs,Governor,,,Under Votes,58
+Hot Springs,Secretary of State,,REP,Robert Short,1585
+Hot Springs,Secretary of State,,DEM,Bryan McCarty,336
+Hot Springs,Secretary of State,,CTRY,Tamara Trujillo,153
+Hot Springs,Secretary of State,,,Write-ins,1
+Hot Springs,Secretary of State,,,Over Votes,1
+Hot Springs,Secretary of State,,,Under Votes,79
+Hot Springs,State Auditor,,REP,Kristi Racines,1838
+Hot Springs,State Auditor,,,Write-ins,7
+Hot Springs,State Auditor,,,Over Votes,0
+Hot Springs,State Auditor,,,Under Votes,310
+Hot Springs,State Treasurer,,REP,Curt Meier,1833
+Hot Springs,State Treasurer,,,Write-ins,16
+Hot Springs,State Treasurer,,,Over Votes,0
+Hot Springs,State Treasurer,,,Under Votes,306
+Hot Springs,Superintendent of Public Instruction,,REP,Steve Harshman,1693
+Hot Springs,Superintendent of Public Instruction,,DEM,Ana Cordova,342
+Hot Springs,Superintendent of Public Instruction,,,Write-ins,9
+Hot Springs,Superintendent of Public Instruction,,,Over Votes,0
+Hot Springs,Superintendent of Public Instruction,,,Under Votes,111
+Hot Springs,State House,28,REP,Allen Hogg,1725
+Hot Springs,State House,28,DEM,Larry Alwin,343
+Hot Springs,State House,28,,Write-ins,9
+Hot Springs,State House,28,,Over Votes,2
+Hot Springs,State House,28,,Under Votes,76
+Hot Springs,Ballots Cast,,,Ballots Cast,2155
+Hot Springs,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Hot Springs,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,399
+Hot Springs,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Hot Springs,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,240
+Hot Springs,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,4
+Hot Springs,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,87
+Hot Springs,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Hot Springs,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,367
+Hot Springs,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Hot Springs,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,411
+Johnson,U.S. Senate,,REP,Harriet Hageman,2749
+Johnson,U.S. Senate,,DEM,James Byrd,804
+Johnson,U.S. Senate,,,Write-ins,29
+Johnson,U.S. Senate,,,Over Votes,2
+Johnson,U.S. Senate,,,Under Votes,76
+Johnson,U.S. House,,REP,Chuck Gray,2164
+Johnson,U.S. House,,DEM,Lisa Kinney,846
+Johnson,U.S. House,,LIB,Shawn Johnson,286
+Johnson,U.S. House,,CTRY,Jeffrey Haggit,157
+Johnson,U.S. House,,,Write-ins,22
+Johnson,U.S. House,,,Over Votes,23
+Johnson,U.S. House,,,Under Votes,162
+Johnson,Governor,,REP,Eric Barlow,2672
+Johnson,Governor,,DEM,Kenneth R. Casner,240
+Johnson,Governor,,CTRY,Rebecca Bextel,665
+Johnson,Governor,,,Write-ins,26
+Johnson,Governor,,,Over Votes,0
+Johnson,Governor,,,Under Votes,57
+Johnson,Secretary of State,,REP,Robert Short,2794
+Johnson,Secretary of State,,DEM,Bryan McCarty,469
+Johnson,Secretary of State,,CTRY,Tamara Trujillo,253
+Johnson,Secretary of State,,,Write-ins,6
+Johnson,Secretary of State,,,Over Votes,1
+Johnson,Secretary of State,,,Under Votes,137
+Johnson,State Auditor,,REP,Kristi Racines,3159
+Johnson,State Auditor,,,Write-ins,18
+Johnson,State Auditor,,,Over Votes,2
+Johnson,State Auditor,,,Under Votes,481
+Johnson,State Treasurer,,REP,Curt Meier,3156
+Johnson,State Treasurer,,,Write-ins,28
+Johnson,State Treasurer,,,Over Votes,2
+Johnson,State Treasurer,,,Under Votes,474
+Johnson,Superintendent of Public Instruction,,REP,Steve Harshman,3011
+Johnson,Superintendent of Public Instruction,,DEM,Ana Cordova,470
+Johnson,Superintendent of Public Instruction,,,Write-ins,18
+Johnson,Superintendent of Public Instruction,,,Over Votes,1
+Johnson,Superintendent of Public Instruction,,,Under Votes,160
+Johnson,State House,40,REP,Marilyn Connolly,3122
+Johnson,State House,40,,Write-ins,137
+Johnson,State House,40,,Over Votes,1
+Johnson,State House,40,,Under Votes,400
+Johnson,Ballots Cast,,,Ballots Cast,3660
+Johnson,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Johnson,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,694
+Johnson,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,3
+Johnson,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,122
+Johnson,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,2
+Johnson,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,607
+Johnson,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Johnson,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,823
+Laramie,U.S. Senate,,REP,Harriet Hageman,17269
+Laramie,U.S. Senate,,DEM,James Byrd,12920
+Laramie,U.S. Senate,,,Write-ins,192
+Laramie,U.S. Senate,,,Over Votes,3
+Laramie,U.S. Senate,,,Under Votes,257
+Laramie,U.S. House,,REP,Chuck Gray,13715
+Laramie,U.S. House,,DEM,Lisa Kinney,12537
+Laramie,U.S. House,,LIB,Shawn Johnson,2227
+Laramie,U.S. House,,CTRY,Jeffrey Haggit,1317
+Laramie,U.S. House,,,Write-ins,245
+Laramie,U.S. House,,,Over Votes,44
+Laramie,U.S. House,,,Under Votes,556
+Laramie,Governor,,REP,Eric Barlow,20529
+Laramie,Governor,,DEM,Kenneth R. Casner,5779
+Laramie,Governor,,CTRY,Rebecca Bextel,3878
+Laramie,Governor,,,Write-ins,212
+Laramie,Governor,,,Over Votes,6
+Laramie,Governor,,,Under Votes,237
+Laramie,Secretary of State,,REP,Robert Short,18837
+Laramie,Secretary of State,,DEM,Bryan McCarty,8680
+Laramie,Secretary of State,,CTRY,Tamara Trujillo,2587
+Laramie,Secretary of State,,,Write-ins,65
+Laramie,Secretary of State,,,Over Votes,1
+Laramie,Secretary of State,,,Under Votes,471
+Laramie,State Auditor,,REP,Kristi Racines,25880
+Laramie,State Auditor,,,Write-ins,985
+Laramie,State Auditor,,,Over Votes,2
+Laramie,State Auditor,,,Under Votes,3774
+Laramie,State Treasurer,,REP,Curt Meier,25973
+Laramie,State Treasurer,,,Write-ins,1003
+Laramie,State Treasurer,,,Over Votes,1
+Laramie,State Treasurer,,,Under Votes,3664
+Laramie,Superintendent of Public Instruction,,REP,Steve Harshman,20662
+Laramie,Superintendent of Public Instruction,,DEM,Ana Cordova,9126
+Laramie,Superintendent of Public Instruction,,,Write-ins,239
+Laramie,Superintendent of Public Instruction,,,Over Votes,4
+Laramie,Superintendent of Public Instruction,,,Under Votes,610
+Laramie,State Senate,5,REP,Lauren Schoenfeld,3357
+Laramie,State Senate,5,DEM,Ted Hanlon,1389
+Laramie,State Senate,5,,Write-ins,48
+Laramie,State Senate,5,,Over Votes,0
+Laramie,State Senate,5,,Under Votes,85
+Laramie,State Senate,6,REP,Taft Love,3199
+Laramie,State Senate,6,,Write-ins,144
+Laramie,State Senate,6,,Over Votes,0
+Laramie,State Senate,6,,Under Votes,399
+Laramie,State Senate,7,REP,Mark Rinne,3276
+Laramie,State Senate,7,DEM,Jim Lee,2257
+Laramie,State Senate,7,,Write-ins,84
+Laramie,State Senate,7,,Over Votes,0
+Laramie,State Senate,7,,Under Votes,164
+Laramie,State Senate,31,REP,Evie Brennan,3174
+Laramie,State Senate,31,DEM,Shifa Hamid,1479
+Laramie,State Senate,31,,Write-ins,50
+Laramie,State Senate,31,,Over Votes,1
+Laramie,State Senate,31,,Under Votes,118
+Laramie,State House,4,REP,Jeremy Haroldson,57
+Laramie,State House,4,,Write-ins,1
+Laramie,State House,4,,Over Votes,0
+Laramie,State House,4,,Under Votes,0
+Laramie,State House,7,REP,Bob Nicholas,1993
+Laramie,State House,7,DEM,Gavin Lobmeyer,1176
+Laramie,State House,7,,Write-ins,32
+Laramie,State House,7,,Over Votes,1
+Laramie,State House,7,,Under Votes,88
+Laramie,State House,8,REP,Luke Reiner,3120
+Laramie,State House,8,DEM,Brenda J Lyttle,927
+Laramie,State House,8,,Write-ins,38
+Laramie,State House,8,,Over Votes,0
+Laramie,State House,8,,Under Votes,83
+Laramie,State House,9,REP,Boyd O. Wiggam,1792
+Laramie,State House,9,DEM,Stephen D. Latham,1052
+Laramie,State House,9,,Write-ins,25
+Laramie,State House,9,,Over Votes,0
+Laramie,State House,9,,Under Votes,73
+Laramie,State House,10,REP,Justin Fornstrom,2911
+Laramie,State House,10,CTRY,Tony Perry,579
+Laramie,State House,10,,Write-ins,37
+Laramie,State House,10,,Over Votes,0
+Laramie,State House,10,,Under Votes,157
+Laramie,State House,11,REP,Dan McIntosh,1027
+Laramie,State House,11,DEM,Britney Tennant,1080
+Laramie,State House,11,LIB,Ryan Shollenberger,152
+Laramie,State House,11,,Write-ins,3
+Laramie,State House,11,,Over Votes,2
+Laramie,State House,11,,Under Votes,33
+Laramie,State House,12,REP,Clarence Styvar,1360
+Laramie,State House,12,,Write-ins,98
+Laramie,State House,12,,Over Votes,0
+Laramie,State House,12,,Under Votes,274
+Laramie,State House,41,REP,Erin Edwards,1602
+Laramie,State House,41,DEM,Stacy Becker,1137
+Laramie,State House,41,,Write-ins,54
+Laramie,State House,41,,Over Votes,0
+Laramie,State House,41,,Under Votes,46
+Laramie,State House,42,REP,Rob Geringer,2376
+Laramie,State House,42,DEM,Jim VanDyke,695
+Laramie,State House,42,,Write-ins,30
+Laramie,State House,42,,Over Votes,0
+Laramie,State House,42,,Under Votes,46
+Laramie,State House,43,REP,Jessica Crowder,2443
+Laramie,State House,43,,Write-ins,128
+Laramie,State House,43,,Over Votes,0
+Laramie,State House,43,,Under Votes,327
+Laramie,State House,44,REP,Lee Filer,1256
+Laramie,State House,44,,Write-ins,132
+Laramie,State House,44,,Over Votes,0
+Laramie,State House,44,,Under Votes,274
+Laramie,State House,61,REP,Andrew Server,1515
+Laramie,State House,61,,Write-ins,103
+Laramie,State House,61,,Over Votes,0
+Laramie,State House,61,,Under Votes,306
+Laramie,Ballots Cast,,,Ballots Cast,30641
+Laramie,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Laramie,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,2810
+Laramie,"Circuit Court Judge, First Judicial District Sean C. Chambers",,,Over Votes,0
+Laramie,"Circuit Court Judge, First Judicial District Sean C. Chambers",,,Under Votes,2722
+Laramie,"Circuit Court Judge, First Judicial District Timothy (TJ) Forwood",,,Over Votes,1
+Laramie,"Circuit Court Judge, First Judicial District Timothy (TJ) Forwood",,,Under Votes,2661
+Laramie,"District Court Judge, First Judicial District Nathaniel S. Hibben",,,Over Votes,1
+Laramie,"District Court Judge, First Judicial District Nathaniel S. Hibben",,,Under Votes,2711
+Laramie,"District Court Judge, First Judicial District Robin S. Cooley",,,Over Votes,0
+Laramie,"District Court Judge, First Judicial District Robin S. Cooley",,,Under Votes,2516
+Laramie,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,12
+Laramie,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,845
+Laramie,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Laramie,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,2370
+Laramie,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,2
+Laramie,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,2378
+Lincoln,U.S. Senate,,REP,Harriet Hageman,5835
+Lincoln,U.S. Senate,,DEM,James Byrd,1526
+Lincoln,U.S. Senate,,,Write-ins,30
+Lincoln,U.S. Senate,,,Over Votes,2
+Lincoln,U.S. Senate,,,Under Votes,122
+Lincoln,U.S. House,,REP,Chuck Gray,4810
+Lincoln,U.S. House,,DEM,Lisa Kinney,1495
+Lincoln,U.S. House,,LIB,Shawn Johnson,529
+Lincoln,U.S. House,,CTRY,Jeffrey Haggit,307
+Lincoln,U.S. House,,,Write-ins,46
+Lincoln,U.S. House,,,Over Votes,50
+Lincoln,U.S. House,,,Under Votes,278
+Lincoln,Governor,,REP,Eric Barlow,5226
+Lincoln,Governor,,DEM,Kenneth R. Casner,807
+Lincoln,Governor,,CTRY,Rebecca Bextel,1298
+Lincoln,Governor,,,Write-ins,44
+Lincoln,Governor,,,Over Votes,3
+Lincoln,Governor,,,Under Votes,137
+Lincoln,Secretary of State,,REP,Robert Short,5443
+Lincoln,Secretary of State,,DEM,Bryan McCarty,1146
+Lincoln,Secretary of State,,CTRY,Tamara Trujillo,617
+Lincoln,Secretary of State,,,Write-ins,12
+Lincoln,Secretary of State,,,Over Votes,4
+Lincoln,Secretary of State,,,Under Votes,293
+Lincoln,State Auditor,,REP,Kristi Racines,6296
+Lincoln,State Auditor,,,Write-ins,51
+Lincoln,State Auditor,,,Over Votes,1
+Lincoln,State Auditor,,,Under Votes,1167
+Lincoln,State Treasurer,,REP,Curt Meier,6252
+Lincoln,State Treasurer,,,Write-ins,73
+Lincoln,State Treasurer,,,Over Votes,1
+Lincoln,State Treasurer,,,Under Votes,1189
+Lincoln,Superintendent of Public Instruction,,REP,Steve Harshman,5922
+Lincoln,Superintendent of Public Instruction,,DEM,Ana Cordova,1254
+Lincoln,Superintendent of Public Instruction,,,Write-ins,35
+Lincoln,Superintendent of Public Instruction,,,Over Votes,2
+Lincoln,Superintendent of Public Instruction,,,Under Votes,302
+Lincoln,State House,18,REP,Kenneth D Roberts,1412
+Lincoln,State House,18,,Write-ins,39
+Lincoln,State House,18,,Over Votes,0
+Lincoln,State House,18,,Under Votes,118
+Lincoln,State House,20,REP,Albert Sommers,154
+Lincoln,State House,20,,Write-ins,19
+Lincoln,State House,20,,Over Votes,0
+Lincoln,State House,20,,Under Votes,76
+Lincoln,State House,21,REP,McKay L. Erickson,3159
+Lincoln,State House,21,,Write-ins,44
+Lincoln,State House,21,,Over Votes,0
+Lincoln,State House,21,,Under Votes,299
+Lincoln,State House,22,REP,Andrew Byron,1656
+Lincoln,State House,22,,Write-ins,53
+Lincoln,State House,22,,Over Votes,0
+Lincoln,State House,22,,Under Votes,486
+Lincoln,Ballots Cast,,,Ballots Cast,7515
+Lincoln,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,2
+Lincoln,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,1593
+Lincoln,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Lincoln,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,1563
+Lincoln,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,2
+Lincoln,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,1515
+Lincoln,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,9
+Lincoln,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,251
+Lincoln,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,3
+Lincoln,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,1536
+Lincoln,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Lincoln,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,1521
+Natrona,U.S. Senate,,REP,Harriet Hageman,14246
+Natrona,U.S. Senate,,DEM,James Byrd,7690
+Natrona,U.S. Senate,,,Write-ins,129
+Natrona,U.S. Senate,,,Over Votes,5
+Natrona,U.S. Senate,,,Under Votes,410
+Natrona,U.S. House,,REP,Chuck Gray,11210
+Natrona,U.S. House,,DEM,Lisa Kinney,7017
+Natrona,U.S. House,,LIB,Shawn Johnson,2242
+Natrona,U.S. House,,CTRY,Jeffrey Haggit,935
+Natrona,U.S. House,,,Write-ins,146
+Natrona,U.S. House,,,Over Votes,181
+Natrona,U.S. House,,,Under Votes,749
+Natrona,Governor,,REP,Eric Barlow,14871
+Natrona,Governor,,DEM,Kenneth R. Casner,3209
+Natrona,Governor,,CTRY,Rebecca Bextel,3893
+Natrona,Governor,,,Write-ins,142
+Natrona,Governor,,,Over Votes,9
+Natrona,Governor,,,Under Votes,356
+Natrona,Secretary of State,,REP,Robert Short,14678
+Natrona,Secretary of State,,DEM,Bryan McCarty,4773
+Natrona,Secretary of State,,CTRY,Tamara Trujillo,2039
+Natrona,Secretary of State,,,Write-ins,107
+Natrona,Secretary of State,,,Over Votes,8
+Natrona,Secretary of State,,,Under Votes,875
+Natrona,State Auditor,,REP,Kristi Racines,17733
+Natrona,State Auditor,,,Write-ins,243
+Natrona,State Auditor,,,Over Votes,5
+Natrona,State Auditor,,,Under Votes,4499
+Natrona,State Treasurer,,REP,Curt Meier,17409
+Natrona,State Treasurer,,,Write-ins,463
+Natrona,State Treasurer,,,Over Votes,3
+Natrona,State Treasurer,,,Under Votes,4605
+Natrona,Superintendent of Public Instruction,,REP,Steve Harshman,16563
+Natrona,Superintendent of Public Instruction,,DEM,Ana Cordova,4513
+Natrona,Superintendent of Public Instruction,,,Write-ins,439
+Natrona,Superintendent of Public Instruction,,,Over Votes,9
+Natrona,Superintendent of Public Instruction,,,Under Votes,956
+Natrona,State Senate,27,REP,Kevin Helling,4392
+Natrona,State Senate,27,,Write-ins,95
+Natrona,State Senate,27,,Over Votes,0
+Natrona,State Senate,27,,Under Votes,1026
+Natrona,State Senate,29,REP,Lisa Engebretsen,4531
+Natrona,State Senate,29,,Write-ins,204
+Natrona,State Senate,29,,Over Votes,1
+Natrona,State Senate,29,,Under Votes,1161
+Natrona,State House,35,REP,Christopher Dresang,2642
+Natrona,State House,35,,Write-ins,98
+Natrona,State House,35,,Over Votes,0
+Natrona,State House,35,,Under Votes,550
+Natrona,State House,36,REP,Art Washut,1377
+Natrona,State House,36,DEM,Stewart McAdoo,707
+Natrona,State House,36,,Write-ins,14
+Natrona,State House,36,,Over Votes,2
+Natrona,State House,36,,Under Votes,123
+Natrona,State House,37,REP,Brian Costello,2468
+Natrona,State House,37,DEM,Betsy Erickson,927
+Natrona,State House,37,,Write-ins,51
+Natrona,State House,37,,Over Votes,1
+Natrona,State House,37,,Under Votes,199
+Natrona,State House,38,REP,Robert L. Hendry,1783
+Natrona,State House,38,DEM,Catherine McQueen,602
+Natrona,State House,38,,Write-ins,69
+Natrona,State House,38,,Over Votes,2
+Natrona,State House,38,,Under Votes,135
+Natrona,State House,56,REP,Elissa Campbell,2098
+Natrona,State House,56,,Write-ins,88
+Natrona,State House,56,,Over Votes,0
+Natrona,State House,56,,Under Votes,611
+Natrona,State House,57,REP,Julie Jarvis,1277
+Natrona,State House,57,DEM,Luc Colgrove,479
+Natrona,State House,57,,Write-ins,50
+Natrona,State House,57,,Over Votes,3
+Natrona,State House,57,,Under Votes,92
+Natrona,State House,58,REP,Bill Allemand,1401
+Natrona,State House,58,DEM,Keenan Morgan,571
+Natrona,State House,58,LIB,Joseph Porambo,227
+Natrona,State House,58,,Write-ins,18
+Natrona,State House,58,,Over Votes,5
+Natrona,State House,58,,Under Votes,124
+Natrona,State House,59,REP,J.R. Riggins,1407
+Natrona,State House,59,DEM,Laurie Longtine,702
+Natrona,State House,59,,Write-ins,21
+Natrona,State House,59,,Over Votes,2
+Natrona,State House,59,,Under Votes,119
+Natrona,State House,62,REP,Kevin J. Campbell,1122
+Natrona,State House,62,,Write-ins,21
+Natrona,State House,62,,Over Votes,0
+Natrona,State House,62,,Under Votes,292
+Natrona,Ballots Cast,,,Ballots Cast,22480
+Natrona,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,5
+Natrona,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,4212
+Natrona,"Circuit Court Judge, Seventh Judicial District Cynthia Sweet",,,Over Votes,2
+Natrona,"Circuit Court Judge, Seventh Judicial District Cynthia Sweet",,,Under Votes,4142
+Natrona,"District Court Judge, Seventh Judicial District Daniel Forgey",,,Over Votes,2
+Natrona,"District Court Judge, Seventh Judicial District Daniel Forgey",,,Under Votes,3430
+Natrona,"District Court Judge, Seventh Judicial District Kerri M. Johnson",,,Over Votes,3
+Natrona,"District Court Judge, Seventh Judicial District Kerri M. Johnson",,,Under Votes,3739
+Natrona,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,18
+Natrona,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,590
+Natrona,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,5
+Natrona,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,3758
+Natrona,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,5
+Natrona,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,3965
+Niobrara,U.S. Senate,,REP,Harriet Hageman,800
+Niobrara,U.S. Senate,,DEM,James Byrd,125
+Niobrara,U.S. Senate,,,Write-ins,1
+Niobrara,U.S. Senate,,,Over Votes,0
+Niobrara,U.S. Senate,,,Under Votes,22
+Niobrara,U.S. House,,REP,Chuck Gray,616
+Niobrara,U.S. House,,DEM,Lisa Kinney,136
+Niobrara,U.S. House,,LIB,Shawn Johnson,64
+Niobrara,U.S. House,,CTRY,Jeffrey Haggit,53
+Niobrara,U.S. House,,,Write-ins,6
+Niobrara,U.S. House,,,Over Votes,5
+Niobrara,U.S. House,,,Under Votes,68
+Niobrara,Governor,,REP,Eric Barlow,659
+Niobrara,Governor,,DEM,Kenneth R. Casner,44
+Niobrara,Governor,,CTRY,Rebecca Bextel,199
+Niobrara,Governor,,,Write-ins,6
+Niobrara,Governor,,,Over Votes,1
+Niobrara,Governor,,,Under Votes,39
+Niobrara,Secretary of State,,REP,Robert Short,762
+Niobrara,Secretary of State,,DEM,Bryan McCarty,68
+Niobrara,Secretary of State,,CTRY,Tamara Trujillo,55
+Niobrara,Secretary of State,,,Write-ins,1
+Niobrara,Secretary of State,,,Over Votes,1
+Niobrara,Secretary of State,,,Under Votes,61
+Niobrara,State Auditor,,REP,Kristi Racines,839
+Niobrara,State Auditor,,,Write-ins,2
+Niobrara,State Auditor,,,Over Votes,0
+Niobrara,State Auditor,,,Under Votes,107
+Niobrara,State Treasurer,,REP,Curt Meier,823
+Niobrara,State Treasurer,,,Write-ins,9
+Niobrara,State Treasurer,,,Over Votes,0
+Niobrara,State Treasurer,,,Under Votes,116
+Niobrara,Superintendent of Public Instruction,,REP,Steve Harshman,802
+Niobrara,Superintendent of Public Instruction,,DEM,Ana Cordova,78
+Niobrara,Superintendent of Public Instruction,,,Write-ins,2
+Niobrara,Superintendent of Public Instruction,,,Over Votes,0
+Niobrara,Superintendent of Public Instruction,,,Under Votes,66
+Niobrara,State Senate,3,REP,Cheri E Steinmetz,808
+Niobrara,State Senate,3,,Write-ins,6
+Niobrara,State Senate,3,,Over Votes,1
+Niobrara,State Senate,3,,Under Votes,133
+Niobrara,State House,2,REP,JD Williams,803
+Niobrara,State House,2,,Write-ins,21
+Niobrara,State House,2,,Over Votes,0
+Niobrara,State House,2,,Under Votes,124
+Niobrara,Ballots Cast,,,Ballots Cast,948
+Niobrara,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Niobrara,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,181
+Niobrara,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,0
+Niobrara,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,160
+Niobrara,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Niobrara,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,193
+Niobrara,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,2
+Niobrara,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,60
+Niobrara,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Niobrara,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,170
+Niobrara,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Niobrara,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,178
+Park,U.S. Senate,,REP,Harriet Hageman,8701
+Park,U.S. Senate,,DEM,James Byrd,3153
+Park,U.S. Senate,,,Write-ins,73
+Park,U.S. Senate,,,Over Votes,7
+Park,U.S. Senate,,,Under Votes,259
+Park,U.S. House,,REP,Chuck Gray,7473
+Park,U.S. House,,DEM,Lisa Kinney,2945
+Park,U.S. House,,LIB,Shawn Johnson,790
+Park,U.S. House,,CTRY,Jeffrey Haggit,441
+Park,U.S. House,,,Write-ins,72
+Park,U.S. House,,,Over Votes,73
+Park,U.S. House,,,Under Votes,399
+Park,Governor,,REP,Eric Barlow,7769
+Park,Governor,,DEM,Kenneth R. Casner,1128
+Park,Governor,,CTRY,Rebecca Bextel,3005
+Park,Governor,,,Write-ins,84
+Park,Governor,,,Over Votes,14
+Park,Governor,,,Under Votes,193
+Park,Secretary of State,,REP,Robert Short,8498
+Park,Secretary of State,,DEM,Bryan McCarty,1868
+Park,Secretary of State,,CTRY,Tamara Trujillo,1307
+Park,Secretary of State,,,Write-ins,42
+Park,Secretary of State,,,Over Votes,12
+Park,Secretary of State,,,Under Votes,466
+Park,State Auditor,,REP,Kristi Racines,10208
+Park,State Auditor,,,Write-ins,86
+Park,State Auditor,,,Over Votes,2
+Park,State Auditor,,,Under Votes,1897
+Park,State Treasurer,,REP,Curt Meier,10198
+Park,State Treasurer,,,Write-ins,105
+Park,State Treasurer,,,Over Votes,2
+Park,State Treasurer,,,Under Votes,1888
+Park,Superintendent of Public Instruction,,REP,Steve Harshman,9595
+Park,Superintendent of Public Instruction,,DEM,Ana Cordova,1881
+Park,Superintendent of Public Instruction,,,Write-ins,83
+Park,Superintendent of Public Instruction,,,Over Votes,7
+Park,Superintendent of Public Instruction,,,Under Votes,627
+Park,State Senate,19,REP,R. J. Kost,2749
+Park,State Senate,19,,Write-ins,203
+Park,State Senate,19,,Over Votes,1
+Park,State Senate,19,,Under Votes,608
+Park,State House,24,REP,Quin Blair,3029
+Park,State House,24,,Write-ins,111
+Park,State House,24,,Over Votes,0
+Park,State House,24,,Under Votes,606
+Park,State House,25,REP,John Wetzel,2543
+Park,State House,25,,Write-ins,125
+Park,State House,25,,Over Votes,1
+Park,State House,25,,Under Votes,575
+Park,State House,26,REP,Dalton Banks,256
+Park,State House,26,DEM,Ralph Nieder-Westermann,33
+Park,State House,26,,Write-ins,0
+Park,State House,26,,Over Votes,0
+Park,State House,26,,Under Votes,28
+Park,State House,28,REP,Allen Hogg,692
+Park,State House,28,DEM,Larry Alwin,73
+Park,State House,28,,Write-ins,8
+Park,State House,28,,Over Votes,0
+Park,State House,28,,Under Votes,33
+Park,State House,50,REP,David Hill,3213
+Park,State House,50,LIB,Carrie Satterwhite,523
+Park,State House,50,,Write-ins,37
+Park,State House,50,,Over Votes,5
+Park,State House,50,,Under Votes,302
+Park,Ballots Cast,,,Ballots Cast,12193
+Park,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Park,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,2591
+Park,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,3
+Park,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,2172
+Park,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,15
+Park,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,497
+Park,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,6
+Park,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,2265
+Park,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,23
+Park,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,2360
+Platte,U.S. Senate,,REP,Harriet Hageman,2789
+Platte,U.S. Senate,,DEM,James Byrd,727
+Platte,U.S. Senate,,,Write-ins,21
+Platte,U.S. Senate,,,Over Votes,1
+Platte,U.S. Senate,,,Under Votes,63
+Platte,U.S. House,,REP,Chuck Gray,2259
+Platte,U.S. House,,DEM,Lisa Kinney,721
+Platte,U.S. House,,LIB,Shawn Johnson,223
+Platte,U.S. House,,CTRY,Jeffrey Haggit,197
+Platte,U.S. House,,,Write-ins,19
+Platte,U.S. House,,,Over Votes,46
+Platte,U.S. House,,,Under Votes,136
+Platte,Governor,,REP,Eric Barlow,2283
+Platte,Governor,,DEM,Kenneth R. Casner,334
+Platte,Governor,,CTRY,Rebecca Bextel,870
+Platte,Governor,,,Write-ins,44
+Platte,Governor,,,Over Votes,2
+Platte,Governor,,,Under Votes,68
+Platte,Secretary of State,,REP,Robert Short,2629
+Platte,Secretary of State,,DEM,Bryan McCarty,510
+Platte,Secretary of State,,CTRY,Tamara Trujillo,315
+Platte,Secretary of State,,,Write-ins,13
+Platte,Secretary of State,,,Over Votes,1
+Platte,Secretary of State,,,Under Votes,133
+Platte,State Auditor,,REP,Kristi Racines,3108
+Platte,State Auditor,,,Write-ins,27
+Platte,State Auditor,,,Over Votes,0
+Platte,State Auditor,,,Under Votes,466
+Platte,State Treasurer,,REP,Curt Meier,3067
+Platte,State Treasurer,,,Write-ins,40
+Platte,State Treasurer,,,Over Votes,0
+Platte,State Treasurer,,,Under Votes,494
+Platte,Superintendent of Public Instruction,,REP,Steve Harshman,2861
+Platte,Superintendent of Public Instruction,,DEM,Ana Cordova,513
+Platte,Superintendent of Public Instruction,,,Write-ins,20
+Platte,Superintendent of Public Instruction,,,Over Votes,0
+Platte,Superintendent of Public Instruction,,,Under Votes,207
+Platte,State Senate,6,REP,Taft Love,2943
+Platte,State Senate,6,,Write-ins,135
+Platte,State Senate,6,,Over Votes,0
+Platte,State Senate,6,,Under Votes,523
+Platte,State House,4,REP,Jeremy Haroldson,2476
+Platte,State House,4,,Write-ins,272
+Platte,State House,4,,Over Votes,0
+Platte,State House,4,,Under Votes,853
+Platte,Ballots Cast,,,Ballots Cast,3601
+Platte,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Platte,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,582
+Platte,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Over Votes,1
+Platte,"Circuit Court Judge, Eighth Judicial District Clark C. Allan",,,Under Votes,561
+Platte,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Over Votes,0
+Platte,"Circuit Court Judge, Eighth Judicial District Jacqueline K. Brown",,,Under Votes,547
+Platte,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,10
+Platte,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,145
+Platte,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,2
+Platte,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,524
+Platte,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Platte,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,648
+Sheridan,U.S. Senate,,REP,Harriet Hageman,8073
+Sheridan,U.S. Senate,,DEM,James Byrd,3966
+Sheridan,U.S. Senate,,,Write-ins,78
+Sheridan,U.S. Senate,,,Over Votes,4
+Sheridan,U.S. Senate,,,Under Votes,232
+Sheridan,U.S. House,,REP,Chuck Gray,6801
+Sheridan,U.S. House,,DEM,Lisa Kinney,3795
+Sheridan,U.S. House,,LIB,Shawn Johnson,737
+Sheridan,U.S. House,,CTRY,Jeffrey Haggit,437
+Sheridan,U.S. House,,,Write-ins,72
+Sheridan,U.S. House,,,Over Votes,78
+Sheridan,U.S. House,,,Under Votes,433
+Sheridan,Governor,,REP,Eric Barlow,8418
+Sheridan,Governor,,DEM,Kenneth R. Casner,1274
+Sheridan,Governor,,CTRY,Rebecca Bextel,2370
+Sheridan,Governor,,,Write-ins,103
+Sheridan,Governor,,,Over Votes,6
+Sheridan,Governor,,,Under Votes,182
+Sheridan,Secretary of State,,REP,Robert Short,8211
+Sheridan,Secretary of State,,DEM,Bryan McCarty,2583
+Sheridan,Secretary of State,,CTRY,Tamara Trujillo,984
+Sheridan,Secretary of State,,,Write-ins,60
+Sheridan,Secretary of State,,,Over Votes,9
+Sheridan,Secretary of State,,,Under Votes,506
+Sheridan,State Auditor,,REP,Kristi Racines,10148
+Sheridan,State Auditor,,,Write-ins,84
+Sheridan,State Auditor,,,Over Votes,1
+Sheridan,State Auditor,,,Under Votes,2120
+Sheridan,State Treasurer,,REP,Curt Meier,10025
+Sheridan,State Treasurer,,,Write-ins,187
+Sheridan,State Treasurer,,,Over Votes,0
+Sheridan,State Treasurer,,,Under Votes,2141
+Sheridan,Superintendent of Public Instruction,,REP,Steve Harshman,9094
+Sheridan,Superintendent of Public Instruction,,DEM,Ana Cordova,2450
+Sheridan,Superintendent of Public Instruction,,,Write-ins,239
+Sheridan,Superintendent of Public Instruction,,,Over Votes,2
+Sheridan,Superintendent of Public Instruction,,,Under Votes,568
+Sheridan,State Senate,21,REP,Melissa Butcher,6656
+Sheridan,State Senate,21,,Write-ins,294
+Sheridan,State Senate,21,,Over Votes,2
+Sheridan,State Senate,21,,Under Votes,1299
+Sheridan,State House,29,REP,Myca Sturtevant,2537
+Sheridan,State House,29,,Write-ins,94
+Sheridan,State House,29,,Over Votes,2
+Sheridan,State House,29,,Under Votes,555
+Sheridan,State House,30,REP,Ryan Koltiska,2963
+Sheridan,State House,30,,Write-ins,142
+Sheridan,State House,30,,Over Votes,0
+Sheridan,State House,30,,Under Votes,418
+Sheridan,State House,40,REP,Marilyn Connolly,555
+Sheridan,State House,40,,Write-ins,17
+Sheridan,State House,40,,Over Votes,0
+Sheridan,State House,40,,Under Votes,123
+Sheridan,State House,51,REP,Laurie Bratten,3774
+Sheridan,State House,51,,Write-ins,211
+Sheridan,State House,51,,Over Votes,3
+Sheridan,State House,51,,Under Votes,959
+Sheridan,Ballots Cast,,,Ballots Cast,12353
+Sheridan,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,5
+Sheridan,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,2416
+Sheridan,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,18
+Sheridan,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,336
+Sheridan,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,4
+Sheridan,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,2137
+Sheridan,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,5
+Sheridan,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,2380
+Sublette,U.S. Senate,,REP,Harriet Hageman,2657
+Sublette,U.S. Senate,,DEM,James Byrd,989
+Sublette,U.S. Senate,,,Write-ins,26
+Sublette,U.S. Senate,,,Over Votes,2
+Sublette,U.S. Senate,,,Under Votes,101
+Sublette,U.S. House,,REP,Chuck Gray,2211
+Sublette,U.S. House,,DEM,Lisa Kinney,858
+Sublette,U.S. House,,LIB,Shawn Johnson,323
+Sublette,U.S. House,,CTRY,Jeffrey Haggit,165
+Sublette,U.S. House,,,Write-ins,32
+Sublette,U.S. House,,,Over Votes,16
+Sublette,U.S. House,,,Under Votes,170
+Sublette,Governor,,REP,Eric Barlow,2779
+Sublette,Governor,,DEM,Kenneth R. Casner,305
+Sublette,Governor,,CTRY,Rebecca Bextel,609
+Sublette,Governor,,,Write-ins,21
+Sublette,Governor,,,Over Votes,1
+Sublette,Governor,,,Under Votes,60
+Sublette,Secretary of State,,REP,Robert Short,2749
+Sublette,Secretary of State,,DEM,Bryan McCarty,559
+Sublette,Secretary of State,,CTRY,Tamara Trujillo,272
+Sublette,Secretary of State,,,Write-ins,6
+Sublette,Secretary of State,,,Over Votes,1
+Sublette,Secretary of State,,,Under Votes,188
+Sublette,State Auditor,,REP,Kristi Racines,3216
+Sublette,State Auditor,,,Write-ins,27
+Sublette,State Auditor,,,Over Votes,0
+Sublette,State Auditor,,,Under Votes,532
+Sublette,State Treasurer,,REP,Curt Meier,3254
+Sublette,State Treasurer,,,Write-ins,29
+Sublette,State Treasurer,,,Over Votes,0
+Sublette,State Treasurer,,,Under Votes,492
+Sublette,Superintendent of Public Instruction,,REP,Steve Harshman,2960
+Sublette,Superintendent of Public Instruction,,DEM,Ana Cordova,623
+Sublette,Superintendent of Public Instruction,,,Write-ins,9
+Sublette,Superintendent of Public Instruction,,,Over Votes,1
+Sublette,Superintendent of Public Instruction,,,Under Votes,182
+Sublette,State House,20,REP,Albert Sommers,3195
+Sublette,State House,20,,Write-ins,129
+Sublette,State House,20,,Over Votes,1
+Sublette,State House,20,,Under Votes,450
+Sublette,Ballots Cast,,,Ballots Cast,3775
+Sublette,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Sublette,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,882
+Sublette,"Circuit Court Judge, Ninth Judicial District Erin E. Weisman",,,Over Votes,3
+Sublette,"Circuit Court Judge, Ninth Judicial District Erin E. Weisman",,,Under Votes,849
+Sublette,"Circuit Court Judge, Ninth Judicial District Jefferson Boone Coombs",,,Over Votes,1
+Sublette,"Circuit Court Judge, Ninth Judicial District Jefferson Boone Coombs",,,Under Votes,894
+Sublette,"District Court Judge, Ninth Judicial District Jason M. Conder",,,Over Votes,1
+Sublette,"District Court Judge, Ninth Judicial District Jason M. Conder",,,Under Votes,818
+Sublette,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,2
+Sublette,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,99
+Sublette,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Sublette,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,749
+Sublette,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Sublette,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,756
+Sweetwater,U.S. Senate,,REP,Harriet Hageman,7241
+Sweetwater,U.S. Senate,,DEM,James Byrd,3767
+Sweetwater,U.S. Senate,,,Write-ins,35
+Sweetwater,U.S. Senate,,,Over Votes,8
+Sweetwater,U.S. Senate,,,Under Votes,226
+Sweetwater,U.S. House,,REP,Chuck Gray,6013
+Sweetwater,U.S. House,,DEM,Lisa Kinney,3425
+Sweetwater,U.S. House,,LIB,Shawn Johnson,734
+Sweetwater,U.S. House,,CTRY,Jeffrey Haggit,596
+Sweetwater,U.S. House,,,Write-ins,33
+Sweetwater,U.S. House,,,Over Votes,97
+Sweetwater,U.S. House,,,Under Votes,379
+Sweetwater,Governor,,REP,Eric Barlow,7436
+Sweetwater,Governor,,DEM,Kenneth R. Casner,1952
+Sweetwater,Governor,,CTRY,Rebecca Bextel,1626
+Sweetwater,Governor,,,Write-ins,66
+Sweetwater,Governor,,,Over Votes,5
+Sweetwater,Governor,,,Under Votes,192
+Sweetwater,Secretary of State,,REP,Robert Short,7045
+Sweetwater,Secretary of State,,DEM,Bryan McCarty,2883
+Sweetwater,Secretary of State,,CTRY,Tamara Trujillo,843
+Sweetwater,Secretary of State,,,Write-ins,21
+Sweetwater,Secretary of State,,,Over Votes,4
+Sweetwater,Secretary of State,,,Under Votes,481
+Sweetwater,State Auditor,,REP,Kristi Racines,9047
+Sweetwater,State Auditor,,,Write-ins,161
+Sweetwater,State Auditor,,,Over Votes,2
+Sweetwater,State Auditor,,,Under Votes,2067
+Sweetwater,State Treasurer,,REP,Curt Meier,8998
+Sweetwater,State Treasurer,,,Write-ins,193
+Sweetwater,State Treasurer,,,Over Votes,3
+Sweetwater,State Treasurer,,,Under Votes,2083
+Sweetwater,Superintendent of Public Instruction,,REP,Steve Harshman,7662
+Sweetwater,Superintendent of Public Instruction,,DEM,Ana Cordova,3102
+Sweetwater,Superintendent of Public Instruction,,,Write-ins,60
+Sweetwater,Superintendent of Public Instruction,,,Over Votes,5
+Sweetwater,Superintendent of Public Instruction,,,Under Votes,448
+Sweetwater,State Senate,11,REP,Bob Davis,535
+Sweetwater,State Senate,11,DEM,Jim Wilson,167
+Sweetwater,State Senate,11,CTRY,Don VanMatre,51
+Sweetwater,State Senate,11,,Write-ins,2
+Sweetwater,State Senate,11,,Over Votes,1
+Sweetwater,State Senate,11,,Under Votes,37
+Sweetwater,State Senate,13,REP,Stacy Jones,3789
+Sweetwater,State Senate,13,,Write-ins,107
+Sweetwater,State Senate,13,,Over Votes,2
+Sweetwater,State Senate,13,,Under Votes,951
+Sweetwater,State House,15,REP,Pamela Thayer,28
+Sweetwater,State House,15,CTRY,Cheryl Hulme,6
+Sweetwater,State House,15,,Write-ins,0
+Sweetwater,State House,15,,Over Votes,0
+Sweetwater,State House,15,,Under Votes,0
+Sweetwater,State House,17,REP,Elizabeth Bingham,1426
+Sweetwater,State House,17,DEM,Rah Reinholz,692
+Sweetwater,State House,17,,Write-ins,11
+Sweetwater,State House,17,,Over Votes,0
+Sweetwater,State House,17,,Under Votes,97
+Sweetwater,State House,18,REP,Kenneth D Roberts,879
+Sweetwater,State House,18,,Write-ins,28
+Sweetwater,State House,18,,Over Votes,0
+Sweetwater,State House,18,,Under Votes,208
+Sweetwater,State House,39,REP,Cody Wylie,1872
+Sweetwater,State House,39,,Write-ins,51
+Sweetwater,State House,39,,Over Votes,0
+Sweetwater,State House,39,,Under Votes,477
+Sweetwater,State House,47,REP,Eamon O'Toole,603
+Sweetwater,State House,47,,Write-ins,9
+Sweetwater,State House,47,,Over Votes,0
+Sweetwater,State House,47,,Under Votes,147
+Sweetwater,State House,48,REP,James Wamsley,1568
+Sweetwater,State House,48,DEM,Suzie Schmid,639
+Sweetwater,State House,48,,Write-ins,24
+Sweetwater,State House,48,,Over Votes,0
+Sweetwater,State House,48,,Under Votes,63
+Sweetwater,State House,60,REP,Tony Niemiec,1848
+Sweetwater,State House,60,,Write-ins,98
+Sweetwater,State House,60,,Over Votes,1
+Sweetwater,State House,60,,Under Votes,502
+Sweetwater,Ballots Cast,,,Ballots Cast,11277
+Sweetwater,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,3
+Sweetwater,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,1950
+Sweetwater,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,3
+Sweetwater,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,1675
+Sweetwater,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,4
+Sweetwater,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,1692
+Sweetwater,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,12
+Sweetwater,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,353
+Sweetwater,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,4
+Sweetwater,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,1745
+Sweetwater,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Sweetwater,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,1883
+Teton,U.S. Senate,,REP,Harriet Hageman,2744
+Teton,U.S. Senate,,DEM,James Byrd,7557
+Teton,U.S. Senate,,,Write-ins,71
+Teton,U.S. Senate,,,Over Votes,14
+Teton,U.S. Senate,,,Under Votes,149
+Teton,U.S. House,,REP,Chuck Gray,2372
+Teton,U.S. House,,DEM,Lisa Kinney,7098
+Teton,U.S. House,,LIB,Shawn Johnson,557
+Teton,U.S. House,,CTRY,Jeffrey Haggit,148
+Teton,U.S. House,,,Write-ins,28
+Teton,U.S. House,,,Over Votes,87
+Teton,U.S. House,,,Under Votes,245
+Teton,Governor,,REP,Eric Barlow,6153
+Teton,Governor,,DEM,Kenneth R. Casner,3505
+Teton,Governor,,CTRY,Rebecca Bextel,725
+Teton,Governor,,,Write-ins,21
+Teton,Governor,,,Over Votes,12
+Teton,Governor,,,Under Votes,119
+Teton,Secretary of State,,REP,Robert Short,3818
+Teton,Secretary of State,,DEM,Bryan McCarty,5942
+Teton,Secretary of State,,CTRY,Tamara Trujillo,369
+Teton,Secretary of State,,,Write-ins,3
+Teton,Secretary of State,,,Over Votes,7
+Teton,Secretary of State,,,Under Votes,396
+Teton,State Auditor,,REP,Kristi Racines,6452
+Teton,State Auditor,,,Write-ins,147
+Teton,State Auditor,,,Over Votes,0
+Teton,State Auditor,,,Under Votes,3936
+Teton,State Treasurer,,REP,Curt Meier,6330
+Teton,State Treasurer,,,Write-ins,160
+Teton,State Treasurer,,,Over Votes,1
+Teton,State Treasurer,,,Under Votes,4044
+Teton,Superintendent of Public Instruction,,REP,Steve Harshman,3805
+Teton,Superintendent of Public Instruction,,DEM,Ana Cordova,6192
+Teton,Superintendent of Public Instruction,,,Write-ins,8
+Teton,Superintendent of Public Instruction,,,Over Votes,3
+Teton,Superintendent of Public Instruction,,,Under Votes,527
+Teton,State Senate,17,DEM,Mike Gierau,6662
+Teton,State Senate,17,,Write-ins,161
+Teton,State Senate,17,,Over Votes,0
+Teton,State Senate,17,,Under Votes,1651
+Teton,State House,16,DEM,Mike Yin,2875
+Teton,State House,16,,Write-ins,65
+Teton,State House,16,,Over Votes,0
+Teton,State House,16,,Under Votes,530
+Teton,State House,22,REP,Andrew P Byron,1399
+Teton,State House,22,,Write-ins,41
+Teton,State House,22,,Over Votes,1
+Teton,State House,22,,Under Votes,620
+Teton,State House,23,REP,Shannon A. Brennan,1598
+Teton,State House,23,DEM,Liz Storer,3274
+Teton,State House,23,,Write-ins,2
+Teton,State House,23,,Over Votes,1
+Teton,State House,23,,Under Votes,129
+Teton,Ballots Cast,,,Ballots Cast,10535
+Teton,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,2
+Teton,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,3110
+Teton,"Circuit Court Judge, Ninth Judicial District Erin E. Weisman",,,Over Votes,6
+Teton,"Circuit Court Judge, Ninth Judicial District Erin E. Weisman",,,Under Votes,2199
+Teton,"Circuit Court Judge, Ninth Judicial District Jefferson Boone Coombs",,,Over Votes,1
+Teton,"Circuit Court Judge, Ninth Judicial District Jefferson Boone Coombs",,,Under Votes,3185
+Teton,"District Court Judge, Ninth Judicial District Jason M. Conder",,,Over Votes,3
+Teton,"District Court Judge, Ninth Judicial District Jason M. Conder",,,Under Votes,2945
+Teton,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,10
+Teton,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,278
+Teton,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,5
+Teton,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,2675
+Teton,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,4
+Teton,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,2803
+Uinta,U.S. Senate,,REP,Harriet Hageman,4658
+Uinta,U.S. Senate,,DEM,James Byrd,1512
+Uinta,U.S. Senate,,,Write-ins,24
+Uinta,U.S. Senate,,,Over Votes,1
+Uinta,U.S. Senate,,,Under Votes,154
+Uinta,U.S. House,,REP,Chuck Gray,3824
+Uinta,U.S. House,,DEM,Lisa Kinney,1364
+Uinta,U.S. House,,LIB,Shawn Johnson,329
+Uinta,U.S. House,,CTRY,Jeffrey Haggit,449
+Uinta,U.S. House,,,Write-ins,22
+Uinta,U.S. House,,,Over Votes,66
+Uinta,U.S. House,,,Under Votes,295
+Uinta,Governor,,REP,Eric Barlow,4350
+Uinta,Governor,,DEM,Kenneth R. Casner,757
+Uinta,Governor,,CTRY,Rebecca Bextel,1069
+Uinta,Governor,,,Write-ins,35
+Uinta,Governor,,,Over Votes,5
+Uinta,Governor,,,Under Votes,133
+Uinta,Secretary of State,,REP,Robert Short,4327
+Uinta,Secretary of State,,DEM,Bryan McCarty,1051
+Uinta,Secretary of State,,CTRY,Tamara Trujillo,604
+Uinta,Secretary of State,,,Write-ins,9
+Uinta,Secretary of State,,,Over Votes,4
+Uinta,Secretary of State,,,Under Votes,354
+Uinta,State Auditor,,REP,Kristi Racines,5113
+Uinta,State Auditor,,,Write-ins,66
+Uinta,State Auditor,,,Over Votes,1
+Uinta,State Auditor,,,Under Votes,1169
+Uinta,State Treasurer,,REP,Curt Meier,5127
+Uinta,State Treasurer,,,Write-ins,56
+Uinta,State Treasurer,,,Over Votes,1
+Uinta,State Treasurer,,,Under Votes,1165
+Uinta,Superintendent of Public Instruction,,REP,Steve Harshman,4712
+Uinta,Superintendent of Public Instruction,,DEM,Ana Cordova,1167
+Uinta,Superintendent of Public Instruction,,,Write-ins,72
+Uinta,Superintendent of Public Instruction,,,Over Votes,3
+Uinta,Superintendent of Public Instruction,,,Under Votes,395
+Uinta,State Senate,15,REP,Wendy Davis Schuler,4835
+Uinta,State Senate,15,,Write-ins,185
+Uinta,State Senate,15,,Over Votes,0
+Uinta,State Senate,15,,Under Votes,851
+Uinta,State House,18,REP,Kenneth D Roberts,400
+Uinta,State House,18,,Write-ins,8
+Uinta,State House,18,,Over Votes,0
+Uinta,State House,18,,Under Votes,70
+Uinta,State House,19,REP,Chad Stephens,2414
+Uinta,State House,19,,Write-ins,116
+Uinta,State House,19,,Over Votes,0
+Uinta,State House,19,,Under Votes,428
+Uinta,State House,49,REP,David Walton,2262
+Uinta,State House,49,,Write-ins,82
+Uinta,State House,49,,Over Votes,1
+Uinta,State House,49,,Under Votes,568
+Uinta,Ballots Cast,,,Ballots Cast,6349
+Uinta,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,1224
+Uinta,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,1
+Uinta,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,1261
+Uinta,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,1
+Uinta,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,1200
+Uinta,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,9
+Uinta,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,216
+Uinta,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,3
+Uinta,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,1133
+Uinta,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,1192
+Washakie,U.S. Senate,,REP,Harriet Hageman,2161
+Washakie,U.S. Senate,,DEM,James Byrd,602
+Washakie,U.S. Senate,,,Write-ins,8
+Washakie,U.S. Senate,,,Over Votes,1
+Washakie,U.S. Senate,,,Under Votes,47
+Washakie,U.S. House,,REP,Chuck Gray,1780
+Washakie,U.S. House,,DEM,Lisa Kinney,567
+Washakie,U.S. House,,LIB,Shawn Johnson,194
+Washakie,U.S. House,,CTRY,Jeffrey Haggit,130
+Washakie,U.S. House,,,Write-ins,13
+Washakie,U.S. House,,,Over Votes,13
+Washakie,U.S. House,,,Under Votes,122
+Washakie,Governor,,REP,Eric Barlow,2081
+Washakie,Governor,,DEM,Kenneth R. Casner,280
+Washakie,Governor,,CTRY,Rebecca Bextel,388
+Washakie,Governor,,,Write-ins,27
+Washakie,Governor,,,Over Votes,0
+Washakie,Governor,,,Under Votes,43
+Washakie,Secretary of State,,REP,Robert Short,2146
+Washakie,Secretary of State,,DEM,Bryan McCarty,389
+Washakie,Secretary of State,,CTRY,Tamara Trujillo,186
+Washakie,Secretary of State,,,Write-ins,2
+Washakie,Secretary of State,,,Over Votes,1
+Washakie,Secretary of State,,,Under Votes,95
+Washakie,State Auditor,,REP,Kristi Racines,2457
+Washakie,State Auditor,,,Write-ins,21
+Washakie,State Auditor,,,Over Votes,0
+Washakie,State Auditor,,,Under Votes,341
+Washakie,State Treasurer,,REP,Curt Meier,2478
+Washakie,State Treasurer,,,Write-ins,24
+Washakie,State Treasurer,,,Over Votes,1
+Washakie,State Treasurer,,,Under Votes,316
+Washakie,Superintendent of Public Instruction,,REP,Steve Harshman,2297
+Washakie,Superintendent of Public Instruction,,DEM,Ana Cordova,412
+Washakie,Superintendent of Public Instruction,,,Write-ins,16
+Washakie,Superintendent of Public Instruction,,,Over Votes,2
+Washakie,Superintendent of Public Instruction,,,Under Votes,92
+Washakie,State House,27,REP,Martha Lawley,2282
+Washakie,State House,27,DEM,Theresa Livingston,430
+Washakie,State House,27,,Write-ins,18
+Washakie,State House,27,,Over Votes,0
+Washakie,State House,27,,Under Votes,89
+Washakie,Ballots Cast,,,Ballots Cast,2819
+Washakie,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Washakie,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,427
+Washakie,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Washakie,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,302
+Washakie,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,3
+Washakie,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,82
+Washakie,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Washakie,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,401
+Washakie,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Washakie,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,405
+Weston,U.S. Senate,,REP,Harriet Hageman,2077
+Weston,U.S. Senate,,DEM,James Byrd,395
+Weston,U.S. Senate,,,Write-ins,14
+Weston,U.S. Senate,,,Over Votes,1
+Weston,U.S. Senate,,,Under Votes,67
+Weston,U.S. House,,REP,Chuck Gray,1607
+Weston,U.S. House,,DEM,Lisa Kinney,381
+Weston,U.S. House,,LIB,Shawn Johnson,226
+Weston,U.S. House,,CTRY,Jeffrey Haggit,157
+Weston,U.S. House,,,Write-ins,11
+Weston,U.S. House,,,Over Votes,20
+Weston,U.S. House,,,Under Votes,152
+Weston,Governor,,REP,Eric Barlow,1903
+Weston,Governor,,DEM,Kenneth R. Casner,148
+Weston,Governor,,CTRY,Rebecca Bextel,439
+Weston,Governor,,,Write-ins,17
+Weston,Governor,,,Over Votes,0
+Weston,Governor,,,Under Votes,47
+Weston,Secretary of State,,REP,Robert Short,2046
+Weston,Secretary of State,,DEM,Bryan McCarty,223
+Weston,Secretary of State,,CTRY,Tamara Trujillo,187
+Weston,Secretary of State,,,Write-ins,3
+Weston,Secretary of State,,,Over Votes,1
+Weston,Secretary of State,,,Under Votes,94
+Weston,State Auditor,,REP,Kristi Racines,2249
+Weston,State Auditor,,,Write-ins,17
+Weston,State Auditor,,,Over Votes,0
+Weston,State Auditor,,,Under Votes,288
+Weston,State Treasurer,,REP,Curt Meier,2237
+Weston,State Treasurer,,,Write-ins,19
+Weston,State Treasurer,,,Over Votes,0
+Weston,State Treasurer,,,Under Votes,298
+Weston,Superintendent of Public Instruction,,REP,Steve Harshman,2162
+Weston,Superintendent of Public Instruction,,DEM,Ana Cordova,240
+Weston,Superintendent of Public Instruction,,,Write-ins,13
+Weston,Superintendent of Public Instruction,,,Over Votes,0
+Weston,Superintendent of Public Instruction,,,Under Votes,139
+Weston,State Senate,1,REP,Ogden Driskill,936
+Weston,State Senate,1,,Write-ins,38
+Weston,State Senate,1,,Over Votes,0
+Weston,State Senate,1,,Under Votes,146
+Weston,State Senate,3,REP,Cheri E Steinmetz,1207
+Weston,State Senate,3,,Write-ins,26
+Weston,State Senate,3,,Over Votes,1
+Weston,State Senate,3,,Under Votes,200
+Weston,State House,1,REP,Troy Claycomb,987
+Weston,State House,1,,Write-ins,12
+Weston,State House,1,,Over Votes,0
+Weston,State House,1,,Under Votes,121
+Weston,State House,2,REP,JD Williams,1208
+Weston,State House,2,,Write-ins,36
+Weston,State House,2,,Over Votes,2
+Weston,State House,2,,Under Votes,188
+Weston,Ballots Cast,,,Ballots Cast,2554
+Weston,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Weston,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,459
+Weston,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Weston,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,445
+Weston,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Weston,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,434
+Weston,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Weston,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,89
+Weston,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Weston,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,392
+Weston,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Weston,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,428

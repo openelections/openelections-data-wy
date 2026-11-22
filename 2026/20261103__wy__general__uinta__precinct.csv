@@ -1,0 +1,593 @@
+county,precinct,office,district,party,candidate,votes
+Uinta,1-1,U.S. Senate,,REP,Harriet Hageman,735
+Uinta,1-1,U.S. Senate,,DEM,James Byrd,365
+Uinta,1-1,U.S. Senate,,,Write-ins,7
+Uinta,1-1,U.S. Senate,,,Over Votes,0
+Uinta,1-1,U.S. Senate,,,Under Votes,35
+Uinta,1-1,U.S. House,,REP,Chuck Gray,614
+Uinta,1-1,U.S. House,,DEM,Lisa Kinney,338
+Uinta,1-1,U.S. House,,LIB,Shawn Johnson,62
+Uinta,1-1,U.S. House,,CTRY,Jeffrey Haggit,55
+Uinta,1-1,U.S. House,,,Write-ins,0
+Uinta,1-1,U.S. House,,,Over Votes,6
+Uinta,1-1,U.S. House,,,Under Votes,67
+Uinta,1-1,Governor,,REP,Eric Barlow,769
+Uinta,1-1,Governor,,DEM,Kenneth R. Casner,170
+Uinta,1-1,Governor,,CTRY,Rebecca Bextel,162
+Uinta,1-1,Governor,,,Write-ins,11
+Uinta,1-1,Governor,,,Over Votes,0
+Uinta,1-1,Governor,,,Under Votes,30
+Uinta,1-1,Secretary of State,,REP,Robert Short,698
+Uinta,1-1,Secretary of State,,DEM,Bryan McCarty,268
+Uinta,1-1,Secretary of State,,CTRY,Tamara Trujillo,109
+Uinta,1-1,Secretary of State,,,Write-ins,3
+Uinta,1-1,Secretary of State,,,Over Votes,0
+Uinta,1-1,Secretary of State,,,Under Votes,64
+Uinta,1-1,State Auditor,,REP,Kristi Racines,857
+Uinta,1-1,State Auditor,,,Write-ins,15
+Uinta,1-1,State Auditor,,,Over Votes,0
+Uinta,1-1,State Auditor,,,Under Votes,270
+Uinta,1-1,State Treasurer,,REP,Curt Meier,856
+Uinta,1-1,State Treasurer,,,Write-ins,14
+Uinta,1-1,State Treasurer,,,Over Votes,1
+Uinta,1-1,State Treasurer,,,Under Votes,271
+Uinta,1-1,Superintendent of Public Instruction,,REP,Steve Harshman,763
+Uinta,1-1,Superintendent of Public Instruction,,DEM,Ana Cordova,290
+Uinta,1-1,Superintendent of Public Instruction,,,Write-ins,10
+Uinta,1-1,Superintendent of Public Instruction,,,Over Votes,0
+Uinta,1-1,Superintendent of Public Instruction,,,Under Votes,79
+Uinta,1-1,State Senate,15,REP,Wendy Davis Schuler,916
+Uinta,1-1,State Senate,15,,Write-ins,42
+Uinta,1-1,State Senate,15,,Over Votes,0
+Uinta,1-1,State Senate,15,,Under Votes,184
+Uinta,1-1,State House,49,REP,David Walton,879
+Uinta,1-1,State House,49,,Write-ins,36
+Uinta,1-1,State House,49,,Over Votes,0
+Uinta,1-1,State House,49,,Under Votes,227
+Uinta,1-1,Ballots Cast,,,Ballots Cast,1142
+Uinta,1-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,1-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,240
+Uinta,1-1,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Uinta,1-1,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,242
+Uinta,1-1,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,0
+Uinta,1-1,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,234
+Uinta,1-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Uinta,1-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,44
+Uinta,1-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Uinta,1-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,223
+Uinta,1-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,1-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,229
+Uinta,1-2,U.S. Senate,,REP,Harriet Hageman,958
+Uinta,1-2,U.S. Senate,,DEM,James Byrd,374
+Uinta,1-2,U.S. Senate,,,Write-ins,5
+Uinta,1-2,U.S. Senate,,,Over Votes,0
+Uinta,1-2,U.S. Senate,,,Under Votes,41
+Uinta,1-2,U.S. House,,REP,Chuck Gray,816
+Uinta,1-2,U.S. House,,DEM,Lisa Kinney,348
+Uinta,1-2,U.S. House,,LIB,Shawn Johnson,71
+Uinta,1-2,U.S. House,,CTRY,Jeffrey Haggit,55
+Uinta,1-2,U.S. House,,,Write-ins,4
+Uinta,1-2,U.S. House,,,Over Votes,12
+Uinta,1-2,U.S. House,,,Under Votes,72
+Uinta,1-2,Governor,,REP,Eric Barlow,944
+Uinta,1-2,Governor,,DEM,Kenneth R. Casner,194
+Uinta,1-2,Governor,,CTRY,Rebecca Bextel,199
+Uinta,1-2,Governor,,,Write-ins,8
+Uinta,1-2,Governor,,,Over Votes,0
+Uinta,1-2,Governor,,,Under Votes,33
+Uinta,1-2,Secretary of State,,REP,Robert Short,882
+Uinta,1-2,Secretary of State,,DEM,Bryan McCarty,271
+Uinta,1-2,Secretary of State,,CTRY,Tamara Trujillo,123
+Uinta,1-2,Secretary of State,,,Write-ins,3
+Uinta,1-2,Secretary of State,,,Over Votes,2
+Uinta,1-2,Secretary of State,,,Under Votes,97
+Uinta,1-2,State Auditor,,REP,Kristi Racines,1057
+Uinta,1-2,State Auditor,,,Write-ins,12
+Uinta,1-2,State Auditor,,,Over Votes,1
+Uinta,1-2,State Auditor,,,Under Votes,308
+Uinta,1-2,State Treasurer,,REP,Curt Meier,1066
+Uinta,1-2,State Treasurer,,,Write-ins,12
+Uinta,1-2,State Treasurer,,,Over Votes,0
+Uinta,1-2,State Treasurer,,,Under Votes,300
+Uinta,1-2,Superintendent of Public Instruction,,REP,Steve Harshman,954
+Uinta,1-2,Superintendent of Public Instruction,,DEM,Ana Cordova,291
+Uinta,1-2,Superintendent of Public Instruction,,,Write-ins,20
+Uinta,1-2,Superintendent of Public Instruction,,,Over Votes,0
+Uinta,1-2,Superintendent of Public Instruction,,,Under Votes,113
+Uinta,1-2,State Senate,15,REP,Wendy Davis Schuler,1112
+Uinta,1-2,State Senate,15,,Write-ins,43
+Uinta,1-2,State Senate,15,,Over Votes,0
+Uinta,1-2,State Senate,15,,Under Votes,223
+Uinta,1-2,State House,19,REP,Chad Stephens,37
+Uinta,1-2,State House,19,,Write-ins,1
+Uinta,1-2,State House,19,,Over Votes,0
+Uinta,1-2,State House,19,,Under Votes,17
+Uinta,1-2,State House,49,REP,David Walton,1039
+Uinta,1-2,State House,49,,Write-ins,35
+Uinta,1-2,State House,49,,Over Votes,1
+Uinta,1-2,State House,49,,Under Votes,248
+Uinta,1-2,Ballots Cast,,,Ballots Cast,1378
+Uinta,1-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,1-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,307
+Uinta,1-2,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,1
+Uinta,1-2,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,308
+Uinta,1-2,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,1
+Uinta,1-2,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,291
+Uinta,1-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Uinta,1-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,44
+Uinta,1-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Uinta,1-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,271
+Uinta,1-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,1-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,293
+Uinta,1-3,U.S. Senate,,REP,Harriet Hageman,344
+Uinta,1-3,U.S. Senate,,DEM,James Byrd,121
+Uinta,1-3,U.S. Senate,,,Write-ins,1
+Uinta,1-3,U.S. Senate,,,Over Votes,0
+Uinta,1-3,U.S. Senate,,,Under Votes,10
+Uinta,1-3,U.S. House,,REP,Chuck Gray,296
+Uinta,1-3,U.S. House,,DEM,Lisa Kinney,102
+Uinta,1-3,U.S. House,,LIB,Shawn Johnson,13
+Uinta,1-3,U.S. House,,CTRY,Jeffrey Haggit,31
+Uinta,1-3,U.S. House,,,Write-ins,1
+Uinta,1-3,U.S. House,,,Over Votes,9
+Uinta,1-3,U.S. House,,,Under Votes,24
+Uinta,1-3,Governor,,REP,Eric Barlow,317
+Uinta,1-3,Governor,,DEM,Kenneth R. Casner,73
+Uinta,1-3,Governor,,CTRY,Rebecca Bextel,68
+Uinta,1-3,Governor,,,Write-ins,1
+Uinta,1-3,Governor,,,Over Votes,2
+Uinta,1-3,Governor,,,Under Votes,15
+Uinta,1-3,Secretary of State,,REP,Robert Short,312
+Uinta,1-3,Secretary of State,,DEM,Bryan McCarty,92
+Uinta,1-3,Secretary of State,,CTRY,Tamara Trujillo,44
+Uinta,1-3,Secretary of State,,,Write-ins,0
+Uinta,1-3,Secretary of State,,,Over Votes,0
+Uinta,1-3,Secretary of State,,,Under Votes,28
+Uinta,1-3,State Auditor,,REP,Kristi Racines,370
+Uinta,1-3,State Auditor,,,Write-ins,8
+Uinta,1-3,State Auditor,,,Over Votes,0
+Uinta,1-3,State Auditor,,,Under Votes,98
+Uinta,1-3,State Treasurer,,REP,Curt Meier,373
+Uinta,1-3,State Treasurer,,,Write-ins,6
+Uinta,1-3,State Treasurer,,,Over Votes,0
+Uinta,1-3,State Treasurer,,,Under Votes,97
+Uinta,1-3,Superintendent of Public Instruction,,REP,Steve Harshman,334
+Uinta,1-3,Superintendent of Public Instruction,,DEM,Ana Cordova,109
+Uinta,1-3,Superintendent of Public Instruction,,,Write-ins,3
+Uinta,1-3,Superintendent of Public Instruction,,,Over Votes,1
+Uinta,1-3,Superintendent of Public Instruction,,,Under Votes,29
+Uinta,1-3,State Senate,15,REP,Wendy Davis Schuler,363
+Uinta,1-3,State Senate,15,,Write-ins,16
+Uinta,1-3,State Senate,15,,Over Votes,0
+Uinta,1-3,State Senate,15,,Under Votes,68
+Uinta,1-3,State House,18,REP,Kenneth D Roberts,20
+Uinta,1-3,State House,18,,Write-ins,1
+Uinta,1-3,State House,18,,Over Votes,0
+Uinta,1-3,State House,18,,Under Votes,8
+Uinta,1-3,State House,49,REP,David Walton,343
+Uinta,1-3,State House,49,,Write-ins,11
+Uinta,1-3,State House,49,,Over Votes,0
+Uinta,1-3,State House,49,,Under Votes,93
+Uinta,1-3,Ballots Cast,,,Ballots Cast,476
+Uinta,1-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,1-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,101
+Uinta,1-3,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Uinta,1-3,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,105
+Uinta,1-3,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,0
+Uinta,1-3,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,100
+Uinta,1-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Uinta,1-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,20
+Uinta,1-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Uinta,1-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,100
+Uinta,1-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,1-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,99
+Uinta,1-4,U.S. Senate,,REP,Harriet Hageman,167
+Uinta,1-4,U.S. Senate,,DEM,James Byrd,98
+Uinta,1-4,U.S. Senate,,,Write-ins,1
+Uinta,1-4,U.S. Senate,,,Over Votes,0
+Uinta,1-4,U.S. Senate,,,Under Votes,7
+Uinta,1-4,U.S. House,,REP,Chuck Gray,137
+Uinta,1-4,U.S. House,,DEM,Lisa Kinney,85
+Uinta,1-4,U.S. House,,LIB,Shawn Johnson,20
+Uinta,1-4,U.S. House,,CTRY,Jeffrey Haggit,20
+Uinta,1-4,U.S. House,,,Write-ins,0
+Uinta,1-4,U.S. House,,,Over Votes,2
+Uinta,1-4,U.S. House,,,Under Votes,9
+Uinta,1-4,Governor,,REP,Eric Barlow,153
+Uinta,1-4,Governor,,DEM,Kenneth R. Casner,68
+Uinta,1-4,Governor,,CTRY,Rebecca Bextel,45
+Uinta,1-4,Governor,,,Write-ins,0
+Uinta,1-4,Governor,,,Over Votes,0
+Uinta,1-4,Governor,,,Under Votes,7
+Uinta,1-4,Secretary of State,,REP,Robert Short,155
+Uinta,1-4,Secretary of State,,DEM,Bryan McCarty,72
+Uinta,1-4,Secretary of State,,CTRY,Tamara Trujillo,30
+Uinta,1-4,Secretary of State,,,Write-ins,1
+Uinta,1-4,Secretary of State,,,Over Votes,0
+Uinta,1-4,Secretary of State,,,Under Votes,15
+Uinta,1-4,State Auditor,,REP,Kristi Racines,199
+Uinta,1-4,State Auditor,,,Write-ins,6
+Uinta,1-4,State Auditor,,,Over Votes,0
+Uinta,1-4,State Auditor,,,Under Votes,68
+Uinta,1-4,State Treasurer,,REP,Curt Meier,200
+Uinta,1-4,State Treasurer,,,Write-ins,4
+Uinta,1-4,State Treasurer,,,Over Votes,0
+Uinta,1-4,State Treasurer,,,Under Votes,69
+Uinta,1-4,Superintendent of Public Instruction,,REP,Steve Harshman,172
+Uinta,1-4,Superintendent of Public Instruction,,DEM,Ana Cordova,81
+Uinta,1-4,Superintendent of Public Instruction,,,Write-ins,2
+Uinta,1-4,Superintendent of Public Instruction,,,Over Votes,0
+Uinta,1-4,Superintendent of Public Instruction,,,Under Votes,18
+Uinta,1-4,State Senate,15,REP,Wendy Davis Schuler,214
+Uinta,1-4,State Senate,15,,Write-ins,5
+Uinta,1-4,State Senate,15,,Over Votes,0
+Uinta,1-4,State Senate,15,,Under Votes,54
+Uinta,1-4,State House,19,REP,Chad Stephens,196
+Uinta,1-4,State House,19,,Write-ins,4
+Uinta,1-4,State House,19,,Over Votes,0
+Uinta,1-4,State House,19,,Under Votes,73
+Uinta,1-4,Ballots Cast,,,Ballots Cast,273
+Uinta,1-4,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,1-4,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,58
+Uinta,1-4,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Uinta,1-4,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,60
+Uinta,1-4,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,0
+Uinta,1-4,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,58
+Uinta,1-4,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Uinta,1-4,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,18
+Uinta,1-4,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Uinta,1-4,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,58
+Uinta,1-4,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,1-4,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,59
+Uinta,2-1,U.S. Senate,,REP,Harriet Hageman,572
+Uinta,2-1,U.S. Senate,,DEM,James Byrd,113
+Uinta,2-1,U.S. Senate,,,Write-ins,3
+Uinta,2-1,U.S. Senate,,,Over Votes,0
+Uinta,2-1,U.S. Senate,,,Under Votes,18
+Uinta,2-1,U.S. House,,REP,Chuck Gray,488
+Uinta,2-1,U.S. House,,DEM,Lisa Kinney,108
+Uinta,2-1,U.S. House,,LIB,Shawn Johnson,25
+Uinta,2-1,U.S. House,,CTRY,Jeffrey Haggit,39
+Uinta,2-1,U.S. House,,,Write-ins,7
+Uinta,2-1,U.S. House,,,Over Votes,4
+Uinta,2-1,U.S. House,,,Under Votes,35
+Uinta,2-1,Governor,,REP,Eric Barlow,518
+Uinta,2-1,Governor,,DEM,Kenneth R. Casner,56
+Uinta,2-1,Governor,,CTRY,Rebecca Bextel,113
+Uinta,2-1,Governor,,,Write-ins,9
+Uinta,2-1,Governor,,,Over Votes,1
+Uinta,2-1,Governor,,,Under Votes,9
+Uinta,2-1,Secretary of State,,REP,Robert Short,523
+Uinta,2-1,Secretary of State,,DEM,Bryan McCarty,81
+Uinta,2-1,Secretary of State,,CTRY,Tamara Trujillo,69
+Uinta,2-1,Secretary of State,,,Write-ins,0
+Uinta,2-1,Secretary of State,,,Over Votes,0
+Uinta,2-1,Secretary of State,,,Under Votes,33
+Uinta,2-1,State Auditor,,REP,Kristi Racines,611
+Uinta,2-1,State Auditor,,,Write-ins,3
+Uinta,2-1,State Auditor,,,Over Votes,0
+Uinta,2-1,State Auditor,,,Under Votes,92
+Uinta,2-1,State Treasurer,,REP,Curt Meier,612
+Uinta,2-1,State Treasurer,,,Write-ins,3
+Uinta,2-1,State Treasurer,,,Over Votes,0
+Uinta,2-1,State Treasurer,,,Under Votes,91
+Uinta,2-1,Superintendent of Public Instruction,,REP,Steve Harshman,565
+Uinta,2-1,Superintendent of Public Instruction,,DEM,Ana Cordova,94
+Uinta,2-1,Superintendent of Public Instruction,,,Write-ins,11
+Uinta,2-1,Superintendent of Public Instruction,,,Over Votes,0
+Uinta,2-1,Superintendent of Public Instruction,,,Under Votes,36
+Uinta,2-1,State Senate,15,REP,Wendy Davis Schuler,348
+Uinta,2-1,State Senate,15,,Write-ins,15
+Uinta,2-1,State Senate,15,,Over Votes,0
+Uinta,2-1,State Senate,15,,Under Votes,47
+Uinta,2-1,State House,18,REP,Kenneth D Roberts,250
+Uinta,2-1,State House,18,,Write-ins,5
+Uinta,2-1,State House,18,,Over Votes,0
+Uinta,2-1,State House,18,,Under Votes,41
+Uinta,2-1,State House,19,REP,Chad Stephens,356
+Uinta,2-1,State House,19,,Write-ins,7
+Uinta,2-1,State House,19,,Over Votes,0
+Uinta,2-1,State House,19,,Under Votes,46
+Uinta,2-1,State House,49,REP,David Walton,1
+Uinta,2-1,State House,49,,Write-ins,0
+Uinta,2-1,State House,49,,Over Votes,0
+Uinta,2-1,State House,49,,Under Votes,0
+Uinta,2-1,Ballots Cast,,,Ballots Cast,706
+Uinta,2-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,2-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,144
+Uinta,2-1,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Uinta,2-1,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,148
+Uinta,2-1,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,0
+Uinta,2-1,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,142
+Uinta,2-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Uinta,2-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,17
+Uinta,2-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Uinta,2-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,128
+Uinta,2-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,2-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,139
+Uinta,2-2,U.S. Senate,,REP,Harriet Hageman,119
+Uinta,2-2,U.S. Senate,,DEM,James Byrd,31
+Uinta,2-2,U.S. Senate,,,Write-ins,0
+Uinta,2-2,U.S. Senate,,,Over Votes,0
+Uinta,2-2,U.S. Senate,,,Under Votes,3
+Uinta,2-2,U.S. House,,REP,Chuck Gray,95
+Uinta,2-2,U.S. House,,DEM,Lisa Kinney,31
+Uinta,2-2,U.S. House,,LIB,Shawn Johnson,9
+Uinta,2-2,U.S. House,,CTRY,Jeffrey Haggit,12
+Uinta,2-2,U.S. House,,,Write-ins,0
+Uinta,2-2,U.S. House,,,Over Votes,2
+Uinta,2-2,U.S. House,,,Under Votes,4
+Uinta,2-2,Governor,,REP,Eric Barlow,105
+Uinta,2-2,Governor,,DEM,Kenneth R. Casner,19
+Uinta,2-2,Governor,,CTRY,Rebecca Bextel,27
+Uinta,2-2,Governor,,,Write-ins,0
+Uinta,2-2,Governor,,,Over Votes,0
+Uinta,2-2,Governor,,,Under Votes,2
+Uinta,2-2,Secretary of State,,REP,Robert Short,109
+Uinta,2-2,Secretary of State,,DEM,Bryan McCarty,23
+Uinta,2-2,Secretary of State,,CTRY,Tamara Trujillo,17
+Uinta,2-2,Secretary of State,,,Write-ins,0
+Uinta,2-2,Secretary of State,,,Over Votes,0
+Uinta,2-2,Secretary of State,,,Under Votes,4
+Uinta,2-2,State Auditor,,REP,Kristi Racines,129
+Uinta,2-2,State Auditor,,,Write-ins,1
+Uinta,2-2,State Auditor,,,Over Votes,0
+Uinta,2-2,State Auditor,,,Under Votes,23
+Uinta,2-2,State Treasurer,,REP,Curt Meier,127
+Uinta,2-2,State Treasurer,,,Write-ins,2
+Uinta,2-2,State Treasurer,,,Over Votes,0
+Uinta,2-2,State Treasurer,,,Under Votes,24
+Uinta,2-2,Superintendent of Public Instruction,,REP,Steve Harshman,120
+Uinta,2-2,Superintendent of Public Instruction,,DEM,Ana Cordova,27
+Uinta,2-2,Superintendent of Public Instruction,,,Write-ins,1
+Uinta,2-2,Superintendent of Public Instruction,,,Over Votes,0
+Uinta,2-2,Superintendent of Public Instruction,,,Under Votes,5
+Uinta,2-2,State House,18,REP,Kenneth D Roberts,130
+Uinta,2-2,State House,18,,Write-ins,2
+Uinta,2-2,State House,18,,Over Votes,0
+Uinta,2-2,State House,18,,Under Votes,21
+Uinta,2-2,Ballots Cast,,,Ballots Cast,153
+Uinta,2-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,2-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,24
+Uinta,2-2,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Uinta,2-2,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,23
+Uinta,2-2,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,0
+Uinta,2-2,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,24
+Uinta,2-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Uinta,2-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,5
+Uinta,2-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Uinta,2-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,22
+Uinta,2-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,2-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,25
+Uinta,3-1,U.S. Senate,,REP,Harriet Hageman,513
+Uinta,3-1,U.S. Senate,,DEM,James Byrd,129
+Uinta,3-1,U.S. Senate,,,Write-ins,1
+Uinta,3-1,U.S. Senate,,,Over Votes,0
+Uinta,3-1,U.S. Senate,,,Under Votes,11
+Uinta,3-1,U.S. House,,REP,Chuck Gray,411
+Uinta,3-1,U.S. House,,DEM,Lisa Kinney,120
+Uinta,3-1,U.S. House,,LIB,Shawn Johnson,31
+Uinta,3-1,U.S. House,,CTRY,Jeffrey Haggit,60
+Uinta,3-1,U.S. House,,,Write-ins,3
+Uinta,3-1,U.S. House,,,Over Votes,8
+Uinta,3-1,U.S. House,,,Under Votes,21
+Uinta,3-1,Governor,,REP,Eric Barlow,456
+Uinta,3-1,Governor,,DEM,Kenneth R. Casner,65
+Uinta,3-1,Governor,,CTRY,Rebecca Bextel,121
+Uinta,3-1,Governor,,,Write-ins,1
+Uinta,3-1,Governor,,,Over Votes,1
+Uinta,3-1,Governor,,,Under Votes,10
+Uinta,3-1,Secretary of State,,REP,Robert Short,481
+Uinta,3-1,Secretary of State,,DEM,Bryan McCarty,86
+Uinta,3-1,Secretary of State,,CTRY,Tamara Trujillo,47
+Uinta,3-1,Secretary of State,,,Write-ins,0
+Uinta,3-1,Secretary of State,,,Over Votes,1
+Uinta,3-1,Secretary of State,,,Under Votes,39
+Uinta,3-1,State Auditor,,REP,Kristi Racines,542
+Uinta,3-1,State Auditor,,,Write-ins,7
+Uinta,3-1,State Auditor,,,Over Votes,0
+Uinta,3-1,State Auditor,,,Under Votes,105
+Uinta,3-1,State Treasurer,,REP,Curt Meier,543
+Uinta,3-1,State Treasurer,,,Write-ins,4
+Uinta,3-1,State Treasurer,,,Over Votes,0
+Uinta,3-1,State Treasurer,,,Under Votes,107
+Uinta,3-1,Superintendent of Public Instruction,,REP,Steve Harshman,519
+Uinta,3-1,Superintendent of Public Instruction,,DEM,Ana Cordova,91
+Uinta,3-1,Superintendent of Public Instruction,,,Write-ins,6
+Uinta,3-1,Superintendent of Public Instruction,,,Over Votes,0
+Uinta,3-1,Superintendent of Public Instruction,,,Under Votes,38
+Uinta,3-1,State Senate,15,REP,Wendy Davis Schuler,551
+Uinta,3-1,State Senate,15,,Write-ins,19
+Uinta,3-1,State Senate,15,,Over Votes,0
+Uinta,3-1,State Senate,15,,Under Votes,84
+Uinta,3-1,State House,19,REP,Chad Stephens,525
+Uinta,3-1,State House,19,,Write-ins,28
+Uinta,3-1,State House,19,,Over Votes,0
+Uinta,3-1,State House,19,,Under Votes,101
+Uinta,3-1,Ballots Cast,,,Ballots Cast,654
+Uinta,3-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,3-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,113
+Uinta,3-1,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Uinta,3-1,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,114
+Uinta,3-1,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,0
+Uinta,3-1,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,111
+Uinta,3-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Uinta,3-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,29
+Uinta,3-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Uinta,3-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,99
+Uinta,3-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,3-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,108
+Uinta,3-2,U.S. Senate,,REP,Harriet Hageman,358
+Uinta,3-2,U.S. Senate,,DEM,James Byrd,58
+Uinta,3-2,U.S. Senate,,,Write-ins,3
+Uinta,3-2,U.S. Senate,,,Over Votes,0
+Uinta,3-2,U.S. Senate,,,Under Votes,8
+Uinta,3-2,U.S. House,,REP,Chuck Gray,275
+Uinta,3-2,U.S. House,,DEM,Lisa Kinney,54
+Uinta,3-2,U.S. House,,LIB,Shawn Johnson,21
+Uinta,3-2,U.S. House,,CTRY,Jeffrey Haggit,49
+Uinta,3-2,U.S. House,,,Write-ins,3
+Uinta,3-2,U.S. House,,,Over Votes,5
+Uinta,3-2,U.S. House,,,Under Votes,20
+Uinta,3-2,Governor,,REP,Eric Barlow,282
+Uinta,3-2,Governor,,DEM,Kenneth R. Casner,24
+Uinta,3-2,Governor,,CTRY,Rebecca Bextel,107
+Uinta,3-2,Governor,,,Write-ins,2
+Uinta,3-2,Governor,,,Over Votes,1
+Uinta,3-2,Governor,,,Under Votes,11
+Uinta,3-2,Secretary of State,,REP,Robert Short,315
+Uinta,3-2,Secretary of State,,DEM,Bryan McCarty,33
+Uinta,3-2,Secretary of State,,CTRY,Tamara Trujillo,54
+Uinta,3-2,Secretary of State,,,Write-ins,2
+Uinta,3-2,Secretary of State,,,Over Votes,0
+Uinta,3-2,Secretary of State,,,Under Votes,23
+Uinta,3-2,State Auditor,,REP,Kristi Racines,377
+Uinta,3-2,State Auditor,,,Write-ins,6
+Uinta,3-2,State Auditor,,,Over Votes,0
+Uinta,3-2,State Auditor,,,Under Votes,44
+Uinta,3-2,State Treasurer,,REP,Curt Meier,372
+Uinta,3-2,State Treasurer,,,Write-ins,5
+Uinta,3-2,State Treasurer,,,Over Votes,0
+Uinta,3-2,State Treasurer,,,Under Votes,50
+Uinta,3-2,Superintendent of Public Instruction,,REP,Steve Harshman,346
+Uinta,3-2,Superintendent of Public Instruction,,DEM,Ana Cordova,39
+Uinta,3-2,Superintendent of Public Instruction,,,Write-ins,15
+Uinta,3-2,Superintendent of Public Instruction,,,Over Votes,2
+Uinta,3-2,Superintendent of Public Instruction,,,Under Votes,25
+Uinta,3-2,State Senate,15,REP,Wendy Davis Schuler,351
+Uinta,3-2,State Senate,15,,Write-ins,24
+Uinta,3-2,State Senate,15,,Over Votes,0
+Uinta,3-2,State Senate,15,,Under Votes,52
+Uinta,3-2,State House,19,REP,Chad Stephens,344
+Uinta,3-2,State House,19,,Write-ins,35
+Uinta,3-2,State House,19,,Over Votes,0
+Uinta,3-2,State House,19,,Under Votes,48
+Uinta,3-2,Ballots Cast,,,Ballots Cast,427
+Uinta,3-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,3-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,79
+Uinta,3-2,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Uinta,3-2,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,83
+Uinta,3-2,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,0
+Uinta,3-2,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,79
+Uinta,3-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Uinta,3-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Uinta,3-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Uinta,3-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,74
+Uinta,3-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,3-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,80
+Uinta,4-1,U.S. Senate,,REP,Harriet Hageman,591
+Uinta,4-1,U.S. Senate,,DEM,James Byrd,125
+Uinta,4-1,U.S. Senate,,,Write-ins,0
+Uinta,4-1,U.S. Senate,,,Over Votes,1
+Uinta,4-1,U.S. Senate,,,Under Votes,15
+Uinta,4-1,U.S. House,,REP,Chuck Gray,457
+Uinta,4-1,U.S. House,,DEM,Lisa Kinney,101
+Uinta,4-1,U.S. House,,LIB,Shawn Johnson,49
+Uinta,4-1,U.S. House,,CTRY,Jeffrey Haggit,83
+Uinta,4-1,U.S. House,,,Write-ins,4
+Uinta,4-1,U.S. House,,,Over Votes,8
+Uinta,4-1,U.S. House,,,Under Votes,30
+Uinta,4-1,Governor,,REP,Eric Barlow,509
+Uinta,4-1,Governor,,DEM,Kenneth R. Casner,58
+Uinta,4-1,Governor,,CTRY,Rebecca Bextel,151
+Uinta,4-1,Governor,,,Write-ins,3
+Uinta,4-1,Governor,,,Over Votes,0
+Uinta,4-1,Governor,,,Under Votes,11
+Uinta,4-1,Secretary of State,,REP,Robert Short,557
+Uinta,4-1,Secretary of State,,DEM,Bryan McCarty,73
+Uinta,4-1,Secretary of State,,CTRY,Tamara Trujillo,67
+Uinta,4-1,Secretary of State,,,Write-ins,0
+Uinta,4-1,Secretary of State,,,Over Votes,0
+Uinta,4-1,Secretary of State,,,Under Votes,35
+Uinta,4-1,State Auditor,,REP,Kristi Racines,625
+Uinta,4-1,State Auditor,,,Write-ins,7
+Uinta,4-1,State Auditor,,,Over Votes,0
+Uinta,4-1,State Auditor,,,Under Votes,100
+Uinta,4-1,State Treasurer,,REP,Curt Meier,639
+Uinta,4-1,State Treasurer,,,Write-ins,4
+Uinta,4-1,State Treasurer,,,Over Votes,0
+Uinta,4-1,State Treasurer,,,Under Votes,89
+Uinta,4-1,Superintendent of Public Instruction,,REP,Steve Harshman,611
+Uinta,4-1,Superintendent of Public Instruction,,DEM,Ana Cordova,85
+Uinta,4-1,Superintendent of Public Instruction,,,Write-ins,2
+Uinta,4-1,Superintendent of Public Instruction,,,Over Votes,0
+Uinta,4-1,Superintendent of Public Instruction,,,Under Votes,34
+Uinta,4-1,State Senate,15,REP,Wendy Davis Schuler,634
+Uinta,4-1,State Senate,15,,Write-ins,12
+Uinta,4-1,State Senate,15,,Over Votes,0
+Uinta,4-1,State Senate,15,,Under Votes,86
+Uinta,4-1,State House,19,REP,Chad Stephens,617
+Uinta,4-1,State House,19,,Write-ins,21
+Uinta,4-1,State House,19,,Over Votes,0
+Uinta,4-1,State House,19,,Under Votes,94
+Uinta,4-1,Ballots Cast,,,Ballots Cast,732
+Uinta,4-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,4-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,104
+Uinta,4-1,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Uinta,4-1,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,117
+Uinta,4-1,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,0
+Uinta,4-1,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,106
+Uinta,4-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,2
+Uinta,4-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Uinta,4-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Uinta,4-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,103
+Uinta,4-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,4-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,108
+Uinta,4-2,U.S. Senate,,REP,Harriet Hageman,301
+Uinta,4-2,U.S. Senate,,DEM,James Byrd,98
+Uinta,4-2,U.S. Senate,,,Write-ins,3
+Uinta,4-2,U.S. Senate,,,Over Votes,0
+Uinta,4-2,U.S. Senate,,,Under Votes,6
+Uinta,4-2,U.S. House,,REP,Chuck Gray,235
+Uinta,4-2,U.S. House,,DEM,Lisa Kinney,77
+Uinta,4-2,U.S. House,,LIB,Shawn Johnson,28
+Uinta,4-2,U.S. House,,CTRY,Jeffrey Haggit,45
+Uinta,4-2,U.S. House,,,Write-ins,0
+Uinta,4-2,U.S. House,,,Over Votes,10
+Uinta,4-2,U.S. House,,,Under Votes,13
+Uinta,4-2,Governor,,REP,Eric Barlow,297
+Uinta,4-2,Governor,,DEM,Kenneth R. Casner,30
+Uinta,4-2,Governor,,CTRY,Rebecca Bextel,76
+Uinta,4-2,Governor,,,Write-ins,0
+Uinta,4-2,Governor,,,Over Votes,0
+Uinta,4-2,Governor,,,Under Votes,5
+Uinta,4-2,Secretary of State,,REP,Robert Short,295
+Uinta,4-2,Secretary of State,,DEM,Bryan McCarty,52
+Uinta,4-2,Secretary of State,,CTRY,Tamara Trujillo,44
+Uinta,4-2,Secretary of State,,,Write-ins,0
+Uinta,4-2,Secretary of State,,,Over Votes,1
+Uinta,4-2,Secretary of State,,,Under Votes,16
+Uinta,4-2,State Auditor,,REP,Kristi Racines,346
+Uinta,4-2,State Auditor,,,Write-ins,1
+Uinta,4-2,State Auditor,,,Over Votes,0
+Uinta,4-2,State Auditor,,,Under Votes,61
+Uinta,4-2,State Treasurer,,REP,Curt Meier,339
+Uinta,4-2,State Treasurer,,,Write-ins,2
+Uinta,4-2,State Treasurer,,,Over Votes,0
+Uinta,4-2,State Treasurer,,,Under Votes,67
+Uinta,4-2,Superintendent of Public Instruction,,REP,Steve Harshman,328
+Uinta,4-2,Superintendent of Public Instruction,,DEM,Ana Cordova,60
+Uinta,4-2,Superintendent of Public Instruction,,,Write-ins,2
+Uinta,4-2,Superintendent of Public Instruction,,,Over Votes,0
+Uinta,4-2,Superintendent of Public Instruction,,,Under Votes,18
+Uinta,4-2,State Senate,15,REP,Wendy Davis Schuler,346
+Uinta,4-2,State Senate,15,,Write-ins,9
+Uinta,4-2,State Senate,15,,Over Votes,0
+Uinta,4-2,State Senate,15,,Under Votes,53
+Uinta,4-2,State House,19,REP,Chad Stephens,339
+Uinta,4-2,State House,19,,Write-ins,20
+Uinta,4-2,State House,19,,Over Votes,0
+Uinta,4-2,State House,19,,Under Votes,49
+Uinta,4-2,Ballots Cast,,,Ballots Cast,408
+Uinta,4-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Uinta,4-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,54
+Uinta,4-2,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Over Votes,0
+Uinta,4-2,"Circuit Court Judge, Third Judicial District John R. Prokos",,,Under Votes,61
+Uinta,4-2,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Over Votes,0
+Uinta,4-2,"District Court Judge, Third Judicial District Suzannah G. Robinson",,,Under Votes,55
+Uinta,4-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Uinta,4-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Uinta,4-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Uinta,4-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,55
+Uinta,4-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Uinta,4-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,52

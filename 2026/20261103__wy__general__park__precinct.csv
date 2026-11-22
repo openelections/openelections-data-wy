@@ -1,0 +1,1200 @@
+county,precinct,office,district,party,candidate,votes
+Park,01-01,U.S. Senate,,REP,Harriet Hageman,318
+Park,01-01,U.S. Senate,,DEM,James Byrd,59
+Park,01-01,U.S. Senate,,,Write-ins,2
+Park,01-01,U.S. Senate,,,Over Votes,1
+Park,01-01,U.S. Senate,,,Under Votes,6
+Park,01-01,U.S. House,,REP,Chuck Gray,285
+Park,01-01,U.S. House,,DEM,Lisa Kinney,56
+Park,01-01,U.S. House,,LIB,Shawn Johnson,15
+Park,01-01,U.S. House,,CTRY,Jeffrey Haggit,24
+Park,01-01,U.S. House,,,Write-ins,0
+Park,01-01,U.S. House,,,Over Votes,0
+Park,01-01,U.S. House,,,Under Votes,6
+Park,01-01,Governor,,REP,Eric Barlow,226
+Park,01-01,Governor,,DEM,Kenneth R. Casner,35
+Park,01-01,Governor,,CTRY,Rebecca Bextel,116
+Park,01-01,Governor,,,Write-ins,2
+Park,01-01,Governor,,,Over Votes,0
+Park,01-01,Governor,,,Under Votes,7
+Park,01-01,Secretary of State,,REP,Robert Short,269
+Park,01-01,Secretary of State,,DEM,Bryan McCarty,51
+Park,01-01,Secretary of State,,CTRY,Tamara Trujillo,57
+Park,01-01,Secretary of State,,,Write-ins,1
+Park,01-01,Secretary of State,,,Over Votes,0
+Park,01-01,Secretary of State,,,Under Votes,8
+Park,01-01,State Auditor,,REP,Kristi Racines,336
+Park,01-01,State Auditor,,,Write-ins,0
+Park,01-01,State Auditor,,,Over Votes,0
+Park,01-01,State Auditor,,,Under Votes,50
+Park,01-01,State Treasurer,,REP,Curt Meier,337
+Park,01-01,State Treasurer,,,Write-ins,1
+Park,01-01,State Treasurer,,,Over Votes,0
+Park,01-01,State Treasurer,,,Under Votes,48
+Park,01-01,Superintendent of Public Instruction,,REP,Steve Harshman,323
+Park,01-01,Superintendent of Public Instruction,,DEM,Ana Cordova,49
+Park,01-01,Superintendent of Public Instruction,,,Write-ins,1
+Park,01-01,Superintendent of Public Instruction,,,Over Votes,0
+Park,01-01,Superintendent of Public Instruction,,,Under Votes,13
+Park,01-01,State House,50,REP,David Hill,318
+Park,01-01,State House,50,LIB,Carrie Satterwhite,38
+Park,01-01,State House,50,,Write-ins,1
+Park,01-01,State House,50,,Over Votes,0
+Park,01-01,State House,50,,Under Votes,29
+Park,01-01,Ballots Cast,,,Ballots Cast,386
+Park,01-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,01-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,75
+Park,01-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,01-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,72
+Park,01-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,2
+Park,01-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Park,01-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,01-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,69
+Park,01-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,01-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,71
+Park,02-01,U.S. Senate,,REP,Harriet Hageman,873
+Park,02-01,U.S. Senate,,DEM,James Byrd,385
+Park,02-01,U.S. Senate,,,Write-ins,8
+Park,02-01,U.S. Senate,,,Over Votes,3
+Park,02-01,U.S. Senate,,,Under Votes,29
+Park,02-01,U.S. House,,REP,Chuck Gray,728
+Park,02-01,U.S. House,,DEM,Lisa Kinney,357
+Park,02-01,U.S. House,,LIB,Shawn Johnson,91
+Park,02-01,U.S. House,,CTRY,Jeffrey Haggit,57
+Park,02-01,U.S. House,,,Write-ins,8
+Park,02-01,U.S. House,,,Over Votes,12
+Park,02-01,U.S. House,,,Under Votes,45
+Park,02-01,Governor,,REP,Eric Barlow,784
+Park,02-01,Governor,,DEM,Kenneth R. Casner,151
+Park,02-01,Governor,,CTRY,Rebecca Bextel,331
+Park,02-01,Governor,,,Write-ins,5
+Park,02-01,Governor,,,Over Votes,2
+Park,02-01,Governor,,,Under Votes,25
+Park,02-01,Secretary of State,,REP,Robert Short,846
+Park,02-01,Secretary of State,,DEM,Bryan McCarty,238
+Park,02-01,Secretary of State,,CTRY,Tamara Trujillo,150
+Park,02-01,Secretary of State,,,Write-ins,0
+Park,02-01,Secretary of State,,,Over Votes,3
+Park,02-01,Secretary of State,,,Under Votes,61
+Park,02-01,State Auditor,,REP,Kristi Racines,1040
+Park,02-01,State Auditor,,,Write-ins,8
+Park,02-01,State Auditor,,,Over Votes,0
+Park,02-01,State Auditor,,,Under Votes,250
+Park,02-01,State Treasurer,,REP,Curt Meier,1042
+Park,02-01,State Treasurer,,,Write-ins,8
+Park,02-01,State Treasurer,,,Over Votes,1
+Park,02-01,State Treasurer,,,Under Votes,247
+Park,02-01,Superintendent of Public Instruction,,REP,Steve Harshman,965
+Park,02-01,Superintendent of Public Instruction,,DEM,Ana Cordova,252
+Park,02-01,Superintendent of Public Instruction,,,Write-ins,3
+Park,02-01,Superintendent of Public Instruction,,,Over Votes,4
+Park,02-01,Superintendent of Public Instruction,,,Under Votes,74
+Park,02-01,State House,50,REP,David Hill,971
+Park,02-01,State House,50,LIB,Carrie Satterwhite,189
+Park,02-01,State House,50,,Write-ins,14
+Park,02-01,State House,50,,Over Votes,2
+Park,02-01,State House,50,,Under Votes,122
+Park,02-01,Ballots Cast,,,Ballots Cast,1298
+Park,02-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,02-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,278
+Park,02-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,02-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,239
+Park,02-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,2
+Park,02-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,61
+Park,02-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Park,02-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,257
+Park,02-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,02-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,267
+Park,03-01,U.S. Senate,,REP,Harriet Hageman,506
+Park,03-01,U.S. Senate,,DEM,James Byrd,118
+Park,03-01,U.S. Senate,,,Write-ins,9
+Park,03-01,U.S. Senate,,,Over Votes,0
+Park,03-01,U.S. Senate,,,Under Votes,9
+Park,03-01,U.S. House,,REP,Chuck Gray,439
+Park,03-01,U.S. House,,DEM,Lisa Kinney,122
+Park,03-01,U.S. House,,LIB,Shawn Johnson,34
+Park,03-01,U.S. House,,CTRY,Jeffrey Haggit,22
+Park,03-01,U.S. House,,,Write-ins,9
+Park,03-01,U.S. House,,,Over Votes,0
+Park,03-01,U.S. House,,,Under Votes,16
+Park,03-01,Governor,,REP,Eric Barlow,412
+Park,03-01,Governor,,DEM,Kenneth R. Casner,42
+Park,03-01,Governor,,CTRY,Rebecca Bextel,167
+Park,03-01,Governor,,,Write-ins,7
+Park,03-01,Governor,,,Over Votes,0
+Park,03-01,Governor,,,Under Votes,14
+Park,03-01,Secretary of State,,REP,Robert Short,479
+Park,03-01,Secretary of State,,DEM,Bryan McCarty,72
+Park,03-01,Secretary of State,,CTRY,Tamara Trujillo,65
+Park,03-01,Secretary of State,,,Write-ins,4
+Park,03-01,Secretary of State,,,Over Votes,0
+Park,03-01,Secretary of State,,,Under Votes,22
+Park,03-01,State Auditor,,REP,Kristi Racines,565
+Park,03-01,State Auditor,,,Write-ins,9
+Park,03-01,State Auditor,,,Over Votes,1
+Park,03-01,State Auditor,,,Under Votes,67
+Park,03-01,State Treasurer,,REP,Curt Meier,559
+Park,03-01,State Treasurer,,,Write-ins,10
+Park,03-01,State Treasurer,,,Over Votes,0
+Park,03-01,State Treasurer,,,Under Votes,73
+Park,03-01,Superintendent of Public Instruction,,REP,Steve Harshman,526
+Park,03-01,Superintendent of Public Instruction,,DEM,Ana Cordova,74
+Park,03-01,Superintendent of Public Instruction,,,Write-ins,8
+Park,03-01,Superintendent of Public Instruction,,,Over Votes,0
+Park,03-01,Superintendent of Public Instruction,,,Under Votes,34
+Park,03-01,State House,50,REP,David Hill,514
+Park,03-01,State House,50,LIB,Carrie Satterwhite,81
+Park,03-01,State House,50,,Write-ins,9
+Park,03-01,State House,50,,Over Votes,2
+Park,03-01,State House,50,,Under Votes,36
+Park,03-01,Ballots Cast,,,Ballots Cast,642
+Park,03-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,03-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,123
+Park,03-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,03-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,102
+Park,03-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,03-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,12
+Park,03-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,03-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,120
+Park,03-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,03-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,118
+Park,03-02,U.S. Senate,,REP,Harriet Hageman,690
+Park,03-02,U.S. Senate,,DEM,James Byrd,224
+Park,03-02,U.S. Senate,,,Write-ins,9
+Park,03-02,U.S. Senate,,,Over Votes,0
+Park,03-02,U.S. Senate,,,Under Votes,24
+Park,03-02,U.S. House,,REP,Chuck Gray,571
+Park,03-02,U.S. House,,DEM,Lisa Kinney,210
+Park,03-02,U.S. House,,LIB,Shawn Johnson,84
+Park,03-02,U.S. House,,CTRY,Jeffrey Haggit,32
+Park,03-02,U.S. House,,,Write-ins,8
+Park,03-02,U.S. House,,,Over Votes,6
+Park,03-02,U.S. House,,,Under Votes,36
+Park,03-02,Governor,,REP,Eric Barlow,662
+Park,03-02,Governor,,DEM,Kenneth R. Casner,50
+Park,03-02,Governor,,CTRY,Rebecca Bextel,222
+Park,03-02,Governor,,,Write-ins,3
+Park,03-02,Governor,,,Over Votes,1
+Park,03-02,Governor,,,Under Votes,9
+Park,03-02,Secretary of State,,REP,Robert Short,726
+Park,03-02,Secretary of State,,DEM,Bryan McCarty,104
+Park,03-02,Secretary of State,,CTRY,Tamara Trujillo,82
+Park,03-02,Secretary of State,,,Write-ins,0
+Park,03-02,Secretary of State,,,Over Votes,1
+Park,03-02,Secretary of State,,,Under Votes,34
+Park,03-02,State Auditor,,REP,Kristi Racines,808
+Park,03-02,State Auditor,,,Write-ins,2
+Park,03-02,State Auditor,,,Over Votes,0
+Park,03-02,State Auditor,,,Under Votes,137
+Park,03-02,State Treasurer,,REP,Curt Meier,816
+Park,03-02,State Treasurer,,,Write-ins,4
+Park,03-02,State Treasurer,,,Over Votes,0
+Park,03-02,State Treasurer,,,Under Votes,127
+Park,03-02,Superintendent of Public Instruction,,REP,Steve Harshman,782
+Park,03-02,Superintendent of Public Instruction,,DEM,Ana Cordova,111
+Park,03-02,Superintendent of Public Instruction,,,Write-ins,10
+Park,03-02,Superintendent of Public Instruction,,,Over Votes,0
+Park,03-02,Superintendent of Public Instruction,,,Under Votes,44
+Park,03-02,State House,28,REP,Allen Hogg,347
+Park,03-02,State House,28,DEM,Larry Alwin,51
+Park,03-02,State House,28,,Write-ins,0
+Park,03-02,State House,28,,Over Votes,0
+Park,03-02,State House,28,,Under Votes,16
+Park,03-02,State House,50,REP,David Hill,429
+Park,03-02,State House,50,LIB,Carrie Satterwhite,65
+Park,03-02,State House,50,,Write-ins,6
+Park,03-02,State House,50,,Over Votes,0
+Park,03-02,State House,50,,Under Votes,33
+Park,03-02,Ballots Cast,,,Ballots Cast,947
+Park,03-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,03-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,196
+Park,03-02,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,1
+Park,03-02,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,167
+Park,03-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,2
+Park,03-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,28
+Park,03-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,2
+Park,03-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,173
+Park,03-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Park,03-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,186
+Park,04-01,U.S. Senate,,REP,Harriet Hageman,757
+Park,04-01,U.S. Senate,,DEM,James Byrd,185
+Park,04-01,U.S. Senate,,,Write-ins,0
+Park,04-01,U.S. Senate,,,Over Votes,0
+Park,04-01,U.S. Senate,,,Under Votes,23
+Park,04-01,U.S. House,,REP,Chuck Gray,663
+Park,04-01,U.S. House,,DEM,Lisa Kinney,164
+Park,04-01,U.S. House,,LIB,Shawn Johnson,63
+Park,04-01,U.S. House,,CTRY,Jeffrey Haggit,34
+Park,04-01,U.S. House,,,Write-ins,5
+Park,04-01,U.S. House,,,Over Votes,5
+Park,04-01,U.S. House,,,Under Votes,31
+Park,04-01,Governor,,REP,Eric Barlow,599
+Park,04-01,Governor,,DEM,Kenneth R. Casner,74
+Park,04-01,Governor,,CTRY,Rebecca Bextel,273
+Park,04-01,Governor,,,Write-ins,3
+Park,04-01,Governor,,,Over Votes,0
+Park,04-01,Governor,,,Under Votes,16
+Park,04-01,Secretary of State,,REP,Robert Short,696
+Park,04-01,Secretary of State,,DEM,Bryan McCarty,109
+Park,04-01,Secretary of State,,CTRY,Tamara Trujillo,113
+Park,04-01,Secretary of State,,,Write-ins,8
+Park,04-01,Secretary of State,,,Over Votes,0
+Park,04-01,Secretary of State,,,Under Votes,39
+Park,04-01,State Auditor,,REP,Kristi Racines,804
+Park,04-01,State Auditor,,,Write-ins,5
+Park,04-01,State Auditor,,,Over Votes,0
+Park,04-01,State Auditor,,,Under Votes,156
+Park,04-01,State Treasurer,,REP,Curt Meier,795
+Park,04-01,State Treasurer,,,Write-ins,9
+Park,04-01,State Treasurer,,,Over Votes,1
+Park,04-01,State Treasurer,,,Under Votes,160
+Park,04-01,Superintendent of Public Instruction,,REP,Steve Harshman,766
+Park,04-01,Superintendent of Public Instruction,,DEM,Ana Cordova,114
+Park,04-01,Superintendent of Public Instruction,,,Write-ins,5
+Park,04-01,Superintendent of Public Instruction,,,Over Votes,0
+Park,04-01,Superintendent of Public Instruction,,,Under Votes,80
+Park,04-01,State House,24,REP,Quin Blair,783
+Park,04-01,State House,24,,Write-ins,23
+Park,04-01,State House,24,,Over Votes,0
+Park,04-01,State House,24,,Under Votes,159
+Park,04-01,Ballots Cast,,,Ballots Cast,965
+Park,04-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,04-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,239
+Park,04-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,04-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,211
+Park,04-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,04-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,37
+Park,04-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Park,04-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,209
+Park,04-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Park,04-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,221
+Park,04-02,U.S. Senate,,REP,Harriet Hageman,130
+Park,04-02,U.S. Senate,,DEM,James Byrd,23
+Park,04-02,U.S. Senate,,,Write-ins,0
+Park,04-02,U.S. Senate,,,Over Votes,0
+Park,04-02,U.S. Senate,,,Under Votes,4
+Park,04-02,U.S. House,,REP,Chuck Gray,108
+Park,04-02,U.S. House,,DEM,Lisa Kinney,20
+Park,04-02,U.S. House,,LIB,Shawn Johnson,11
+Park,04-02,U.S. House,,CTRY,Jeffrey Haggit,9
+Park,04-02,U.S. House,,,Write-ins,1
+Park,04-02,U.S. House,,,Over Votes,1
+Park,04-02,U.S. House,,,Under Votes,7
+Park,04-02,Governor,,REP,Eric Barlow,92
+Park,04-02,Governor,,DEM,Kenneth R. Casner,9
+Park,04-02,Governor,,CTRY,Rebecca Bextel,52
+Park,04-02,Governor,,,Write-ins,0
+Park,04-02,Governor,,,Over Votes,0
+Park,04-02,Governor,,,Under Votes,4
+Park,04-02,Secretary of State,,REP,Robert Short,107
+Park,04-02,Secretary of State,,DEM,Bryan McCarty,15
+Park,04-02,Secretary of State,,CTRY,Tamara Trujillo,28
+Park,04-02,Secretary of State,,,Write-ins,1
+Park,04-02,Secretary of State,,,Over Votes,0
+Park,04-02,Secretary of State,,,Under Votes,6
+Park,04-02,State Auditor,,REP,Kristi Racines,138
+Park,04-02,State Auditor,,,Write-ins,2
+Park,04-02,State Auditor,,,Over Votes,0
+Park,04-02,State Auditor,,,Under Votes,17
+Park,04-02,State Treasurer,,REP,Curt Meier,139
+Park,04-02,State Treasurer,,,Write-ins,2
+Park,04-02,State Treasurer,,,Over Votes,0
+Park,04-02,State Treasurer,,,Under Votes,16
+Park,04-02,Superintendent of Public Instruction,,REP,Steve Harshman,138
+Park,04-02,Superintendent of Public Instruction,,DEM,Ana Cordova,12
+Park,04-02,Superintendent of Public Instruction,,,Write-ins,1
+Park,04-02,Superintendent of Public Instruction,,,Over Votes,0
+Park,04-02,Superintendent of Public Instruction,,,Under Votes,6
+Park,04-02,State House,24,REP,Quin Blair,5
+Park,04-02,State House,24,,Write-ins,0
+Park,04-02,State House,24,,Over Votes,0
+Park,04-02,State House,24,,Under Votes,3
+Park,04-02,State House,50,REP,David Hill,125
+Park,04-02,State House,50,LIB,Carrie Satterwhite,13
+Park,04-02,State House,50,,Write-ins,1
+Park,04-02,State House,50,,Over Votes,0
+Park,04-02,State House,50,,Under Votes,10
+Park,04-02,Ballots Cast,,,Ballots Cast,157
+Park,04-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,04-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,29
+Park,04-02,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,04-02,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,30
+Park,04-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,04-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,6
+Park,04-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,04-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,25
+Park,04-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,04-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,25
+Park,06-01,U.S. Senate,,REP,Harriet Hageman,244
+Park,06-01,U.S. Senate,,DEM,James Byrd,44
+Park,06-01,U.S. Senate,,,Write-ins,2
+Park,06-01,U.S. Senate,,,Over Votes,1
+Park,06-01,U.S. Senate,,,Under Votes,9
+Park,06-01,U.S. House,,REP,Chuck Gray,224
+Park,06-01,U.S. House,,DEM,Lisa Kinney,49
+Park,06-01,U.S. House,,LIB,Shawn Johnson,8
+Park,06-01,U.S. House,,CTRY,Jeffrey Haggit,6
+Park,06-01,U.S. House,,,Write-ins,3
+Park,06-01,U.S. House,,,Over Votes,0
+Park,06-01,U.S. House,,,Under Votes,10
+Park,06-01,Governor,,REP,Eric Barlow,200
+Park,06-01,Governor,,DEM,Kenneth R. Casner,15
+Park,06-01,Governor,,CTRY,Rebecca Bextel,79
+Park,06-01,Governor,,,Write-ins,0
+Park,06-01,Governor,,,Over Votes,0
+Park,06-01,Governor,,,Under Votes,6
+Park,06-01,Secretary of State,,REP,Robert Short,231
+Park,06-01,Secretary of State,,DEM,Bryan McCarty,22
+Park,06-01,Secretary of State,,CTRY,Tamara Trujillo,35
+Park,06-01,Secretary of State,,,Write-ins,0
+Park,06-01,Secretary of State,,,Over Votes,0
+Park,06-01,Secretary of State,,,Under Votes,12
+Park,06-01,State Auditor,,REP,Kristi Racines,261
+Park,06-01,State Auditor,,,Write-ins,1
+Park,06-01,State Auditor,,,Over Votes,0
+Park,06-01,State Auditor,,,Under Votes,38
+Park,06-01,State Treasurer,,REP,Curt Meier,261
+Park,06-01,State Treasurer,,,Write-ins,1
+Park,06-01,State Treasurer,,,Over Votes,0
+Park,06-01,State Treasurer,,,Under Votes,38
+Park,06-01,Superintendent of Public Instruction,,REP,Steve Harshman,253
+Park,06-01,Superintendent of Public Instruction,,DEM,Ana Cordova,25
+Park,06-01,Superintendent of Public Instruction,,,Write-ins,0
+Park,06-01,Superintendent of Public Instruction,,,Over Votes,0
+Park,06-01,Superintendent of Public Instruction,,,Under Votes,22
+Park,06-01,State Senate,19,REP,R. J. Kost,233
+Park,06-01,State Senate,19,,Write-ins,12
+Park,06-01,State Senate,19,,Over Votes,0
+Park,06-01,State Senate,19,,Under Votes,55
+Park,06-01,State House,26,REP,Dalton Banks,245
+Park,06-01,State House,26,DEM,Ralph Nieder-Westermann,28
+Park,06-01,State House,26,,Write-ins,0
+Park,06-01,State House,26,,Over Votes,0
+Park,06-01,State House,26,,Under Votes,27
+Park,06-01,Ballots Cast,,,Ballots Cast,300
+Park,06-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,06-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,67
+Park,06-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,1
+Park,06-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,55
+Park,06-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Park,06-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Park,06-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,06-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,56
+Park,06-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,3
+Park,06-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,54
+Park,07-02,U.S. Senate,,REP,Harriet Hageman,31
+Park,07-02,U.S. Senate,,DEM,James Byrd,15
+Park,07-02,U.S. Senate,,,Write-ins,0
+Park,07-02,U.S. Senate,,,Over Votes,0
+Park,07-02,U.S. Senate,,,Under Votes,1
+Park,07-02,U.S. House,,REP,Chuck Gray,27
+Park,07-02,U.S. House,,DEM,Lisa Kinney,14
+Park,07-02,U.S. House,,LIB,Shawn Johnson,3
+Park,07-02,U.S. House,,CTRY,Jeffrey Haggit,2
+Park,07-02,U.S. House,,,Write-ins,1
+Park,07-02,U.S. House,,,Over Votes,0
+Park,07-02,U.S. House,,,Under Votes,0
+Park,07-02,Governor,,REP,Eric Barlow,31
+Park,07-02,Governor,,DEM,Kenneth R. Casner,5
+Park,07-02,Governor,,CTRY,Rebecca Bextel,9
+Park,07-02,Governor,,,Write-ins,2
+Park,07-02,Governor,,,Over Votes,0
+Park,07-02,Governor,,,Under Votes,0
+Park,07-02,Secretary of State,,REP,Robert Short,37
+Park,07-02,Secretary of State,,DEM,Bryan McCarty,3
+Park,07-02,Secretary of State,,CTRY,Tamara Trujillo,3
+Park,07-02,Secretary of State,,,Write-ins,0
+Park,07-02,Secretary of State,,,Over Votes,0
+Park,07-02,Secretary of State,,,Under Votes,4
+Park,07-02,State Auditor,,REP,Kristi Racines,38
+Park,07-02,State Auditor,,,Write-ins,0
+Park,07-02,State Auditor,,,Over Votes,0
+Park,07-02,State Auditor,,,Under Votes,9
+Park,07-02,State Treasurer,,REP,Curt Meier,42
+Park,07-02,State Treasurer,,,Write-ins,0
+Park,07-02,State Treasurer,,,Over Votes,0
+Park,07-02,State Treasurer,,,Under Votes,5
+Park,07-02,Superintendent of Public Instruction,,REP,Steve Harshman,37
+Park,07-02,Superintendent of Public Instruction,,DEM,Ana Cordova,4
+Park,07-02,Superintendent of Public Instruction,,,Write-ins,0
+Park,07-02,Superintendent of Public Instruction,,,Over Votes,0
+Park,07-02,Superintendent of Public Instruction,,,Under Votes,6
+Park,07-02,State House,24,REP,Quin Blair,36
+Park,07-02,State House,24,,Write-ins,0
+Park,07-02,State House,24,,Over Votes,0
+Park,07-02,State House,24,,Under Votes,11
+Park,07-02,Ballots Cast,,,Ballots Cast,47
+Park,07-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,07-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,13
+Park,07-02,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,07-02,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,10
+Park,07-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,07-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,0
+Park,07-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,07-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,12
+Park,07-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,07-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,13
+Park,08-01,U.S. Senate,,REP,Harriet Hageman,90
+Park,08-01,U.S. Senate,,DEM,James Byrd,13
+Park,08-01,U.S. Senate,,,Write-ins,2
+Park,08-01,U.S. Senate,,,Over Votes,0
+Park,08-01,U.S. Senate,,,Under Votes,2
+Park,08-01,U.S. House,,REP,Chuck Gray,74
+Park,08-01,U.S. House,,DEM,Lisa Kinney,15
+Park,08-01,U.S. House,,LIB,Shawn Johnson,7
+Park,08-01,U.S. House,,CTRY,Jeffrey Haggit,2
+Park,08-01,U.S. House,,,Write-ins,1
+Park,08-01,U.S. House,,,Over Votes,0
+Park,08-01,U.S. House,,,Under Votes,8
+Park,08-01,Governor,,REP,Eric Barlow,78
+Park,08-01,Governor,,DEM,Kenneth R. Casner,2
+Park,08-01,Governor,,CTRY,Rebecca Bextel,22
+Park,08-01,Governor,,,Write-ins,0
+Park,08-01,Governor,,,Over Votes,0
+Park,08-01,Governor,,,Under Votes,5
+Park,08-01,Secretary of State,,REP,Robert Short,88
+Park,08-01,Secretary of State,,DEM,Bryan McCarty,7
+Park,08-01,Secretary of State,,CTRY,Tamara Trujillo,6
+Park,08-01,Secretary of State,,,Write-ins,1
+Park,08-01,Secretary of State,,,Over Votes,0
+Park,08-01,Secretary of State,,,Under Votes,5
+Park,08-01,State Auditor,,REP,Kristi Racines,98
+Park,08-01,State Auditor,,,Write-ins,1
+Park,08-01,State Auditor,,,Over Votes,0
+Park,08-01,State Auditor,,,Under Votes,8
+Park,08-01,State Treasurer,,REP,Curt Meier,96
+Park,08-01,State Treasurer,,,Write-ins,1
+Park,08-01,State Treasurer,,,Over Votes,0
+Park,08-01,State Treasurer,,,Under Votes,10
+Park,08-01,Superintendent of Public Instruction,,REP,Steve Harshman,94
+Park,08-01,Superintendent of Public Instruction,,DEM,Ana Cordova,7
+Park,08-01,Superintendent of Public Instruction,,,Write-ins,3
+Park,08-01,Superintendent of Public Instruction,,,Over Votes,0
+Park,08-01,Superintendent of Public Instruction,,,Under Votes,3
+Park,08-01,State House,28,REP,Allen Hogg,94
+Park,08-01,State House,28,DEM,Larry Alwin,4
+Park,08-01,State House,28,,Write-ins,1
+Park,08-01,State House,28,,Over Votes,0
+Park,08-01,State House,28,,Under Votes,8
+Park,08-01,Ballots Cast,,,Ballots Cast,107
+Park,08-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,08-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,26
+Park,08-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,08-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,23
+Park,08-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Park,08-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,9
+Park,08-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,08-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,22
+Park,08-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,08-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,25
+Park,08-02,U.S. Senate,,REP,Harriet Hageman,116
+Park,08-02,U.S. Senate,,DEM,James Byrd,35
+Park,08-02,U.S. Senate,,,Write-ins,2
+Park,08-02,U.S. Senate,,,Over Votes,0
+Park,08-02,U.S. Senate,,,Under Votes,3
+Park,08-02,U.S. House,,REP,Chuck Gray,100
+Park,08-02,U.S. House,,DEM,Lisa Kinney,28
+Park,08-02,U.S. House,,LIB,Shawn Johnson,18
+Park,08-02,U.S. House,,CTRY,Jeffrey Haggit,3
+Park,08-02,U.S. House,,,Write-ins,0
+Park,08-02,U.S. House,,,Over Votes,1
+Park,08-02,U.S. House,,,Under Votes,6
+Park,08-02,Governor,,REP,Eric Barlow,92
+Park,08-02,Governor,,DEM,Kenneth R. Casner,19
+Park,08-02,Governor,,CTRY,Rebecca Bextel,39
+Park,08-02,Governor,,,Write-ins,1
+Park,08-02,Governor,,,Over Votes,1
+Park,08-02,Governor,,,Under Votes,4
+Park,08-02,Secretary of State,,REP,Robert Short,114
+Park,08-02,Secretary of State,,DEM,Bryan McCarty,25
+Park,08-02,Secretary of State,,CTRY,Tamara Trujillo,14
+Park,08-02,Secretary of State,,,Write-ins,0
+Park,08-02,Secretary of State,,,Over Votes,0
+Park,08-02,Secretary of State,,,Under Votes,3
+Park,08-02,State Auditor,,REP,Kristi Racines,131
+Park,08-02,State Auditor,,,Write-ins,0
+Park,08-02,State Auditor,,,Over Votes,0
+Park,08-02,State Auditor,,,Under Votes,25
+Park,08-02,State Treasurer,,REP,Curt Meier,131
+Park,08-02,State Treasurer,,,Write-ins,0
+Park,08-02,State Treasurer,,,Over Votes,0
+Park,08-02,State Treasurer,,,Under Votes,25
+Park,08-02,Superintendent of Public Instruction,,REP,Steve Harshman,127
+Park,08-02,Superintendent of Public Instruction,,DEM,Ana Cordova,22
+Park,08-02,Superintendent of Public Instruction,,,Write-ins,0
+Park,08-02,Superintendent of Public Instruction,,,Over Votes,1
+Park,08-02,Superintendent of Public Instruction,,,Under Votes,6
+Park,08-02,State House,28,REP,Allen Hogg,141
+Park,08-02,State House,28,DEM,Larry Alwin,12
+Park,08-02,State House,28,,Write-ins,0
+Park,08-02,State House,28,,Over Votes,0
+Park,08-02,State House,28,,Under Votes,3
+Park,08-02,Ballots Cast,,,Ballots Cast,156
+Park,08-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,08-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,27
+Park,08-02,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,08-02,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,24
+Park,08-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,08-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,11
+Park,08-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,08-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,28
+Park,08-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,08-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,27
+Park,08-03,U.S. Senate,,REP,Harriet Hageman,109
+Park,08-03,U.S. Senate,,DEM,James Byrd,18
+Park,08-03,U.S. Senate,,,Write-ins,1
+Park,08-03,U.S. Senate,,,Over Votes,0
+Park,08-03,U.S. Senate,,,Under Votes,1
+Park,08-03,U.S. House,,REP,Chuck Gray,102
+Park,08-03,U.S. House,,DEM,Lisa Kinney,13
+Park,08-03,U.S. House,,LIB,Shawn Johnson,6
+Park,08-03,U.S. House,,CTRY,Jeffrey Haggit,2
+Park,08-03,U.S. House,,,Write-ins,1
+Park,08-03,U.S. House,,,Over Votes,1
+Park,08-03,U.S. House,,,Under Votes,4
+Park,08-03,Governor,,REP,Eric Barlow,66
+Park,08-03,Governor,,DEM,Kenneth R. Casner,6
+Park,08-03,Governor,,CTRY,Rebecca Bextel,53
+Park,08-03,Governor,,,Write-ins,1
+Park,08-03,Governor,,,Over Votes,0
+Park,08-03,Governor,,,Under Votes,3
+Park,08-03,Secretary of State,,REP,Robert Short,81
+Park,08-03,Secretary of State,,DEM,Bryan McCarty,10
+Park,08-03,Secretary of State,,CTRY,Tamara Trujillo,33
+Park,08-03,Secretary of State,,,Write-ins,0
+Park,08-03,Secretary of State,,,Over Votes,0
+Park,08-03,Secretary of State,,,Under Votes,5
+Park,08-03,State Auditor,,REP,Kristi Racines,115
+Park,08-03,State Auditor,,,Write-ins,0
+Park,08-03,State Auditor,,,Over Votes,0
+Park,08-03,State Auditor,,,Under Votes,14
+Park,08-03,State Treasurer,,REP,Curt Meier,113
+Park,08-03,State Treasurer,,,Write-ins,1
+Park,08-03,State Treasurer,,,Over Votes,0
+Park,08-03,State Treasurer,,,Under Votes,15
+Park,08-03,Superintendent of Public Instruction,,REP,Steve Harshman,105
+Park,08-03,Superintendent of Public Instruction,,DEM,Ana Cordova,10
+Park,08-03,Superintendent of Public Instruction,,,Write-ins,7
+Park,08-03,Superintendent of Public Instruction,,,Over Votes,0
+Park,08-03,Superintendent of Public Instruction,,,Under Votes,7
+Park,08-03,State House,28,REP,Allen Hogg,110
+Park,08-03,State House,28,DEM,Larry Alwin,6
+Park,08-03,State House,28,,Write-ins,7
+Park,08-03,State House,28,,Over Votes,0
+Park,08-03,State House,28,,Under Votes,6
+Park,08-03,Ballots Cast,,,Ballots Cast,129
+Park,08-03,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Park,08-03,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,30
+Park,08-03,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,08-03,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,28
+Park,08-03,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,08-03,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,7
+Park,08-03,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,08-03,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,28
+Park,08-03,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,08-03,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,27
+Park,09-01,U.S. Senate,,REP,Harriet Hageman,400
+Park,09-01,U.S. Senate,,DEM,James Byrd,174
+Park,09-01,U.S. Senate,,,Write-ins,1
+Park,09-01,U.S. Senate,,,Over Votes,0
+Park,09-01,U.S. Senate,,,Under Votes,9
+Park,09-01,U.S. House,,REP,Chuck Gray,337
+Park,09-01,U.S. House,,DEM,Lisa Kinney,176
+Park,09-01,U.S. House,,LIB,Shawn Johnson,26
+Park,09-01,U.S. House,,CTRY,Jeffrey Haggit,22
+Park,09-01,U.S. House,,,Write-ins,1
+Park,09-01,U.S. House,,,Over Votes,5
+Park,09-01,U.S. House,,,Under Votes,17
+Park,09-01,Governor,,REP,Eric Barlow,350
+Park,09-01,Governor,,DEM,Kenneth R. Casner,96
+Park,09-01,Governor,,CTRY,Rebecca Bextel,120
+Park,09-01,Governor,,,Write-ins,6
+Park,09-01,Governor,,,Over Votes,1
+Park,09-01,Governor,,,Under Votes,11
+Park,09-01,Secretary of State,,REP,Robert Short,371
+Park,09-01,Secretary of State,,DEM,Bryan McCarty,128
+Park,09-01,Secretary of State,,CTRY,Tamara Trujillo,62
+Park,09-01,Secretary of State,,,Write-ins,2
+Park,09-01,Secretary of State,,,Over Votes,0
+Park,09-01,Secretary of State,,,Under Votes,21
+Park,09-01,State Auditor,,REP,Kristi Racines,477
+Park,09-01,State Auditor,,,Write-ins,10
+Park,09-01,State Auditor,,,Over Votes,0
+Park,09-01,State Auditor,,,Under Votes,97
+Park,09-01,State Treasurer,,REP,Curt Meier,479
+Park,09-01,State Treasurer,,,Write-ins,9
+Park,09-01,State Treasurer,,,Over Votes,0
+Park,09-01,State Treasurer,,,Under Votes,96
+Park,09-01,Superintendent of Public Instruction,,REP,Steve Harshman,429
+Park,09-01,Superintendent of Public Instruction,,DEM,Ana Cordova,128
+Park,09-01,Superintendent of Public Instruction,,,Write-ins,5
+Park,09-01,Superintendent of Public Instruction,,,Over Votes,0
+Park,09-01,Superintendent of Public Instruction,,,Under Votes,22
+Park,09-01,State Senate,19,REP,R. J. Kost,446
+Park,09-01,State Senate,19,,Write-ins,32
+Park,09-01,State Senate,19,,Over Votes,0
+Park,09-01,State Senate,19,,Under Votes,106
+Park,09-01,State House,25,REP,John Wetzel,459
+Park,09-01,State House,25,,Write-ins,22
+Park,09-01,State House,25,,Over Votes,0
+Park,09-01,State House,25,,Under Votes,103
+Park,09-01,Ballots Cast,,,Ballots Cast,584
+Park,09-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,09-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,118
+Park,09-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,09-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,95
+Park,09-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,09-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,21
+Park,09-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Park,09-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,98
+Park,09-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,4
+Park,09-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,109
+Park,09-05,U.S. Senate,,REP,Harriet Hageman,518
+Park,09-05,U.S. Senate,,DEM,James Byrd,256
+Park,09-05,U.S. Senate,,,Write-ins,4
+Park,09-05,U.S. Senate,,,Over Votes,0
+Park,09-05,U.S. Senate,,,Under Votes,20
+Park,09-05,U.S. House,,REP,Chuck Gray,450
+Park,09-05,U.S. House,,DEM,Lisa Kinney,245
+Park,09-05,U.S. House,,LIB,Shawn Johnson,44
+Park,09-05,U.S. House,,CTRY,Jeffrey Haggit,17
+Park,09-05,U.S. House,,,Write-ins,1
+Park,09-05,U.S. House,,,Over Votes,9
+Park,09-05,U.S. House,,,Under Votes,32
+Park,09-05,Governor,,REP,Eric Barlow,549
+Park,09-05,Governor,,DEM,Kenneth R. Casner,75
+Park,09-05,Governor,,CTRY,Rebecca Bextel,162
+Park,09-05,Governor,,,Write-ins,0
+Park,09-05,Governor,,,Over Votes,0
+Park,09-05,Governor,,,Under Votes,12
+Park,09-05,Secretary of State,,REP,Robert Short,547
+Park,09-05,Secretary of State,,DEM,Bryan McCarty,157
+Park,09-05,Secretary of State,,CTRY,Tamara Trujillo,62
+Park,09-05,Secretary of State,,,Write-ins,2
+Park,09-05,Secretary of State,,,Over Votes,1
+Park,09-05,Secretary of State,,,Under Votes,29
+Park,09-05,State Auditor,,REP,Kristi Racines,671
+Park,09-05,State Auditor,,,Write-ins,4
+Park,09-05,State Auditor,,,Over Votes,0
+Park,09-05,State Auditor,,,Under Votes,123
+Park,09-05,State Treasurer,,REP,Curt Meier,667
+Park,09-05,State Treasurer,,,Write-ins,10
+Park,09-05,State Treasurer,,,Over Votes,0
+Park,09-05,State Treasurer,,,Under Votes,121
+Park,09-05,Superintendent of Public Instruction,,REP,Steve Harshman,635
+Park,09-05,Superintendent of Public Instruction,,DEM,Ana Cordova,133
+Park,09-05,Superintendent of Public Instruction,,,Write-ins,6
+Park,09-05,Superintendent of Public Instruction,,,Over Votes,0
+Park,09-05,Superintendent of Public Instruction,,,Under Votes,24
+Park,09-05,State Senate,19,REP,R. J. Kost,624
+Park,09-05,State Senate,19,,Write-ins,49
+Park,09-05,State Senate,19,,Over Votes,0
+Park,09-05,State Senate,19,,Under Votes,125
+Park,09-05,State House,25,REP,John Wetzel,627
+Park,09-05,State House,25,,Write-ins,34
+Park,09-05,State House,25,,Over Votes,0
+Park,09-05,State House,25,,Under Votes,137
+Park,09-05,Ballots Cast,,,Ballots Cast,798
+Park,09-05,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,09-05,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,184
+Park,09-05,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,09-05,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,146
+Park,09-05,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Park,09-05,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,44
+Park,09-05,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,09-05,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,155
+Park,09-05,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,11
+Park,09-05,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,159
+Park,09-07,U.S. Senate,,REP,Harriet Hageman,384
+Park,09-07,U.S. Senate,,DEM,James Byrd,173
+Park,09-07,U.S. Senate,,,Write-ins,4
+Park,09-07,U.S. Senate,,,Over Votes,1
+Park,09-07,U.S. Senate,,,Under Votes,7
+Park,09-07,U.S. House,,REP,Chuck Gray,336
+Park,09-07,U.S. House,,DEM,Lisa Kinney,167
+Park,09-07,U.S. House,,LIB,Shawn Johnson,25
+Park,09-07,U.S. House,,CTRY,Jeffrey Haggit,26
+Park,09-07,U.S. House,,,Write-ins,1
+Park,09-07,U.S. House,,,Over Votes,2
+Park,09-07,U.S. House,,,Under Votes,12
+Park,09-07,Governor,,REP,Eric Barlow,334
+Park,09-07,Governor,,DEM,Kenneth R. Casner,71
+Park,09-07,Governor,,CTRY,Rebecca Bextel,147
+Park,09-07,Governor,,,Write-ins,6
+Park,09-07,Governor,,,Over Votes,2
+Park,09-07,Governor,,,Under Votes,9
+Park,09-07,Secretary of State,,REP,Robert Short,358
+Park,09-07,Secretary of State,,DEM,Bryan McCarty,116
+Park,09-07,Secretary of State,,CTRY,Tamara Trujillo,73
+Park,09-07,Secretary of State,,,Write-ins,1
+Park,09-07,Secretary of State,,,Over Votes,1
+Park,09-07,Secretary of State,,,Under Votes,20
+Park,09-07,State Auditor,,REP,Kristi Racines,475
+Park,09-07,State Auditor,,,Write-ins,4
+Park,09-07,State Auditor,,,Over Votes,0
+Park,09-07,State Auditor,,,Under Votes,90
+Park,09-07,State Treasurer,,REP,Curt Meier,466
+Park,09-07,State Treasurer,,,Write-ins,8
+Park,09-07,State Treasurer,,,Over Votes,0
+Park,09-07,State Treasurer,,,Under Votes,95
+Park,09-07,Superintendent of Public Instruction,,REP,Steve Harshman,412
+Park,09-07,Superintendent of Public Instruction,,DEM,Ana Cordova,124
+Park,09-07,Superintendent of Public Instruction,,,Write-ins,6
+Park,09-07,Superintendent of Public Instruction,,,Over Votes,0
+Park,09-07,Superintendent of Public Instruction,,,Under Votes,27
+Park,09-07,State Senate,19,REP,R. J. Kost,453
+Park,09-07,State Senate,19,,Write-ins,25
+Park,09-07,State Senate,19,,Over Votes,0
+Park,09-07,State Senate,19,,Under Votes,91
+Park,09-07,State House,25,REP,John Wetzel,450
+Park,09-07,State House,25,,Write-ins,23
+Park,09-07,State House,25,,Over Votes,1
+Park,09-07,State House,25,,Under Votes,95
+Park,09-07,Ballots Cast,,,Ballots Cast,569
+Park,09-07,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,09-07,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,105
+Park,09-07,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,09-07,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,79
+Park,09-07,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,09-07,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,28
+Park,09-07,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,09-07,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,86
+Park,09-07,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,09-07,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,84
+Park,10-1,U.S. Senate,,REP,Harriet Hageman,357
+Park,10-1,U.S. Senate,,DEM,James Byrd,95
+Park,10-1,U.S. Senate,,,Write-ins,1
+Park,10-1,U.S. Senate,,,Over Votes,0
+Park,10-1,U.S. Senate,,,Under Votes,8
+Park,10-1,U.S. House,,REP,Chuck Gray,317
+Park,10-1,U.S. House,,DEM,Lisa Kinney,91
+Park,10-1,U.S. House,,LIB,Shawn Johnson,20
+Park,10-1,U.S. House,,CTRY,Jeffrey Haggit,17
+Park,10-1,U.S. House,,,Write-ins,1
+Park,10-1,U.S. House,,,Over Votes,3
+Park,10-1,U.S. House,,,Under Votes,12
+Park,10-1,Governor,,REP,Eric Barlow,307
+Park,10-1,Governor,,DEM,Kenneth R. Casner,31
+Park,10-1,Governor,,CTRY,Rebecca Bextel,110
+Park,10-1,Governor,,,Write-ins,5
+Park,10-1,Governor,,,Over Votes,1
+Park,10-1,Governor,,,Under Votes,7
+Park,10-1,Secretary of State,,REP,Robert Short,328
+Park,10-1,Secretary of State,,DEM,Bryan McCarty,58
+Park,10-1,Secretary of State,,CTRY,Tamara Trujillo,51
+Park,10-1,Secretary of State,,,Write-ins,5
+Park,10-1,Secretary of State,,,Over Votes,1
+Park,10-1,Secretary of State,,,Under Votes,18
+Park,10-1,State Auditor,,REP,Kristi Racines,395
+Park,10-1,State Auditor,,,Write-ins,2
+Park,10-1,State Auditor,,,Over Votes,0
+Park,10-1,State Auditor,,,Under Votes,64
+Park,10-1,State Treasurer,,REP,Curt Meier,392
+Park,10-1,State Treasurer,,,Write-ins,4
+Park,10-1,State Treasurer,,,Over Votes,0
+Park,10-1,State Treasurer,,,Under Votes,65
+Park,10-1,Superintendent of Public Instruction,,REP,Steve Harshman,375
+Park,10-1,Superintendent of Public Instruction,,DEM,Ana Cordova,57
+Park,10-1,Superintendent of Public Instruction,,,Write-ins,3
+Park,10-1,Superintendent of Public Instruction,,,Over Votes,0
+Park,10-1,Superintendent of Public Instruction,,,Under Votes,26
+Park,10-1,State Senate,19,REP,R. J. Kost,339
+Park,10-1,State Senate,19,,Write-ins,33
+Park,10-1,State Senate,19,,Over Votes,1
+Park,10-1,State Senate,19,,Under Votes,88
+Park,10-1,State House,25,REP,John Wetzel,334
+Park,10-1,State House,25,,Write-ins,22
+Park,10-1,State House,25,,Over Votes,0
+Park,10-1,State House,25,,Under Votes,88
+Park,10-1,State House,26,REP,Dalton Banks,11
+Park,10-1,State House,26,DEM,Ralph Nieder-Westermann,5
+Park,10-1,State House,26,,Write-ins,0
+Park,10-1,State House,26,,Over Votes,0
+Park,10-1,State House,26,,Under Votes,1
+Park,10-1,Ballots Cast,,,Ballots Cast,461
+Park,10-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,10-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,99
+Park,10-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,10-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,71
+Park,10-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Park,10-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Park,10-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,10-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,79
+Park,10-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,10-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,82
+Park,10-2,U.S. Senate,,REP,Harriet Hageman,654
+Park,10-2,U.S. Senate,,DEM,James Byrd,171
+Park,10-2,U.S. Senate,,,Write-ins,6
+Park,10-2,U.S. Senate,,,Over Votes,0
+Park,10-2,U.S. Senate,,,Under Votes,18
+Park,10-2,U.S. House,,REP,Chuck Gray,567
+Park,10-2,U.S. House,,DEM,Lisa Kinney,149
+Park,10-2,U.S. House,,LIB,Shawn Johnson,46
+Park,10-2,U.S. House,,CTRY,Jeffrey Haggit,39
+Park,10-2,U.S. House,,,Write-ins,5
+Park,10-2,U.S. House,,,Over Votes,8
+Park,10-2,U.S. House,,,Under Votes,35
+Park,10-2,Governor,,REP,Eric Barlow,552
+Park,10-2,Governor,,DEM,Kenneth R. Casner,49
+Park,10-2,Governor,,CTRY,Rebecca Bextel,236
+Park,10-2,Governor,,,Write-ins,3
+Park,10-2,Governor,,,Over Votes,0
+Park,10-2,Governor,,,Under Votes,9
+Park,10-2,Secretary of State,,REP,Robert Short,622
+Park,10-2,Secretary of State,,DEM,Bryan McCarty,89
+Park,10-2,Secretary of State,,CTRY,Tamara Trujillo,111
+Park,10-2,Secretary of State,,,Write-ins,0
+Park,10-2,Secretary of State,,,Over Votes,1
+Park,10-2,Secretary of State,,,Under Votes,26
+Park,10-2,State Auditor,,REP,Kristi Racines,744
+Park,10-2,State Auditor,,,Write-ins,6
+Park,10-2,State Auditor,,,Over Votes,0
+Park,10-2,State Auditor,,,Under Votes,99
+Park,10-2,State Treasurer,,REP,Curt Meier,750
+Park,10-2,State Treasurer,,,Write-ins,4
+Park,10-2,State Treasurer,,,Over Votes,0
+Park,10-2,State Treasurer,,,Under Votes,95
+Park,10-2,Superintendent of Public Instruction,,REP,Steve Harshman,720
+Park,10-2,Superintendent of Public Instruction,,DEM,Ana Cordova,79
+Park,10-2,Superintendent of Public Instruction,,,Write-ins,5
+Park,10-2,Superintendent of Public Instruction,,,Over Votes,1
+Park,10-2,Superintendent of Public Instruction,,,Under Votes,44
+Park,10-2,State Senate,19,REP,R. J. Kost,654
+Park,10-2,State Senate,19,,Write-ins,52
+Park,10-2,State Senate,19,,Over Votes,0
+Park,10-2,State Senate,19,,Under Votes,143
+Park,10-2,State House,25,REP,John Wetzel,673
+Park,10-2,State House,25,,Write-ins,24
+Park,10-2,State House,25,,Over Votes,0
+Park,10-2,State House,25,,Under Votes,152
+Park,10-2,Ballots Cast,,,Ballots Cast,849
+Park,10-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,10-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,167
+Park,10-2,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,1
+Park,10-2,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,121
+Park,10-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,10-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,27
+Park,10-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,10-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,128
+Park,10-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Park,10-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,130
+Park,11-2,U.S. Senate,,REP,Harriet Hageman,40
+Park,11-2,U.S. Senate,,DEM,James Byrd,16
+Park,11-2,U.S. Senate,,,Write-ins,0
+Park,11-2,U.S. Senate,,,Over Votes,0
+Park,11-2,U.S. Senate,,,Under Votes,1
+Park,11-2,U.S. House,,REP,Chuck Gray,35
+Park,11-2,U.S. House,,DEM,Lisa Kinney,15
+Park,11-2,U.S. House,,LIB,Shawn Johnson,3
+Park,11-2,U.S. House,,CTRY,Jeffrey Haggit,2
+Park,11-2,U.S. House,,,Write-ins,1
+Park,11-2,U.S. House,,,Over Votes,0
+Park,11-2,U.S. House,,,Under Votes,1
+Park,11-2,Governor,,REP,Eric Barlow,40
+Park,11-2,Governor,,DEM,Kenneth R. Casner,5
+Park,11-2,Governor,,CTRY,Rebecca Bextel,10
+Park,11-2,Governor,,,Write-ins,2
+Park,11-2,Governor,,,Over Votes,0
+Park,11-2,Governor,,,Under Votes,0
+Park,11-2,Secretary of State,,REP,Robert Short,41
+Park,11-2,Secretary of State,,DEM,Bryan McCarty,10
+Park,11-2,Secretary of State,,CTRY,Tamara Trujillo,2
+Park,11-2,Secretary of State,,,Write-ins,2
+Park,11-2,Secretary of State,,,Over Votes,0
+Park,11-2,Secretary of State,,,Under Votes,2
+Park,11-2,State Auditor,,REP,Kristi Racines,45
+Park,11-2,State Auditor,,,Write-ins,0
+Park,11-2,State Auditor,,,Over Votes,0
+Park,11-2,State Auditor,,,Under Votes,12
+Park,11-2,State Treasurer,,REP,Curt Meier,48
+Park,11-2,State Treasurer,,,Write-ins,0
+Park,11-2,State Treasurer,,,Over Votes,0
+Park,11-2,State Treasurer,,,Under Votes,9
+Park,11-2,Superintendent of Public Instruction,,REP,Steve Harshman,46
+Park,11-2,Superintendent of Public Instruction,,DEM,Ana Cordova,10
+Park,11-2,Superintendent of Public Instruction,,,Write-ins,0
+Park,11-2,Superintendent of Public Instruction,,,Over Votes,0
+Park,11-2,Superintendent of Public Instruction,,,Under Votes,1
+Park,11-2,State House,50,REP,David Hill,45
+Park,11-2,State House,50,LIB,Carrie Satterwhite,10
+Park,11-2,State House,50,,Write-ins,0
+Park,11-2,State House,50,,Over Votes,0
+Park,11-2,State House,50,,Under Votes,2
+Park,11-2,Ballots Cast,,,Ballots Cast,57
+Park,11-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,11-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,16
+Park,11-2,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,11-2,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,13
+Park,11-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,11-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,5
+Park,11-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,11-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,13
+Park,11-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,11-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,14
+Park,16-1,U.S. Senate,,REP,Harriet Hageman,386
+Park,16-1,U.S. Senate,,DEM,James Byrd,165
+Park,16-1,U.S. Senate,,,Write-ins,7
+Park,16-1,U.S. Senate,,,Over Votes,1
+Park,16-1,U.S. Senate,,,Under Votes,10
+Park,16-1,U.S. House,,REP,Chuck Gray,338
+Park,16-1,U.S. House,,DEM,Lisa Kinney,148
+Park,16-1,U.S. House,,LIB,Shawn Johnson,50
+Park,16-1,U.S. House,,CTRY,Jeffrey Haggit,14
+Park,16-1,U.S. House,,,Write-ins,4
+Park,16-1,U.S. House,,,Over Votes,4
+Park,16-1,U.S. House,,,Under Votes,11
+Park,16-1,Governor,,REP,Eric Barlow,315
+Park,16-1,Governor,,DEM,Kenneth R. Casner,98
+Park,16-1,Governor,,CTRY,Rebecca Bextel,135
+Park,16-1,Governor,,,Write-ins,11
+Park,16-1,Governor,,,Over Votes,0
+Park,16-1,Governor,,,Under Votes,10
+Park,16-1,Secretary of State,,REP,Robert Short,373
+Park,16-1,Secretary of State,,DEM,Bryan McCarty,110
+Park,16-1,Secretary of State,,CTRY,Tamara Trujillo,62
+Park,16-1,Secretary of State,,,Write-ins,6
+Park,16-1,Secretary of State,,,Over Votes,0
+Park,16-1,Secretary of State,,,Under Votes,18
+Park,16-1,State Auditor,,REP,Kristi Racines,444
+Park,16-1,State Auditor,,,Write-ins,3
+Park,16-1,State Auditor,,,Over Votes,0
+Park,16-1,State Auditor,,,Under Votes,122
+Park,16-1,State Treasurer,,REP,Curt Meier,439
+Park,16-1,State Treasurer,,,Write-ins,4
+Park,16-1,State Treasurer,,,Over Votes,0
+Park,16-1,State Treasurer,,,Under Votes,126
+Park,16-1,Superintendent of Public Instruction,,REP,Steve Harshman,421
+Park,16-1,Superintendent of Public Instruction,,DEM,Ana Cordova,113
+Park,16-1,Superintendent of Public Instruction,,,Write-ins,5
+Park,16-1,Superintendent of Public Instruction,,,Over Votes,0
+Park,16-1,Superintendent of Public Instruction,,,Under Votes,30
+Park,16-1,State House,24,REP,Quin Blair,411
+Park,16-1,State House,24,,Write-ins,27
+Park,16-1,State House,24,,Over Votes,0
+Park,16-1,State House,24,,Under Votes,131
+Park,16-1,Ballots Cast,,,Ballots Cast,569
+Park,16-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,16-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,134
+Park,16-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,16-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,118
+Park,16-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,16-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,20
+Park,16-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,16-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,114
+Park,16-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,16-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,122
+Park,21-1,U.S. Senate,,REP,Harriet Hageman,495
+Park,21-1,U.S. Senate,,DEM,James Byrd,119
+Park,21-1,U.S. Senate,,,Write-ins,3
+Park,21-1,U.S. Senate,,,Over Votes,0
+Park,21-1,U.S. Senate,,,Under Votes,9
+Park,21-1,U.S. House,,REP,Chuck Gray,421
+Park,21-1,U.S. House,,DEM,Lisa Kinney,93
+Park,21-1,U.S. House,,LIB,Shawn Johnson,52
+Park,21-1,U.S. House,,CTRY,Jeffrey Haggit,29
+Park,21-1,U.S. House,,,Write-ins,4
+Park,21-1,U.S. House,,,Over Votes,1
+Park,21-1,U.S. House,,,Under Votes,26
+Park,21-1,Governor,,REP,Eric Barlow,406
+Park,21-1,Governor,,DEM,Kenneth R. Casner,34
+Park,21-1,Governor,,CTRY,Rebecca Bextel,166
+Park,21-1,Governor,,,Write-ins,7
+Park,21-1,Governor,,,Over Votes,0
+Park,21-1,Governor,,,Under Votes,13
+Park,21-1,Secretary of State,,REP,Robert Short,479
+Park,21-1,Secretary of State,,DEM,Bryan McCarty,58
+Park,21-1,Secretary of State,,CTRY,Tamara Trujillo,52
+Park,21-1,Secretary of State,,,Write-ins,2
+Park,21-1,Secretary of State,,,Over Votes,0
+Park,21-1,Secretary of State,,,Under Votes,35
+Park,21-1,State Auditor,,REP,Kristi Racines,545
+Park,21-1,State Auditor,,,Write-ins,3
+Park,21-1,State Auditor,,,Over Votes,0
+Park,21-1,State Auditor,,,Under Votes,78
+Park,21-1,State Treasurer,,REP,Curt Meier,540
+Park,21-1,State Treasurer,,,Write-ins,3
+Park,21-1,State Treasurer,,,Over Votes,0
+Park,21-1,State Treasurer,,,Under Votes,83
+Park,21-1,Superintendent of Public Instruction,,REP,Steve Harshman,535
+Park,21-1,Superintendent of Public Instruction,,DEM,Ana Cordova,62
+Park,21-1,Superintendent of Public Instruction,,,Write-ins,3
+Park,21-1,Superintendent of Public Instruction,,,Over Votes,0
+Park,21-1,Superintendent of Public Instruction,,,Under Votes,26
+Park,21-1,State House,50,REP,David Hill,498
+Park,21-1,State House,50,LIB,Carrie Satterwhite,82
+Park,21-1,State House,50,,Write-ins,5
+Park,21-1,State House,50,,Over Votes,0
+Park,21-1,State House,50,,Under Votes,41
+Park,21-1,Ballots Cast,,,Ballots Cast,626
+Park,21-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,21-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,138
+Park,21-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,21-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,123
+Park,21-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Park,21-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,24
+Park,21-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,21-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,118
+Park,21-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,21-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,132
+Park,23-1,U.S. Senate,,REP,Harriet Hageman,80
+Park,23-1,U.S. Senate,,DEM,James Byrd,22
+Park,23-1,U.S. Senate,,,Write-ins,1
+Park,23-1,U.S. Senate,,,Over Votes,0
+Park,23-1,U.S. Senate,,,Under Votes,2
+Park,23-1,U.S. House,,REP,Chuck Gray,68
+Park,23-1,U.S. House,,DEM,Lisa Kinney,17
+Park,23-1,U.S. House,,LIB,Shawn Johnson,9
+Park,23-1,U.S. House,,CTRY,Jeffrey Haggit,6
+Park,23-1,U.S. House,,,Write-ins,0
+Park,23-1,U.S. House,,,Over Votes,0
+Park,23-1,U.S. House,,,Under Votes,5
+Park,23-1,Governor,,REP,Eric Barlow,68
+Park,23-1,Governor,,DEM,Kenneth R. Casner,6
+Park,23-1,Governor,,CTRY,Rebecca Bextel,30
+Park,23-1,Governor,,,Write-ins,1
+Park,23-1,Governor,,,Over Votes,0
+Park,23-1,Governor,,,Under Votes,0
+Park,23-1,Secretary of State,,REP,Robert Short,75
+Park,23-1,Secretary of State,,DEM,Bryan McCarty,14
+Park,23-1,Secretary of State,,CTRY,Tamara Trujillo,11
+Park,23-1,Secretary of State,,,Write-ins,0
+Park,23-1,Secretary of State,,,Over Votes,0
+Park,23-1,Secretary of State,,,Under Votes,5
+Park,23-1,State Auditor,,REP,Kristi Racines,92
+Park,23-1,State Auditor,,,Write-ins,0
+Park,23-1,State Auditor,,,Over Votes,0
+Park,23-1,State Auditor,,,Under Votes,13
+Park,23-1,State Treasurer,,REP,Curt Meier,92
+Park,23-1,State Treasurer,,,Write-ins,0
+Park,23-1,State Treasurer,,,Over Votes,0
+Park,23-1,State Treasurer,,,Under Votes,13
+Park,23-1,Superintendent of Public Instruction,,REP,Steve Harshman,92
+Park,23-1,Superintendent of Public Instruction,,DEM,Ana Cordova,11
+Park,23-1,Superintendent of Public Instruction,,,Write-ins,0
+Park,23-1,Superintendent of Public Instruction,,,Over Votes,0
+Park,23-1,Superintendent of Public Instruction,,,Under Votes,2
+Park,23-1,State House,50,REP,David Hill,88
+Park,23-1,State House,50,LIB,Carrie Satterwhite,7
+Park,23-1,State House,50,,Write-ins,1
+Park,23-1,State House,50,,Over Votes,0
+Park,23-1,State House,50,,Under Votes,9
+Park,23-1,Ballots Cast,,,Ballots Cast,105
+Park,23-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,23-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,26
+Park,23-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,23-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,24
+Park,23-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Park,23-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,5
+Park,23-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,23-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,24
+Park,23-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Park,23-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,23
+Park,24-1,U.S. Senate,,REP,Harriet Hageman,646
+Park,24-1,U.S. Senate,,DEM,James Byrd,369
+Park,24-1,U.S. Senate,,,Write-ins,5
+Park,24-1,U.S. Senate,,,Over Votes,0
+Park,24-1,U.S. Senate,,,Under Votes,27
+Park,24-1,U.S. House,,REP,Chuck Gray,564
+Park,24-1,U.S. House,,DEM,Lisa Kinney,337
+Park,24-1,U.S. House,,LIB,Shawn Johnson,65
+Park,24-1,U.S. House,,CTRY,Jeffrey Haggit,37
+Park,24-1,U.S. House,,,Write-ins,8
+Park,24-1,U.S. House,,,Over Votes,8
+Park,24-1,U.S. House,,,Under Votes,28
+Park,24-1,Governor,,REP,Eric Barlow,661
+Park,24-1,Governor,,DEM,Kenneth R. Casner,122
+Park,24-1,Governor,,CTRY,Rebecca Bextel,239
+Park,24-1,Governor,,,Write-ins,8
+Park,24-1,Governor,,,Over Votes,4
+Park,24-1,Governor,,,Under Votes,13
+Park,24-1,Secretary of State,,REP,Robert Short,680
+Park,24-1,Secretary of State,,DEM,Bryan McCarty,222
+Park,24-1,Secretary of State,,CTRY,Tamara Trujillo,110
+Park,24-1,Secretary of State,,,Write-ins,3
+Park,24-1,Secretary of State,,,Over Votes,0
+Park,24-1,Secretary of State,,,Under Votes,32
+Park,24-1,State Auditor,,REP,Kristi Racines,857
+Park,24-1,State Auditor,,,Write-ins,10
+Park,24-1,State Auditor,,,Over Votes,0
+Park,24-1,State Auditor,,,Under Votes,180
+Park,24-1,State Treasurer,,REP,Curt Meier,859
+Park,24-1,State Treasurer,,,Write-ins,11
+Park,24-1,State Treasurer,,,Over Votes,0
+Park,24-1,State Treasurer,,,Under Votes,177
+Park,24-1,Superintendent of Public Instruction,,REP,Steve Harshman,749
+Park,24-1,Superintendent of Public Instruction,,DEM,Ana Cordova,236
+Park,24-1,Superintendent of Public Instruction,,,Write-ins,7
+Park,24-1,Superintendent of Public Instruction,,,Over Votes,0
+Park,24-1,Superintendent of Public Instruction,,,Under Votes,55
+Park,24-1,State House,24,REP,Quin Blair,619
+Park,24-1,State House,24,,Write-ins,31
+Park,24-1,State House,24,,Over Votes,0
+Park,24-1,State House,24,,Under Votes,113
+Park,24-1,State House,50,REP,David Hill,225
+Park,24-1,State House,50,LIB,Carrie Satterwhite,38
+Park,24-1,State House,50,,Write-ins,0
+Park,24-1,State House,50,,Over Votes,1
+Park,24-1,State House,50,,Under Votes,20
+Park,24-1,Ballots Cast,,,Ballots Cast,1047
+Park,24-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,24-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,197
+Park,24-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,24-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,167
+Park,24-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,3
+Park,24-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,57
+Park,24-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Park,24-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,181
+Park,24-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Park,24-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,191
+Park,25-1,U.S. Senate,,REP,Harriet Hageman,877
+Park,25-1,U.S. Senate,,DEM,James Byrd,474
+Park,25-1,U.S. Senate,,,Write-ins,6
+Park,25-1,U.S. Senate,,,Over Votes,0
+Park,25-1,U.S. Senate,,,Under Votes,37
+Park,25-1,U.S. House,,REP,Chuck Gray,719
+Park,25-1,U.S. House,,DEM,Lisa Kinney,459
+Park,25-1,U.S. House,,LIB,Shawn Johnson,110
+Park,25-1,U.S. House,,CTRY,Jeffrey Haggit,39
+Park,25-1,U.S. House,,,Write-ins,9
+Park,25-1,U.S. House,,,Over Votes,7
+Park,25-1,U.S. House,,,Under Votes,51
+Park,25-1,Governor,,REP,Eric Barlow,945
+Park,25-1,Governor,,DEM,Kenneth R. Casner,133
+Park,25-1,Governor,,CTRY,Rebecca Bextel,287
+Park,25-1,Governor,,,Write-ins,11
+Park,25-1,Governor,,,Over Votes,2
+Park,25-1,Governor,,,Under Votes,16
+Park,25-1,Secretary of State,,REP,Robert Short,950
+Park,25-1,Secretary of State,,DEM,Bryan McCarty,250
+Park,25-1,Secretary of State,,CTRY,Tamara Trujillo,125
+Park,25-1,Secretary of State,,,Write-ins,4
+Park,25-1,Secretary of State,,,Over Votes,4
+Park,25-1,Secretary of State,,,Under Votes,61
+Park,25-1,State Auditor,,REP,Kristi Racines,1129
+Park,25-1,State Auditor,,,Write-ins,16
+Park,25-1,State Auditor,,,Over Votes,1
+Park,25-1,State Auditor,,,Under Votes,248
+Park,25-1,State Treasurer,,REP,Curt Meier,1135
+Park,25-1,State Treasurer,,,Write-ins,15
+Park,25-1,State Treasurer,,,Over Votes,0
+Park,25-1,State Treasurer,,,Under Votes,244
+Park,25-1,Superintendent of Public Instruction,,REP,Steve Harshman,1065
+Park,25-1,Superintendent of Public Instruction,,DEM,Ana Cordova,248
+Park,25-1,Superintendent of Public Instruction,,,Write-ins,5
+Park,25-1,Superintendent of Public Instruction,,,Over Votes,1
+Park,25-1,Superintendent of Public Instruction,,,Under Votes,75
+Park,25-1,State House,24,REP,Quin Blair,1175
+Park,25-1,State House,24,,Write-ins,30
+Park,25-1,State House,24,,Over Votes,0
+Park,25-1,State House,24,,Under Votes,189
+Park,25-1,Ballots Cast,,,Ballots Cast,1394
+Park,25-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Park,25-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,304
+Park,25-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Park,25-1,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,254
+Park,25-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Park,25-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,56
+Park,25-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Park,25-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,270
+Park,25-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Park,25-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,280

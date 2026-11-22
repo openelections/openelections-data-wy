@@ -1,0 +1,737 @@
+county,precinct,office,district,party,candidate,votes
+Big Horn,01-01,U.S. Senate,,REP,Harriet Hageman,497
+Big Horn,01-01,U.S. Senate,,DEM,James Byrd,126
+Big Horn,01-01,U.S. Senate,,,Write-ins,3
+Big Horn,01-01,U.S. Senate,,,Over Votes,0
+Big Horn,01-01,U.S. Senate,,,Under Votes,10
+Big Horn,01-01,U.S. House,,REP,Chuck Gray,424
+Big Horn,01-01,U.S. House,,DEM,Lisa Kinney,115
+Big Horn,01-01,U.S. House,,LIB,Shawn Johnson,37
+Big Horn,01-01,U.S. House,,CTRY,Jeffrey Haggit,42
+Big Horn,01-01,U.S. House,,,Write-ins,1
+Big Horn,01-01,U.S. House,,,Over Votes,5
+Big Horn,01-01,U.S. House,,,Under Votes,12
+Big Horn,01-01,Governor,,REP,Eric Barlow,465
+Big Horn,01-01,Governor,,DEM,Kenneth R. Casner,42
+Big Horn,01-01,Governor,,CTRY,Rebecca Bextel,117
+Big Horn,01-01,Governor,,,Write-ins,3
+Big Horn,01-01,Governor,,,Over Votes,0
+Big Horn,01-01,Governor,,,Under Votes,9
+Big Horn,01-01,Secretary of State,,REP,Robert Short,499
+Big Horn,01-01,Secretary of State,,DEM,Bryan McCarty,72
+Big Horn,01-01,Secretary of State,,CTRY,Tamara Trujillo,50
+Big Horn,01-01,Secretary of State,,,Write-ins,3
+Big Horn,01-01,Secretary of State,,,Over Votes,0
+Big Horn,01-01,Secretary of State,,,Under Votes,12
+Big Horn,01-01,State Auditor,,REP,Kristi Racines,568
+Big Horn,01-01,State Auditor,,,Write-ins,3
+Big Horn,01-01,State Auditor,,,Over Votes,0
+Big Horn,01-01,State Auditor,,,Under Votes,65
+Big Horn,01-01,State Treasurer,,REP,Curt Meier,565
+Big Horn,01-01,State Treasurer,,,Write-ins,4
+Big Horn,01-01,State Treasurer,,,Over Votes,0
+Big Horn,01-01,State Treasurer,,,Under Votes,67
+Big Horn,01-01,Superintendent of Public Instruction,,REP,Steve Harshman,544
+Big Horn,01-01,Superintendent of Public Instruction,,DEM,Ana Cordova,67
+Big Horn,01-01,Superintendent of Public Instruction,,,Write-ins,3
+Big Horn,01-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,01-01,Superintendent of Public Instruction,,,Under Votes,22
+Big Horn,01-01,State House,27,REP,Martha Lawley,241
+Big Horn,01-01,State House,27,DEM,Theresa Livingston,36
+Big Horn,01-01,State House,27,,Write-ins,1
+Big Horn,01-01,State House,27,,Over Votes,0
+Big Horn,01-01,State House,27,,Under Votes,8
+Big Horn,01-01,State House,28,REP,Allen Hogg,300
+Big Horn,01-01,State House,28,DEM,Larry Alwin,39
+Big Horn,01-01,State House,28,,Write-ins,2
+Big Horn,01-01,State House,28,,Over Votes,1
+Big Horn,01-01,State House,28,,Under Votes,8
+Big Horn,01-01,Ballots Cast,,,Ballots Cast,636
+Big Horn,01-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,01-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,97
+Big Horn,01-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,01-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,72
+Big Horn,01-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,01-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,19
+Big Horn,01-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,01-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,81
+Big Horn,01-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,01-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,87
+Big Horn,02-01,U.S. Senate,,REP,Harriet Hageman,194
+Big Horn,02-01,U.S. Senate,,DEM,James Byrd,31
+Big Horn,02-01,U.S. Senate,,,Write-ins,0
+Big Horn,02-01,U.S. Senate,,,Over Votes,1
+Big Horn,02-01,U.S. Senate,,,Under Votes,7
+Big Horn,02-01,U.S. House,,REP,Chuck Gray,165
+Big Horn,02-01,U.S. House,,DEM,Lisa Kinney,22
+Big Horn,02-01,U.S. House,,LIB,Shawn Johnson,24
+Big Horn,02-01,U.S. House,,CTRY,Jeffrey Haggit,8
+Big Horn,02-01,U.S. House,,,Write-ins,4
+Big Horn,02-01,U.S. House,,,Over Votes,1
+Big Horn,02-01,U.S. House,,,Under Votes,9
+Big Horn,02-01,Governor,,REP,Eric Barlow,182
+Big Horn,02-01,Governor,,DEM,Kenneth R. Casner,15
+Big Horn,02-01,Governor,,CTRY,Rebecca Bextel,29
+Big Horn,02-01,Governor,,,Write-ins,3
+Big Horn,02-01,Governor,,,Over Votes,0
+Big Horn,02-01,Governor,,,Under Votes,4
+Big Horn,02-01,Secretary of State,,REP,Robert Short,193
+Big Horn,02-01,Secretary of State,,DEM,Bryan McCarty,18
+Big Horn,02-01,Secretary of State,,CTRY,Tamara Trujillo,14
+Big Horn,02-01,Secretary of State,,,Write-ins,0
+Big Horn,02-01,Secretary of State,,,Over Votes,0
+Big Horn,02-01,Secretary of State,,,Under Votes,8
+Big Horn,02-01,State Auditor,,REP,Kristi Racines,214
+Big Horn,02-01,State Auditor,,,Write-ins,0
+Big Horn,02-01,State Auditor,,,Over Votes,0
+Big Horn,02-01,State Auditor,,,Under Votes,19
+Big Horn,02-01,State Treasurer,,REP,Curt Meier,210
+Big Horn,02-01,State Treasurer,,,Write-ins,0
+Big Horn,02-01,State Treasurer,,,Over Votes,0
+Big Horn,02-01,State Treasurer,,,Under Votes,23
+Big Horn,02-01,Superintendent of Public Instruction,,REP,Steve Harshman,206
+Big Horn,02-01,Superintendent of Public Instruction,,DEM,Ana Cordova,20
+Big Horn,02-01,Superintendent of Public Instruction,,,Write-ins,0
+Big Horn,02-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,02-01,Superintendent of Public Instruction,,,Under Votes,7
+Big Horn,02-01,State House,28,REP,Allen Hogg,211
+Big Horn,02-01,State House,28,DEM,Larry Alwin,18
+Big Horn,02-01,State House,28,,Write-ins,0
+Big Horn,02-01,State House,28,,Over Votes,0
+Big Horn,02-01,State House,28,,Under Votes,4
+Big Horn,02-01,Ballots Cast,,,Ballots Cast,233
+Big Horn,02-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,02-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,60
+Big Horn,02-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,02-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,52
+Big Horn,02-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Big Horn,02-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,12
+Big Horn,02-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,02-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,52
+Big Horn,02-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,02-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,58
+Big Horn,03-01,U.S. Senate,,REP,Harriet Hageman,73
+Big Horn,03-01,U.S. Senate,,DEM,James Byrd,12
+Big Horn,03-01,U.S. Senate,,,Write-ins,0
+Big Horn,03-01,U.S. Senate,,,Over Votes,0
+Big Horn,03-01,U.S. Senate,,,Under Votes,2
+Big Horn,03-01,U.S. House,,REP,Chuck Gray,55
+Big Horn,03-01,U.S. House,,DEM,Lisa Kinney,12
+Big Horn,03-01,U.S. House,,LIB,Shawn Johnson,6
+Big Horn,03-01,U.S. House,,CTRY,Jeffrey Haggit,6
+Big Horn,03-01,U.S. House,,,Write-ins,2
+Big Horn,03-01,U.S. House,,,Over Votes,0
+Big Horn,03-01,U.S. House,,,Under Votes,6
+Big Horn,03-01,Governor,,REP,Eric Barlow,63
+Big Horn,03-01,Governor,,DEM,Kenneth R. Casner,5
+Big Horn,03-01,Governor,,CTRY,Rebecca Bextel,17
+Big Horn,03-01,Governor,,,Write-ins,0
+Big Horn,03-01,Governor,,,Over Votes,0
+Big Horn,03-01,Governor,,,Under Votes,2
+Big Horn,03-01,Secretary of State,,REP,Robert Short,67
+Big Horn,03-01,Secretary of State,,DEM,Bryan McCarty,3
+Big Horn,03-01,Secretary of State,,CTRY,Tamara Trujillo,12
+Big Horn,03-01,Secretary of State,,,Write-ins,0
+Big Horn,03-01,Secretary of State,,,Over Votes,0
+Big Horn,03-01,Secretary of State,,,Under Votes,5
+Big Horn,03-01,State Auditor,,REP,Kristi Racines,84
+Big Horn,03-01,State Auditor,,,Write-ins,0
+Big Horn,03-01,State Auditor,,,Over Votes,0
+Big Horn,03-01,State Auditor,,,Under Votes,3
+Big Horn,03-01,State Treasurer,,REP,Curt Meier,82
+Big Horn,03-01,State Treasurer,,,Write-ins,0
+Big Horn,03-01,State Treasurer,,,Over Votes,0
+Big Horn,03-01,State Treasurer,,,Under Votes,5
+Big Horn,03-01,Superintendent of Public Instruction,,REP,Steve Harshman,73
+Big Horn,03-01,Superintendent of Public Instruction,,DEM,Ana Cordova,7
+Big Horn,03-01,Superintendent of Public Instruction,,,Write-ins,0
+Big Horn,03-01,Superintendent of Public Instruction,,,Over Votes,1
+Big Horn,03-01,Superintendent of Public Instruction,,,Under Votes,6
+Big Horn,03-01,State House,28,REP,Allen Hogg,77
+Big Horn,03-01,State House,28,DEM,Larry Alwin,6
+Big Horn,03-01,State House,28,,Write-ins,1
+Big Horn,03-01,State House,28,,Over Votes,0
+Big Horn,03-01,State House,28,,Under Votes,3
+Big Horn,03-01,Ballots Cast,,,Ballots Cast,87
+Big Horn,03-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,03-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,13
+Big Horn,03-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,03-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,8
+Big Horn,03-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,03-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,2
+Big Horn,03-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,03-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,11
+Big Horn,03-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,03-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,13
+Big Horn,05-01,U.S. Senate,,REP,Harriet Hageman,47
+Big Horn,05-01,U.S. Senate,,DEM,James Byrd,6
+Big Horn,05-01,U.S. Senate,,,Write-ins,0
+Big Horn,05-01,U.S. Senate,,,Over Votes,0
+Big Horn,05-01,U.S. Senate,,,Under Votes,0
+Big Horn,05-01,U.S. House,,REP,Chuck Gray,39
+Big Horn,05-01,U.S. House,,DEM,Lisa Kinney,8
+Big Horn,05-01,U.S. House,,LIB,Shawn Johnson,4
+Big Horn,05-01,U.S. House,,CTRY,Jeffrey Haggit,0
+Big Horn,05-01,U.S. House,,,Write-ins,2
+Big Horn,05-01,U.S. House,,,Over Votes,0
+Big Horn,05-01,U.S. House,,,Under Votes,0
+Big Horn,05-01,Governor,,REP,Eric Barlow,28
+Big Horn,05-01,Governor,,DEM,Kenneth R. Casner,4
+Big Horn,05-01,Governor,,CTRY,Rebecca Bextel,21
+Big Horn,05-01,Governor,,,Write-ins,0
+Big Horn,05-01,Governor,,,Over Votes,0
+Big Horn,05-01,Governor,,,Under Votes,0
+Big Horn,05-01,Secretary of State,,REP,Robert Short,40
+Big Horn,05-01,Secretary of State,,DEM,Bryan McCarty,5
+Big Horn,05-01,Secretary of State,,CTRY,Tamara Trujillo,7
+Big Horn,05-01,Secretary of State,,,Write-ins,0
+Big Horn,05-01,Secretary of State,,,Over Votes,0
+Big Horn,05-01,Secretary of State,,,Under Votes,1
+Big Horn,05-01,State Auditor,,REP,Kristi Racines,44
+Big Horn,05-01,State Auditor,,,Write-ins,0
+Big Horn,05-01,State Auditor,,,Over Votes,0
+Big Horn,05-01,State Auditor,,,Under Votes,9
+Big Horn,05-01,State Treasurer,,REP,Curt Meier,46
+Big Horn,05-01,State Treasurer,,,Write-ins,0
+Big Horn,05-01,State Treasurer,,,Over Votes,0
+Big Horn,05-01,State Treasurer,,,Under Votes,7
+Big Horn,05-01,Superintendent of Public Instruction,,REP,Steve Harshman,43
+Big Horn,05-01,Superintendent of Public Instruction,,DEM,Ana Cordova,4
+Big Horn,05-01,Superintendent of Public Instruction,,,Write-ins,0
+Big Horn,05-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,05-01,Superintendent of Public Instruction,,,Under Votes,6
+Big Horn,05-01,State Senate,19,REP,R. J. Kost,4
+Big Horn,05-01,State Senate,19,,Write-ins,0
+Big Horn,05-01,State Senate,19,,Over Votes,0
+Big Horn,05-01,State Senate,19,,Under Votes,0
+Big Horn,05-01,State House,26,REP,Dalton Banks,3
+Big Horn,05-01,State House,26,DEM,Ralph Nieder-Westermann,0
+Big Horn,05-01,State House,26,,Write-ins,0
+Big Horn,05-01,State House,26,,Over Votes,0
+Big Horn,05-01,State House,26,,Under Votes,1
+Big Horn,05-01,State House,28,REP,Allen Hogg,44
+Big Horn,05-01,State House,28,DEM,Larry Alwin,3
+Big Horn,05-01,State House,28,,Write-ins,0
+Big Horn,05-01,State House,28,,Over Votes,0
+Big Horn,05-01,State House,28,,Under Votes,2
+Big Horn,05-01,Ballots Cast,,,Ballots Cast,53
+Big Horn,05-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,05-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,11
+Big Horn,05-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,05-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,9
+Big Horn,05-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,05-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,5
+Big Horn,05-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,05-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,10
+Big Horn,05-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,05-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,12
+Big Horn,06-01,U.S. Senate,,REP,Harriet Hageman,78
+Big Horn,06-01,U.S. Senate,,DEM,James Byrd,16
+Big Horn,06-01,U.S. Senate,,,Write-ins,0
+Big Horn,06-01,U.S. Senate,,,Over Votes,0
+Big Horn,06-01,U.S. Senate,,,Under Votes,0
+Big Horn,06-01,U.S. House,,REP,Chuck Gray,60
+Big Horn,06-01,U.S. House,,DEM,Lisa Kinney,16
+Big Horn,06-01,U.S. House,,LIB,Shawn Johnson,7
+Big Horn,06-01,U.S. House,,CTRY,Jeffrey Haggit,6
+Big Horn,06-01,U.S. House,,,Write-ins,1
+Big Horn,06-01,U.S. House,,,Over Votes,1
+Big Horn,06-01,U.S. House,,,Under Votes,3
+Big Horn,06-01,Governor,,REP,Eric Barlow,68
+Big Horn,06-01,Governor,,DEM,Kenneth R. Casner,6
+Big Horn,06-01,Governor,,CTRY,Rebecca Bextel,18
+Big Horn,06-01,Governor,,,Write-ins,0
+Big Horn,06-01,Governor,,,Over Votes,0
+Big Horn,06-01,Governor,,,Under Votes,2
+Big Horn,06-01,Secretary of State,,REP,Robert Short,70
+Big Horn,06-01,Secretary of State,,DEM,Bryan McCarty,10
+Big Horn,06-01,Secretary of State,,CTRY,Tamara Trujillo,9
+Big Horn,06-01,Secretary of State,,,Write-ins,0
+Big Horn,06-01,Secretary of State,,,Over Votes,0
+Big Horn,06-01,Secretary of State,,,Under Votes,5
+Big Horn,06-01,State Auditor,,REP,Kristi Racines,84
+Big Horn,06-01,State Auditor,,,Write-ins,0
+Big Horn,06-01,State Auditor,,,Over Votes,0
+Big Horn,06-01,State Auditor,,,Under Votes,10
+Big Horn,06-01,State Treasurer,,REP,Curt Meier,85
+Big Horn,06-01,State Treasurer,,,Write-ins,0
+Big Horn,06-01,State Treasurer,,,Over Votes,0
+Big Horn,06-01,State Treasurer,,,Under Votes,9
+Big Horn,06-01,Superintendent of Public Instruction,,REP,Steve Harshman,80
+Big Horn,06-01,Superintendent of Public Instruction,,DEM,Ana Cordova,9
+Big Horn,06-01,Superintendent of Public Instruction,,,Write-ins,0
+Big Horn,06-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,06-01,Superintendent of Public Instruction,,,Under Votes,5
+Big Horn,06-01,State House,27,REP,Martha Lawley,79
+Big Horn,06-01,State House,27,DEM,Theresa Livingston,12
+Big Horn,06-01,State House,27,,Write-ins,0
+Big Horn,06-01,State House,27,,Over Votes,0
+Big Horn,06-01,State House,27,,Under Votes,3
+Big Horn,06-01,Ballots Cast,,,Ballots Cast,94
+Big Horn,06-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,06-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,26
+Big Horn,06-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,06-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,20
+Big Horn,06-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,06-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,5
+Big Horn,06-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,06-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,19
+Big Horn,06-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,06-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,24
+Big Horn,08-01,U.S. Senate,,REP,Harriet Hageman,96
+Big Horn,08-01,U.S. Senate,,DEM,James Byrd,14
+Big Horn,08-01,U.S. Senate,,,Write-ins,0
+Big Horn,08-01,U.S. Senate,,,Over Votes,0
+Big Horn,08-01,U.S. Senate,,,Under Votes,7
+Big Horn,08-01,U.S. House,,REP,Chuck Gray,76
+Big Horn,08-01,U.S. House,,DEM,Lisa Kinney,10
+Big Horn,08-01,U.S. House,,LIB,Shawn Johnson,8
+Big Horn,08-01,U.S. House,,CTRY,Jeffrey Haggit,13
+Big Horn,08-01,U.S. House,,,Write-ins,1
+Big Horn,08-01,U.S. House,,,Over Votes,2
+Big Horn,08-01,U.S. House,,,Under Votes,7
+Big Horn,08-01,Governor,,REP,Eric Barlow,88
+Big Horn,08-01,Governor,,DEM,Kenneth R. Casner,4
+Big Horn,08-01,Governor,,CTRY,Rebecca Bextel,22
+Big Horn,08-01,Governor,,,Write-ins,0
+Big Horn,08-01,Governor,,,Over Votes,0
+Big Horn,08-01,Governor,,,Under Votes,3
+Big Horn,08-01,Secretary of State,,REP,Robert Short,94
+Big Horn,08-01,Secretary of State,,DEM,Bryan McCarty,10
+Big Horn,08-01,Secretary of State,,CTRY,Tamara Trujillo,10
+Big Horn,08-01,Secretary of State,,,Write-ins,0
+Big Horn,08-01,Secretary of State,,,Over Votes,0
+Big Horn,08-01,Secretary of State,,,Under Votes,3
+Big Horn,08-01,State Auditor,,REP,Kristi Racines,103
+Big Horn,08-01,State Auditor,,,Write-ins,1
+Big Horn,08-01,State Auditor,,,Over Votes,0
+Big Horn,08-01,State Auditor,,,Under Votes,13
+Big Horn,08-01,State Treasurer,,REP,Curt Meier,103
+Big Horn,08-01,State Treasurer,,,Write-ins,2
+Big Horn,08-01,State Treasurer,,,Over Votes,0
+Big Horn,08-01,State Treasurer,,,Under Votes,12
+Big Horn,08-01,Superintendent of Public Instruction,,REP,Steve Harshman,101
+Big Horn,08-01,Superintendent of Public Instruction,,DEM,Ana Cordova,8
+Big Horn,08-01,Superintendent of Public Instruction,,,Write-ins,0
+Big Horn,08-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,08-01,Superintendent of Public Instruction,,,Under Votes,8
+Big Horn,08-01,State House,27,REP,Martha Lawley,98
+Big Horn,08-01,State House,27,DEM,Theresa Livingston,12
+Big Horn,08-01,State House,27,,Write-ins,0
+Big Horn,08-01,State House,27,,Over Votes,0
+Big Horn,08-01,State House,27,,Under Votes,7
+Big Horn,08-01,Ballots Cast,,,Ballots Cast,117
+Big Horn,08-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,08-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,21
+Big Horn,08-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,08-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,16
+Big Horn,08-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Big Horn,08-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,11
+Big Horn,08-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,08-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,18
+Big Horn,08-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,08-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,22
+Big Horn,11-01,U.S. Senate,,REP,Harriet Hageman,586
+Big Horn,11-01,U.S. Senate,,DEM,James Byrd,248
+Big Horn,11-01,U.S. Senate,,,Write-ins,4
+Big Horn,11-01,U.S. Senate,,,Over Votes,0
+Big Horn,11-01,U.S. Senate,,,Under Votes,13
+Big Horn,11-01,U.S. House,,REP,Chuck Gray,492
+Big Horn,11-01,U.S. House,,DEM,Lisa Kinney,219
+Big Horn,11-01,U.S. House,,LIB,Shawn Johnson,49
+Big Horn,11-01,U.S. House,,CTRY,Jeffrey Haggit,51
+Big Horn,11-01,U.S. House,,,Write-ins,1
+Big Horn,11-01,U.S. House,,,Over Votes,4
+Big Horn,11-01,U.S. House,,,Under Votes,35
+Big Horn,11-01,Governor,,REP,Eric Barlow,589
+Big Horn,11-01,Governor,,DEM,Kenneth R. Casner,97
+Big Horn,11-01,Governor,,CTRY,Rebecca Bextel,146
+Big Horn,11-01,Governor,,,Write-ins,5
+Big Horn,11-01,Governor,,,Over Votes,1
+Big Horn,11-01,Governor,,,Under Votes,13
+Big Horn,11-01,Secretary of State,,REP,Robert Short,609
+Big Horn,11-01,Secretary of State,,DEM,Bryan McCarty,153
+Big Horn,11-01,Secretary of State,,CTRY,Tamara Trujillo,49
+Big Horn,11-01,Secretary of State,,,Write-ins,2
+Big Horn,11-01,Secretary of State,,,Over Votes,0
+Big Horn,11-01,Secretary of State,,,Under Votes,38
+Big Horn,11-01,State Auditor,,REP,Kristi Racines,701
+Big Horn,11-01,State Auditor,,,Write-ins,6
+Big Horn,11-01,State Auditor,,,Over Votes,0
+Big Horn,11-01,State Auditor,,,Under Votes,144
+Big Horn,11-01,State Treasurer,,REP,Curt Meier,699
+Big Horn,11-01,State Treasurer,,,Write-ins,9
+Big Horn,11-01,State Treasurer,,,Over Votes,0
+Big Horn,11-01,State Treasurer,,,Under Votes,143
+Big Horn,11-01,Superintendent of Public Instruction,,REP,Steve Harshman,659
+Big Horn,11-01,Superintendent of Public Instruction,,DEM,Ana Cordova,153
+Big Horn,11-01,Superintendent of Public Instruction,,,Write-ins,3
+Big Horn,11-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,11-01,Superintendent of Public Instruction,,,Under Votes,36
+Big Horn,11-01,State Senate,19,REP,R. J. Kost,679
+Big Horn,11-01,State Senate,19,,Write-ins,18
+Big Horn,11-01,State Senate,19,,Over Votes,0
+Big Horn,11-01,State Senate,19,,Under Votes,130
+Big Horn,11-01,State House,26,REP,Dalton Banks,555
+Big Horn,11-01,State House,26,DEM,Ralph Nieder-Westermann,236
+Big Horn,11-01,State House,26,,Write-ins,1
+Big Horn,11-01,State House,26,,Over Votes,0
+Big Horn,11-01,State House,26,,Under Votes,35
+Big Horn,11-01,State House,28,REP,Allen Hogg,23
+Big Horn,11-01,State House,28,DEM,Larry Alwin,0
+Big Horn,11-01,State House,28,,Write-ins,0
+Big Horn,11-01,State House,28,,Over Votes,0
+Big Horn,11-01,State House,28,,Under Votes,1
+Big Horn,11-01,Ballots Cast,,,Ballots Cast,851
+Big Horn,11-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Big Horn,11-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,157
+Big Horn,11-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,11-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,126
+Big Horn,11-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,11-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,26
+Big Horn,11-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Big Horn,11-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,142
+Big Horn,11-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Big Horn,11-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,153
+Big Horn,16-01,U.S. Senate,,REP,Harriet Hageman,172
+Big Horn,16-01,U.S. Senate,,DEM,James Byrd,54
+Big Horn,16-01,U.S. Senate,,,Write-ins,0
+Big Horn,16-01,U.S. Senate,,,Over Votes,0
+Big Horn,16-01,U.S. Senate,,,Under Votes,4
+Big Horn,16-01,U.S. House,,REP,Chuck Gray,136
+Big Horn,16-01,U.S. House,,DEM,Lisa Kinney,59
+Big Horn,16-01,U.S. House,,LIB,Shawn Johnson,8
+Big Horn,16-01,U.S. House,,CTRY,Jeffrey Haggit,16
+Big Horn,16-01,U.S. House,,,Write-ins,1
+Big Horn,16-01,U.S. House,,,Over Votes,2
+Big Horn,16-01,U.S. House,,,Under Votes,8
+Big Horn,16-01,Governor,,REP,Eric Barlow,150
+Big Horn,16-01,Governor,,DEM,Kenneth R. Casner,22
+Big Horn,16-01,Governor,,CTRY,Rebecca Bextel,49
+Big Horn,16-01,Governor,,,Write-ins,3
+Big Horn,16-01,Governor,,,Over Votes,0
+Big Horn,16-01,Governor,,,Under Votes,6
+Big Horn,16-01,Secretary of State,,REP,Robert Short,173
+Big Horn,16-01,Secretary of State,,DEM,Bryan McCarty,32
+Big Horn,16-01,Secretary of State,,CTRY,Tamara Trujillo,22
+Big Horn,16-01,Secretary of State,,,Write-ins,0
+Big Horn,16-01,Secretary of State,,,Over Votes,0
+Big Horn,16-01,Secretary of State,,,Under Votes,3
+Big Horn,16-01,State Auditor,,REP,Kristi Racines,207
+Big Horn,16-01,State Auditor,,,Write-ins,0
+Big Horn,16-01,State Auditor,,,Over Votes,0
+Big Horn,16-01,State Auditor,,,Under Votes,23
+Big Horn,16-01,State Treasurer,,REP,Curt Meier,204
+Big Horn,16-01,State Treasurer,,,Write-ins,0
+Big Horn,16-01,State Treasurer,,,Over Votes,0
+Big Horn,16-01,State Treasurer,,,Under Votes,26
+Big Horn,16-01,Superintendent of Public Instruction,,REP,Steve Harshman,188
+Big Horn,16-01,Superintendent of Public Instruction,,DEM,Ana Cordova,35
+Big Horn,16-01,Superintendent of Public Instruction,,,Write-ins,0
+Big Horn,16-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,16-01,Superintendent of Public Instruction,,,Under Votes,7
+Big Horn,16-01,State Senate,19,REP,R. J. Kost,194
+Big Horn,16-01,State Senate,19,,Write-ins,5
+Big Horn,16-01,State Senate,19,,Over Votes,0
+Big Horn,16-01,State Senate,19,,Under Votes,31
+Big Horn,16-01,State House,26,REP,Dalton Banks,171
+Big Horn,16-01,State House,26,DEM,Ralph Nieder-Westermann,52
+Big Horn,16-01,State House,26,,Write-ins,0
+Big Horn,16-01,State House,26,,Over Votes,0
+Big Horn,16-01,State House,26,,Under Votes,7
+Big Horn,16-01,Ballots Cast,,,Ballots Cast,230
+Big Horn,16-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,16-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,45
+Big Horn,16-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,16-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,33
+Big Horn,16-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,16-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,4
+Big Horn,16-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,16-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,36
+Big Horn,16-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,16-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,45
+Big Horn,20-01,U.S. Senate,,REP,Harriet Hageman,890
+Big Horn,20-01,U.S. Senate,,DEM,James Byrd,185
+Big Horn,20-01,U.S. Senate,,,Write-ins,8
+Big Horn,20-01,U.S. Senate,,,Over Votes,0
+Big Horn,20-01,U.S. Senate,,,Under Votes,21
+Big Horn,20-01,U.S. House,,REP,Chuck Gray,792
+Big Horn,20-01,U.S. House,,DEM,Lisa Kinney,154
+Big Horn,20-01,U.S. House,,LIB,Shawn Johnson,33
+Big Horn,20-01,U.S. House,,CTRY,Jeffrey Haggit,53
+Big Horn,20-01,U.S. House,,,Write-ins,9
+Big Horn,20-01,U.S. House,,,Over Votes,9
+Big Horn,20-01,U.S. House,,,Under Votes,54
+Big Horn,20-01,Governor,,REP,Eric Barlow,803
+Big Horn,20-01,Governor,,DEM,Kenneth R. Casner,93
+Big Horn,20-01,Governor,,CTRY,Rebecca Bextel,186
+Big Horn,20-01,Governor,,,Write-ins,4
+Big Horn,20-01,Governor,,,Over Votes,0
+Big Horn,20-01,Governor,,,Under Votes,18
+Big Horn,20-01,Secretary of State,,REP,Robert Short,886
+Big Horn,20-01,Secretary of State,,DEM,Bryan McCarty,121
+Big Horn,20-01,Secretary of State,,CTRY,Tamara Trujillo,72
+Big Horn,20-01,Secretary of State,,,Write-ins,2
+Big Horn,20-01,Secretary of State,,,Over Votes,0
+Big Horn,20-01,Secretary of State,,,Under Votes,23
+Big Horn,20-01,State Auditor,,REP,Kristi Racines,991
+Big Horn,20-01,State Auditor,,,Write-ins,3
+Big Horn,20-01,State Auditor,,,Over Votes,0
+Big Horn,20-01,State Auditor,,,Under Votes,110
+Big Horn,20-01,State Treasurer,,REP,Curt Meier,993
+Big Horn,20-01,State Treasurer,,,Write-ins,2
+Big Horn,20-01,State Treasurer,,,Over Votes,0
+Big Horn,20-01,State Treasurer,,,Under Votes,109
+Big Horn,20-01,Superintendent of Public Instruction,,REP,Steve Harshman,936
+Big Horn,20-01,Superintendent of Public Instruction,,DEM,Ana Cordova,129
+Big Horn,20-01,Superintendent of Public Instruction,,,Write-ins,11
+Big Horn,20-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,20-01,Superintendent of Public Instruction,,,Under Votes,28
+Big Horn,20-01,State Senate,19,REP,R. J. Kost,968
+Big Horn,20-01,State Senate,19,,Write-ins,31
+Big Horn,20-01,State Senate,19,,Over Votes,0
+Big Horn,20-01,State Senate,19,,Under Votes,105
+Big Horn,20-01,State House,26,REP,Dalton Banks,883
+Big Horn,20-01,State House,26,DEM,Ralph Nieder-Westermann,167
+Big Horn,20-01,State House,26,,Write-ins,4
+Big Horn,20-01,State House,26,,Over Votes,2
+Big Horn,20-01,State House,26,,Under Votes,48
+Big Horn,20-01,Ballots Cast,,,Ballots Cast,1104
+Big Horn,20-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Big Horn,20-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,174
+Big Horn,20-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,20-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,149
+Big Horn,20-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Big Horn,20-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,46
+Big Horn,20-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,20-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,154
+Big Horn,20-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,20-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,163
+Big Horn,22-01,U.S. Senate,,REP,Harriet Hageman,368
+Big Horn,22-01,U.S. Senate,,DEM,James Byrd,47
+Big Horn,22-01,U.S. Senate,,,Write-ins,0
+Big Horn,22-01,U.S. Senate,,,Over Votes,0
+Big Horn,22-01,U.S. Senate,,,Under Votes,9
+Big Horn,22-01,U.S. House,,REP,Chuck Gray,311
+Big Horn,22-01,U.S. House,,DEM,Lisa Kinney,40
+Big Horn,22-01,U.S. House,,LIB,Shawn Johnson,26
+Big Horn,22-01,U.S. House,,CTRY,Jeffrey Haggit,26
+Big Horn,22-01,U.S. House,,,Write-ins,0
+Big Horn,22-01,U.S. House,,,Over Votes,5
+Big Horn,22-01,U.S. House,,,Under Votes,16
+Big Horn,22-01,Governor,,REP,Eric Barlow,348
+Big Horn,22-01,Governor,,DEM,Kenneth R. Casner,16
+Big Horn,22-01,Governor,,CTRY,Rebecca Bextel,49
+Big Horn,22-01,Governor,,,Write-ins,4
+Big Horn,22-01,Governor,,,Over Votes,0
+Big Horn,22-01,Governor,,,Under Votes,7
+Big Horn,22-01,Secretary of State,,REP,Robert Short,370
+Big Horn,22-01,Secretary of State,,DEM,Bryan McCarty,26
+Big Horn,22-01,Secretary of State,,CTRY,Tamara Trujillo,18
+Big Horn,22-01,Secretary of State,,,Write-ins,0
+Big Horn,22-01,Secretary of State,,,Over Votes,0
+Big Horn,22-01,Secretary of State,,,Under Votes,10
+Big Horn,22-01,State Auditor,,REP,Kristi Racines,391
+Big Horn,22-01,State Auditor,,,Write-ins,2
+Big Horn,22-01,State Auditor,,,Over Votes,0
+Big Horn,22-01,State Auditor,,,Under Votes,31
+Big Horn,22-01,State Treasurer,,REP,Curt Meier,391
+Big Horn,22-01,State Treasurer,,,Write-ins,1
+Big Horn,22-01,State Treasurer,,,Over Votes,0
+Big Horn,22-01,State Treasurer,,,Under Votes,32
+Big Horn,22-01,Superintendent of Public Instruction,,REP,Steve Harshman,387
+Big Horn,22-01,Superintendent of Public Instruction,,DEM,Ana Cordova,23
+Big Horn,22-01,Superintendent of Public Instruction,,,Write-ins,0
+Big Horn,22-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,22-01,Superintendent of Public Instruction,,,Under Votes,14
+Big Horn,22-01,State Senate,19,REP,R. J. Kost,394
+Big Horn,22-01,State Senate,19,,Write-ins,5
+Big Horn,22-01,State Senate,19,,Over Votes,0
+Big Horn,22-01,State Senate,19,,Under Votes,25
+Big Horn,22-01,State House,26,REP,Dalton Banks,376
+Big Horn,22-01,State House,26,DEM,Ralph Nieder-Westermann,38
+Big Horn,22-01,State House,26,,Write-ins,1
+Big Horn,22-01,State House,26,,Over Votes,0
+Big Horn,22-01,State House,26,,Under Votes,9
+Big Horn,22-01,Ballots Cast,,,Ballots Cast,424
+Big Horn,22-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,22-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,67
+Big Horn,22-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,22-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,65
+Big Horn,22-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,22-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Big Horn,22-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,22-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,63
+Big Horn,22-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,22-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,66
+Big Horn,23-01,U.S. Senate,,REP,Harriet Hageman,172
+Big Horn,23-01,U.S. Senate,,DEM,James Byrd,23
+Big Horn,23-01,U.S. Senate,,,Write-ins,0
+Big Horn,23-01,U.S. Senate,,,Over Votes,0
+Big Horn,23-01,U.S. Senate,,,Under Votes,7
+Big Horn,23-01,U.S. House,,REP,Chuck Gray,144
+Big Horn,23-01,U.S. House,,DEM,Lisa Kinney,22
+Big Horn,23-01,U.S. House,,LIB,Shawn Johnson,9
+Big Horn,23-01,U.S. House,,CTRY,Jeffrey Haggit,14
+Big Horn,23-01,U.S. House,,,Write-ins,0
+Big Horn,23-01,U.S. House,,,Over Votes,3
+Big Horn,23-01,U.S. House,,,Under Votes,10
+Big Horn,23-01,Governor,,REP,Eric Barlow,154
+Big Horn,23-01,Governor,,DEM,Kenneth R. Casner,12
+Big Horn,23-01,Governor,,CTRY,Rebecca Bextel,33
+Big Horn,23-01,Governor,,,Write-ins,0
+Big Horn,23-01,Governor,,,Over Votes,0
+Big Horn,23-01,Governor,,,Under Votes,3
+Big Horn,23-01,Secretary of State,,REP,Robert Short,154
+Big Horn,23-01,Secretary of State,,DEM,Bryan McCarty,20
+Big Horn,23-01,Secretary of State,,CTRY,Tamara Trujillo,19
+Big Horn,23-01,Secretary of State,,,Write-ins,0
+Big Horn,23-01,Secretary of State,,,Over Votes,0
+Big Horn,23-01,Secretary of State,,,Under Votes,9
+Big Horn,23-01,State Auditor,,REP,Kristi Racines,185
+Big Horn,23-01,State Auditor,,,Write-ins,2
+Big Horn,23-01,State Auditor,,,Over Votes,0
+Big Horn,23-01,State Auditor,,,Under Votes,15
+Big Horn,23-01,State Treasurer,,REP,Curt Meier,188
+Big Horn,23-01,State Treasurer,,,Write-ins,2
+Big Horn,23-01,State Treasurer,,,Over Votes,0
+Big Horn,23-01,State Treasurer,,,Under Votes,12
+Big Horn,23-01,Superintendent of Public Instruction,,REP,Steve Harshman,174
+Big Horn,23-01,Superintendent of Public Instruction,,DEM,Ana Cordova,20
+Big Horn,23-01,Superintendent of Public Instruction,,,Write-ins,0
+Big Horn,23-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,23-01,Superintendent of Public Instruction,,,Under Votes,8
+Big Horn,23-01,State Senate,19,REP,R. J. Kost,182
+Big Horn,23-01,State Senate,19,,Write-ins,6
+Big Horn,23-01,State Senate,19,,Over Votes,0
+Big Horn,23-01,State Senate,19,,Under Votes,14
+Big Horn,23-01,State House,26,REP,Dalton Banks,174
+Big Horn,23-01,State House,26,DEM,Ralph Nieder-Westermann,20
+Big Horn,23-01,State House,26,,Write-ins,0
+Big Horn,23-01,State House,26,,Over Votes,1
+Big Horn,23-01,State House,26,,Under Votes,7
+Big Horn,23-01,Ballots Cast,,,Ballots Cast,202
+Big Horn,23-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,23-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,27
+Big Horn,23-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,23-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,28
+Big Horn,23-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,23-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,9
+Big Horn,23-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,23-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,26
+Big Horn,23-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,23-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,32
+Big Horn,25-01,U.S. Senate,,REP,Harriet Hageman,60
+Big Horn,25-01,U.S. Senate,,DEM,James Byrd,22
+Big Horn,25-01,U.S. Senate,,,Write-ins,1
+Big Horn,25-01,U.S. Senate,,,Over Votes,0
+Big Horn,25-01,U.S. Senate,,,Under Votes,1
+Big Horn,25-01,U.S. House,,REP,Chuck Gray,50
+Big Horn,25-01,U.S. House,,DEM,Lisa Kinney,19
+Big Horn,25-01,U.S. House,,LIB,Shawn Johnson,5
+Big Horn,25-01,U.S. House,,CTRY,Jeffrey Haggit,5
+Big Horn,25-01,U.S. House,,,Write-ins,0
+Big Horn,25-01,U.S. House,,,Over Votes,2
+Big Horn,25-01,U.S. House,,,Under Votes,3
+Big Horn,25-01,Governor,,REP,Eric Barlow,60
+Big Horn,25-01,Governor,,DEM,Kenneth R. Casner,8
+Big Horn,25-01,Governor,,CTRY,Rebecca Bextel,14
+Big Horn,25-01,Governor,,,Write-ins,1
+Big Horn,25-01,Governor,,,Over Votes,1
+Big Horn,25-01,Governor,,,Under Votes,0
+Big Horn,25-01,Secretary of State,,REP,Robert Short,58
+Big Horn,25-01,Secretary of State,,DEM,Bryan McCarty,13
+Big Horn,25-01,Secretary of State,,CTRY,Tamara Trujillo,10
+Big Horn,25-01,Secretary of State,,,Write-ins,0
+Big Horn,25-01,Secretary of State,,,Over Votes,0
+Big Horn,25-01,Secretary of State,,,Under Votes,3
+Big Horn,25-01,State Auditor,,REP,Kristi Racines,75
+Big Horn,25-01,State Auditor,,,Write-ins,0
+Big Horn,25-01,State Auditor,,,Over Votes,0
+Big Horn,25-01,State Auditor,,,Under Votes,9
+Big Horn,25-01,State Treasurer,,REP,Curt Meier,74
+Big Horn,25-01,State Treasurer,,,Write-ins,0
+Big Horn,25-01,State Treasurer,,,Over Votes,0
+Big Horn,25-01,State Treasurer,,,Under Votes,10
+Big Horn,25-01,Superintendent of Public Instruction,,REP,Steve Harshman,69
+Big Horn,25-01,Superintendent of Public Instruction,,DEM,Ana Cordova,10
+Big Horn,25-01,Superintendent of Public Instruction,,,Write-ins,2
+Big Horn,25-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,25-01,Superintendent of Public Instruction,,,Under Votes,3
+Big Horn,25-01,State Senate,19,REP,R. J. Kost,73
+Big Horn,25-01,State Senate,19,,Write-ins,3
+Big Horn,25-01,State Senate,19,,Over Votes,0
+Big Horn,25-01,State Senate,19,,Under Votes,8
+Big Horn,25-01,State House,26,REP,Dalton Banks,69
+Big Horn,25-01,State House,26,DEM,Ralph Nieder-Westermann,13
+Big Horn,25-01,State House,26,,Write-ins,0
+Big Horn,25-01,State House,26,,Over Votes,0
+Big Horn,25-01,State House,26,,Under Votes,2
+Big Horn,25-01,Ballots Cast,,,Ballots Cast,84
+Big Horn,25-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,25-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,9
+Big Horn,25-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,25-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,8
+Big Horn,25-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,25-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,3
+Big Horn,25-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,25-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,9
+Big Horn,25-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,25-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,7
+Big Horn,26-01,U.S. Senate,,REP,Harriet Hageman,64
+Big Horn,26-01,U.S. Senate,,DEM,James Byrd,21
+Big Horn,26-01,U.S. Senate,,,Write-ins,0
+Big Horn,26-01,U.S. Senate,,,Over Votes,0
+Big Horn,26-01,U.S. Senate,,,Under Votes,0
+Big Horn,26-01,U.S. House,,REP,Chuck Gray,54
+Big Horn,26-01,U.S. House,,DEM,Lisa Kinney,16
+Big Horn,26-01,U.S. House,,LIB,Shawn Johnson,6
+Big Horn,26-01,U.S. House,,CTRY,Jeffrey Haggit,6
+Big Horn,26-01,U.S. House,,,Write-ins,0
+Big Horn,26-01,U.S. House,,,Over Votes,3
+Big Horn,26-01,U.S. House,,,Under Votes,0
+Big Horn,26-01,Governor,,REP,Eric Barlow,55
+Big Horn,26-01,Governor,,DEM,Kenneth R. Casner,9
+Big Horn,26-01,Governor,,CTRY,Rebecca Bextel,19
+Big Horn,26-01,Governor,,,Write-ins,0
+Big Horn,26-01,Governor,,,Over Votes,0
+Big Horn,26-01,Governor,,,Under Votes,2
+Big Horn,26-01,Secretary of State,,REP,Robert Short,59
+Big Horn,26-01,Secretary of State,,DEM,Bryan McCarty,13
+Big Horn,26-01,Secretary of State,,CTRY,Tamara Trujillo,12
+Big Horn,26-01,Secretary of State,,,Write-ins,1
+Big Horn,26-01,Secretary of State,,,Over Votes,0
+Big Horn,26-01,Secretary of State,,,Under Votes,0
+Big Horn,26-01,State Auditor,,REP,Kristi Racines,76
+Big Horn,26-01,State Auditor,,,Write-ins,0
+Big Horn,26-01,State Auditor,,,Over Votes,0
+Big Horn,26-01,State Auditor,,,Under Votes,9
+Big Horn,26-01,State Treasurer,,REP,Curt Meier,77
+Big Horn,26-01,State Treasurer,,,Write-ins,0
+Big Horn,26-01,State Treasurer,,,Over Votes,0
+Big Horn,26-01,State Treasurer,,,Under Votes,8
+Big Horn,26-01,Superintendent of Public Instruction,,REP,Steve Harshman,68
+Big Horn,26-01,Superintendent of Public Instruction,,DEM,Ana Cordova,14
+Big Horn,26-01,Superintendent of Public Instruction,,,Write-ins,0
+Big Horn,26-01,Superintendent of Public Instruction,,,Over Votes,0
+Big Horn,26-01,Superintendent of Public Instruction,,,Under Votes,3
+Big Horn,26-01,State Senate,19,REP,R. J. Kost,68
+Big Horn,26-01,State Senate,19,,Write-ins,4
+Big Horn,26-01,State Senate,19,,Over Votes,0
+Big Horn,26-01,State Senate,19,,Under Votes,13
+Big Horn,26-01,State House,26,REP,Dalton Banks,70
+Big Horn,26-01,State House,26,DEM,Ralph Nieder-Westermann,12
+Big Horn,26-01,State House,26,,Write-ins,1
+Big Horn,26-01,State House,26,,Over Votes,0
+Big Horn,26-01,State House,26,,Under Votes,2
+Big Horn,26-01,Ballots Cast,,,Ballots Cast,85
+Big Horn,26-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Big Horn,26-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,16
+Big Horn,26-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Over Votes,0
+Big Horn,26-01,"District Court Judge, Fifth Judicial District Bobbi Overfield",,,Under Votes,16
+Big Horn,26-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Big Horn,26-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,4
+Big Horn,26-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Big Horn,26-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,15
+Big Horn,26-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Big Horn,26-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,14

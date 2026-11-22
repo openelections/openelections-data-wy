@@ -1,0 +1,2106 @@
+county,precinct,office,district,party,candidate,votes
+Campbell,01-01,U.S. Senate,,REP,Harriet Hageman,333
+Campbell,01-01,U.S. Senate,,DEM,James Byrd,123
+Campbell,01-01,U.S. Senate,,,Write-ins,1
+Campbell,01-01,U.S. Senate,,,Over Votes,0
+Campbell,01-01,U.S. Senate,,,Under Votes,10
+Campbell,01-01,U.S. House,,REP,Chuck Gray,281
+Campbell,01-01,U.S. House,,DEM,Lisa Kinney,112
+Campbell,01-01,U.S. House,,LIB,Shawn Johnson,31
+Campbell,01-01,U.S. House,,CTRY,Jeffrey Haggit,21
+Campbell,01-01,U.S. House,,,Write-ins,2
+Campbell,01-01,U.S. House,,,Over Votes,3
+Campbell,01-01,U.S. House,,,Under Votes,17
+Campbell,01-01,Governor,,REP,Eric Barlow,327
+Campbell,01-01,Governor,,DEM,Kenneth R. Casner,37
+Campbell,01-01,Governor,,CTRY,Rebecca Bextel,95
+Campbell,01-01,Governor,,,Write-ins,3
+Campbell,01-01,Governor,,,Over Votes,0
+Campbell,01-01,Governor,,,Under Votes,5
+Campbell,01-01,Secretary of State,,REP,Robert Short,313
+Campbell,01-01,Secretary of State,,DEM,Bryan McCarty,84
+Campbell,01-01,Secretary of State,,CTRY,Tamara Trujillo,50
+Campbell,01-01,Secretary of State,,,Write-ins,3
+Campbell,01-01,Secretary of State,,,Over Votes,0
+Campbell,01-01,Secretary of State,,,Under Votes,17
+Campbell,01-01,State Auditor,,REP,Kristi Racines,386
+Campbell,01-01,State Auditor,,,Write-ins,5
+Campbell,01-01,State Auditor,,,Over Votes,0
+Campbell,01-01,State Auditor,,,Under Votes,76
+Campbell,01-01,State Treasurer,,REP,Curt Meier,382
+Campbell,01-01,State Treasurer,,,Write-ins,7
+Campbell,01-01,State Treasurer,,,Over Votes,0
+Campbell,01-01,State Treasurer,,,Under Votes,78
+Campbell,01-01,Superintendent of Public Instruction,,REP,Steve Harshman,359
+Campbell,01-01,Superintendent of Public Instruction,,DEM,Ana Cordova,82
+Campbell,01-01,Superintendent of Public Instruction,,,Write-ins,5
+Campbell,01-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-01,Superintendent of Public Instruction,,,Under Votes,21
+Campbell,01-01,State House,53,REP,Christopher R Knapp,350
+Campbell,01-01,State House,53,,Write-ins,18
+Campbell,01-01,State House,53,,Over Votes,0
+Campbell,01-01,State House,53,,Under Votes,99
+Campbell,01-01,Ballots Cast,,,Ballots Cast,467
+Campbell,01-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,66
+Campbell,01-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,69
+Campbell,01-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,1
+Campbell,01-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,61
+Campbell,01-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,25
+Campbell,01-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,67
+Campbell,01-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,71
+Campbell,01-02,U.S. Senate,,REP,Harriet Hageman,39
+Campbell,01-02,U.S. Senate,,DEM,James Byrd,16
+Campbell,01-02,U.S. Senate,,,Write-ins,1
+Campbell,01-02,U.S. Senate,,,Over Votes,0
+Campbell,01-02,U.S. Senate,,,Under Votes,1
+Campbell,01-02,U.S. House,,REP,Chuck Gray,31
+Campbell,01-02,U.S. House,,DEM,Lisa Kinney,14
+Campbell,01-02,U.S. House,,LIB,Shawn Johnson,5
+Campbell,01-02,U.S. House,,CTRY,Jeffrey Haggit,1
+Campbell,01-02,U.S. House,,,Write-ins,1
+Campbell,01-02,U.S. House,,,Over Votes,1
+Campbell,01-02,U.S. House,,,Under Votes,4
+Campbell,01-02,Governor,,REP,Eric Barlow,43
+Campbell,01-02,Governor,,DEM,Kenneth R. Casner,10
+Campbell,01-02,Governor,,CTRY,Rebecca Bextel,3
+Campbell,01-02,Governor,,,Write-ins,0
+Campbell,01-02,Governor,,,Over Votes,0
+Campbell,01-02,Governor,,,Under Votes,1
+Campbell,01-02,Secretary of State,,REP,Robert Short,38
+Campbell,01-02,Secretary of State,,DEM,Bryan McCarty,13
+Campbell,01-02,Secretary of State,,CTRY,Tamara Trujillo,3
+Campbell,01-02,Secretary of State,,,Write-ins,1
+Campbell,01-02,Secretary of State,,,Over Votes,0
+Campbell,01-02,Secretary of State,,,Under Votes,2
+Campbell,01-02,State Auditor,,REP,Kristi Racines,40
+Campbell,01-02,State Auditor,,,Write-ins,3
+Campbell,01-02,State Auditor,,,Over Votes,0
+Campbell,01-02,State Auditor,,,Under Votes,14
+Campbell,01-02,State Treasurer,,REP,Curt Meier,40
+Campbell,01-02,State Treasurer,,,Write-ins,1
+Campbell,01-02,State Treasurer,,,Over Votes,0
+Campbell,01-02,State Treasurer,,,Under Votes,16
+Campbell,01-02,Superintendent of Public Instruction,,REP,Steve Harshman,42
+Campbell,01-02,Superintendent of Public Instruction,,DEM,Ana Cordova,13
+Campbell,01-02,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,01-02,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-02,Superintendent of Public Instruction,,,Under Votes,2
+Campbell,01-02,State Senate,1,REP,Ogden Driskill,43
+Campbell,01-02,State Senate,1,,Write-ins,1
+Campbell,01-02,State Senate,1,,Over Votes,0
+Campbell,01-02,State Senate,1,,Under Votes,13
+Campbell,01-02,State House,52,REP,Ronda Boller,40
+Campbell,01-02,State House,52,,Write-ins,3
+Campbell,01-02,State House,52,,Over Votes,0
+Campbell,01-02,State House,52,,Under Votes,14
+Campbell,01-02,Ballots Cast,,,Ballots Cast,57
+Campbell,01-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,13
+Campbell,01-02,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-02,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,12
+Campbell,01-02,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-02,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,13
+Campbell,01-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,1
+Campbell,01-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,12
+Campbell,01-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,13
+Campbell,01-03,U.S. Senate,,REP,Harriet Hageman,88
+Campbell,01-03,U.S. Senate,,DEM,James Byrd,27
+Campbell,01-03,U.S. Senate,,,Write-ins,1
+Campbell,01-03,U.S. Senate,,,Over Votes,0
+Campbell,01-03,U.S. Senate,,,Under Votes,7
+Campbell,01-03,U.S. House,,REP,Chuck Gray,64
+Campbell,01-03,U.S. House,,DEM,Lisa Kinney,32
+Campbell,01-03,U.S. House,,LIB,Shawn Johnson,9
+Campbell,01-03,U.S. House,,CTRY,Jeffrey Haggit,7
+Campbell,01-03,U.S. House,,,Write-ins,0
+Campbell,01-03,U.S. House,,,Over Votes,2
+Campbell,01-03,U.S. House,,,Under Votes,9
+Campbell,01-03,Governor,,REP,Eric Barlow,99
+Campbell,01-03,Governor,,DEM,Kenneth R. Casner,7
+Campbell,01-03,Governor,,CTRY,Rebecca Bextel,15
+Campbell,01-03,Governor,,,Write-ins,2
+Campbell,01-03,Governor,,,Over Votes,0
+Campbell,01-03,Governor,,,Under Votes,0
+Campbell,01-03,Secretary of State,,REP,Robert Short,84
+Campbell,01-03,Secretary of State,,DEM,Bryan McCarty,19
+Campbell,01-03,Secretary of State,,CTRY,Tamara Trujillo,12
+Campbell,01-03,Secretary of State,,,Write-ins,0
+Campbell,01-03,Secretary of State,,,Over Votes,0
+Campbell,01-03,Secretary of State,,,Under Votes,8
+Campbell,01-03,State Auditor,,REP,Kristi Racines,100
+Campbell,01-03,State Auditor,,,Write-ins,0
+Campbell,01-03,State Auditor,,,Over Votes,0
+Campbell,01-03,State Auditor,,,Under Votes,23
+Campbell,01-03,State Treasurer,,REP,Curt Meier,101
+Campbell,01-03,State Treasurer,,,Write-ins,0
+Campbell,01-03,State Treasurer,,,Over Votes,0
+Campbell,01-03,State Treasurer,,,Under Votes,22
+Campbell,01-03,Superintendent of Public Instruction,,REP,Steve Harshman,92
+Campbell,01-03,Superintendent of Public Instruction,,DEM,Ana Cordova,20
+Campbell,01-03,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,01-03,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-03,Superintendent of Public Instruction,,,Under Votes,11
+Campbell,01-03,State House,53,REP,Christopher R Knapp,103
+Campbell,01-03,State House,53,,Write-ins,1
+Campbell,01-03,State House,53,,Over Votes,0
+Campbell,01-03,State House,53,,Under Votes,19
+Campbell,01-03,Ballots Cast,,,Ballots Cast,123
+Campbell,01-03,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-03,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,27
+Campbell,01-03,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-03,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,24
+Campbell,01-03,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-03,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,25
+Campbell,01-03,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-03,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,7
+Campbell,01-03,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-03,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,26
+Campbell,01-03,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-03,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,30
+Campbell,01-05,U.S. Senate,,REP,Harriet Hageman,301
+Campbell,01-05,U.S. Senate,,DEM,James Byrd,86
+Campbell,01-05,U.S. Senate,,,Write-ins,5
+Campbell,01-05,U.S. Senate,,,Over Votes,0
+Campbell,01-05,U.S. Senate,,,Under Votes,10
+Campbell,01-05,U.S. House,,REP,Chuck Gray,260
+Campbell,01-05,U.S. House,,DEM,Lisa Kinney,78
+Campbell,01-05,U.S. House,,LIB,Shawn Johnson,23
+Campbell,01-05,U.S. House,,CTRY,Jeffrey Haggit,11
+Campbell,01-05,U.S. House,,,Write-ins,1
+Campbell,01-05,U.S. House,,,Over Votes,5
+Campbell,01-05,U.S. House,,,Under Votes,24
+Campbell,01-05,Governor,,REP,Eric Barlow,302
+Campbell,01-05,Governor,,DEM,Kenneth R. Casner,24
+Campbell,01-05,Governor,,CTRY,Rebecca Bextel,68
+Campbell,01-05,Governor,,,Write-ins,0
+Campbell,01-05,Governor,,,Over Votes,0
+Campbell,01-05,Governor,,,Under Votes,8
+Campbell,01-05,Secretary of State,,REP,Robert Short,311
+Campbell,01-05,Secretary of State,,DEM,Bryan McCarty,51
+Campbell,01-05,Secretary of State,,CTRY,Tamara Trujillo,15
+Campbell,01-05,Secretary of State,,,Write-ins,0
+Campbell,01-05,Secretary of State,,,Over Votes,0
+Campbell,01-05,Secretary of State,,,Under Votes,25
+Campbell,01-05,State Auditor,,REP,Kristi Racines,347
+Campbell,01-05,State Auditor,,,Write-ins,1
+Campbell,01-05,State Auditor,,,Over Votes,0
+Campbell,01-05,State Auditor,,,Under Votes,54
+Campbell,01-05,State Treasurer,,REP,Curt Meier,340
+Campbell,01-05,State Treasurer,,,Write-ins,1
+Campbell,01-05,State Treasurer,,,Over Votes,0
+Campbell,01-05,State Treasurer,,,Under Votes,61
+Campbell,01-05,Superintendent of Public Instruction,,REP,Steve Harshman,338
+Campbell,01-05,Superintendent of Public Instruction,,DEM,Ana Cordova,48
+Campbell,01-05,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,01-05,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-05,Superintendent of Public Instruction,,,Under Votes,16
+Campbell,01-05,State House,53,REP,Christopher R Knapp,309
+Campbell,01-05,State House,53,,Write-ins,13
+Campbell,01-05,State House,53,,Over Votes,0
+Campbell,01-05,State House,53,,Under Votes,80
+Campbell,01-05,Ballots Cast,,,Ballots Cast,402
+Campbell,01-05,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-05,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,74
+Campbell,01-05,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-05,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,77
+Campbell,01-05,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-05,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,70
+Campbell,01-05,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-05,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,16
+Campbell,01-05,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Campbell,01-05,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,73
+Campbell,01-05,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-05,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,77
+Campbell,01-07,U.S. Senate,,REP,Harriet Hageman,305
+Campbell,01-07,U.S. Senate,,DEM,James Byrd,91
+Campbell,01-07,U.S. Senate,,,Write-ins,4
+Campbell,01-07,U.S. Senate,,,Over Votes,0
+Campbell,01-07,U.S. Senate,,,Under Votes,7
+Campbell,01-07,U.S. House,,REP,Chuck Gray,251
+Campbell,01-07,U.S. House,,DEM,Lisa Kinney,81
+Campbell,01-07,U.S. House,,LIB,Shawn Johnson,27
+Campbell,01-07,U.S. House,,CTRY,Jeffrey Haggit,18
+Campbell,01-07,U.S. House,,,Write-ins,3
+Campbell,01-07,U.S. House,,,Over Votes,4
+Campbell,01-07,U.S. House,,,Under Votes,23
+Campbell,01-07,Governor,,REP,Eric Barlow,303
+Campbell,01-07,Governor,,DEM,Kenneth R. Casner,19
+Campbell,01-07,Governor,,CTRY,Rebecca Bextel,73
+Campbell,01-07,Governor,,,Write-ins,5
+Campbell,01-07,Governor,,,Over Votes,0
+Campbell,01-07,Governor,,,Under Votes,7
+Campbell,01-07,Secretary of State,,REP,Robert Short,303
+Campbell,01-07,Secretary of State,,DEM,Bryan McCarty,58
+Campbell,01-07,Secretary of State,,CTRY,Tamara Trujillo,25
+Campbell,01-07,Secretary of State,,,Write-ins,1
+Campbell,01-07,Secretary of State,,,Over Votes,0
+Campbell,01-07,Secretary of State,,,Under Votes,20
+Campbell,01-07,State Auditor,,REP,Kristi Racines,341
+Campbell,01-07,State Auditor,,,Write-ins,2
+Campbell,01-07,State Auditor,,,Over Votes,0
+Campbell,01-07,State Auditor,,,Under Votes,64
+Campbell,01-07,State Treasurer,,REP,Curt Meier,346
+Campbell,01-07,State Treasurer,,,Write-ins,3
+Campbell,01-07,State Treasurer,,,Over Votes,0
+Campbell,01-07,State Treasurer,,,Under Votes,58
+Campbell,01-07,Superintendent of Public Instruction,,REP,Steve Harshman,337
+Campbell,01-07,Superintendent of Public Instruction,,DEM,Ana Cordova,50
+Campbell,01-07,Superintendent of Public Instruction,,,Write-ins,1
+Campbell,01-07,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-07,Superintendent of Public Instruction,,,Under Votes,19
+Campbell,01-07,State House,53,REP,Christopher R Knapp,312
+Campbell,01-07,State House,53,,Write-ins,15
+Campbell,01-07,State House,53,,Over Votes,0
+Campbell,01-07,State House,53,,Under Votes,80
+Campbell,01-07,Ballots Cast,,,Ballots Cast,407
+Campbell,01-07,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-07,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,67
+Campbell,01-07,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-07,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,57
+Campbell,01-07,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-07,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,58
+Campbell,01-07,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-07,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,16
+Campbell,01-07,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-07,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,60
+Campbell,01-07,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Campbell,01-07,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,66
+Campbell,01-09,U.S. Senate,,REP,Harriet Hageman,320
+Campbell,01-09,U.S. Senate,,DEM,James Byrd,82
+Campbell,01-09,U.S. Senate,,,Write-ins,0
+Campbell,01-09,U.S. Senate,,,Over Votes,0
+Campbell,01-09,U.S. Senate,,,Under Votes,13
+Campbell,01-09,U.S. House,,REP,Chuck Gray,269
+Campbell,01-09,U.S. House,,DEM,Lisa Kinney,77
+Campbell,01-09,U.S. House,,LIB,Shawn Johnson,25
+Campbell,01-09,U.S. House,,CTRY,Jeffrey Haggit,19
+Campbell,01-09,U.S. House,,,Write-ins,1
+Campbell,01-09,U.S. House,,,Over Votes,2
+Campbell,01-09,U.S. House,,,Under Votes,22
+Campbell,01-09,Governor,,REP,Eric Barlow,296
+Campbell,01-09,Governor,,DEM,Kenneth R. Casner,29
+Campbell,01-09,Governor,,CTRY,Rebecca Bextel,83
+Campbell,01-09,Governor,,,Write-ins,2
+Campbell,01-09,Governor,,,Over Votes,0
+Campbell,01-09,Governor,,,Under Votes,5
+Campbell,01-09,Secretary of State,,REP,Robert Short,298
+Campbell,01-09,Secretary of State,,DEM,Bryan McCarty,50
+Campbell,01-09,Secretary of State,,CTRY,Tamara Trujillo,42
+Campbell,01-09,Secretary of State,,,Write-ins,2
+Campbell,01-09,Secretary of State,,,Over Votes,0
+Campbell,01-09,Secretary of State,,,Under Votes,23
+Campbell,01-09,State Auditor,,REP,Kristi Racines,346
+Campbell,01-09,State Auditor,,,Write-ins,5
+Campbell,01-09,State Auditor,,,Over Votes,0
+Campbell,01-09,State Auditor,,,Under Votes,64
+Campbell,01-09,State Treasurer,,REP,Curt Meier,347
+Campbell,01-09,State Treasurer,,,Write-ins,3
+Campbell,01-09,State Treasurer,,,Over Votes,0
+Campbell,01-09,State Treasurer,,,Under Votes,65
+Campbell,01-09,Superintendent of Public Instruction,,REP,Steve Harshman,337
+Campbell,01-09,Superintendent of Public Instruction,,DEM,Ana Cordova,48
+Campbell,01-09,Superintendent of Public Instruction,,,Write-ins,6
+Campbell,01-09,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-09,Superintendent of Public Instruction,,,Under Votes,24
+Campbell,01-09,State House,53,REP,Christopher R Knapp,333
+Campbell,01-09,State House,53,,Write-ins,12
+Campbell,01-09,State House,53,,Over Votes,0
+Campbell,01-09,State House,53,,Under Votes,70
+Campbell,01-09,Ballots Cast,,,Ballots Cast,415
+Campbell,01-09,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-09,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,67
+Campbell,01-09,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-09,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,65
+Campbell,01-09,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-09,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,67
+Campbell,01-09,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-09,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,11
+Campbell,01-09,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-09,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,65
+Campbell,01-09,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-09,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,75
+Campbell,01-12,U.S. Senate,,REP,Harriet Hageman,229
+Campbell,01-12,U.S. Senate,,DEM,James Byrd,97
+Campbell,01-12,U.S. Senate,,,Write-ins,1
+Campbell,01-12,U.S. Senate,,,Over Votes,1
+Campbell,01-12,U.S. Senate,,,Under Votes,10
+Campbell,01-12,U.S. House,,REP,Chuck Gray,200
+Campbell,01-12,U.S. House,,DEM,Lisa Kinney,98
+Campbell,01-12,U.S. House,,LIB,Shawn Johnson,23
+Campbell,01-12,U.S. House,,CTRY,Jeffrey Haggit,5
+Campbell,01-12,U.S. House,,,Write-ins,0
+Campbell,01-12,U.S. House,,,Over Votes,6
+Campbell,01-12,U.S. House,,,Under Votes,6
+Campbell,01-12,Governor,,REP,Eric Barlow,222
+Campbell,01-12,Governor,,DEM,Kenneth R. Casner,42
+Campbell,01-12,Governor,,CTRY,Rebecca Bextel,66
+Campbell,01-12,Governor,,,Write-ins,5
+Campbell,01-12,Governor,,,Over Votes,0
+Campbell,01-12,Governor,,,Under Votes,3
+Campbell,01-12,Secretary of State,,REP,Robert Short,226
+Campbell,01-12,Secretary of State,,DEM,Bryan McCarty,66
+Campbell,01-12,Secretary of State,,CTRY,Tamara Trujillo,33
+Campbell,01-12,Secretary of State,,,Write-ins,2
+Campbell,01-12,Secretary of State,,,Over Votes,1
+Campbell,01-12,Secretary of State,,,Under Votes,10
+Campbell,01-12,State Auditor,,REP,Kristi Racines,284
+Campbell,01-12,State Auditor,,,Write-ins,5
+Campbell,01-12,State Auditor,,,Over Votes,0
+Campbell,01-12,State Auditor,,,Under Votes,49
+Campbell,01-12,State Treasurer,,REP,Curt Meier,278
+Campbell,01-12,State Treasurer,,,Write-ins,8
+Campbell,01-12,State Treasurer,,,Over Votes,0
+Campbell,01-12,State Treasurer,,,Under Votes,52
+Campbell,01-12,Superintendent of Public Instruction,,REP,Steve Harshman,240
+Campbell,01-12,Superintendent of Public Instruction,,DEM,Ana Cordova,77
+Campbell,01-12,Superintendent of Public Instruction,,,Write-ins,4
+Campbell,01-12,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-12,Superintendent of Public Instruction,,,Under Votes,17
+Campbell,01-12,State Senate,1,REP,Ogden Driskill,263
+Campbell,01-12,State Senate,1,,Write-ins,17
+Campbell,01-12,State Senate,1,,Over Votes,0
+Campbell,01-12,State Senate,1,,Under Votes,58
+Campbell,01-12,State House,52,REP,Ronda Boller,273
+Campbell,01-12,State House,52,,Write-ins,10
+Campbell,01-12,State House,52,,Over Votes,0
+Campbell,01-12,State House,52,,Under Votes,55
+Campbell,01-12,Ballots Cast,,,Ballots Cast,338
+Campbell,01-12,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-12,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,59
+Campbell,01-12,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-12,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,59
+Campbell,01-12,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-12,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,42
+Campbell,01-12,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-12,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,11
+Campbell,01-12,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-12,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,44
+Campbell,01-12,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-12,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,53
+Campbell,01-14,U.S. Senate,,REP,Harriet Hageman,123
+Campbell,01-14,U.S. Senate,,DEM,James Byrd,49
+Campbell,01-14,U.S. Senate,,,Write-ins,2
+Campbell,01-14,U.S. Senate,,,Over Votes,0
+Campbell,01-14,U.S. Senate,,,Under Votes,3
+Campbell,01-14,U.S. House,,REP,Chuck Gray,104
+Campbell,01-14,U.S. House,,DEM,Lisa Kinney,43
+Campbell,01-14,U.S. House,,LIB,Shawn Johnson,13
+Campbell,01-14,U.S. House,,CTRY,Jeffrey Haggit,9
+Campbell,01-14,U.S. House,,,Write-ins,3
+Campbell,01-14,U.S. House,,,Over Votes,1
+Campbell,01-14,U.S. House,,,Under Votes,4
+Campbell,01-14,Governor,,REP,Eric Barlow,107
+Campbell,01-14,Governor,,DEM,Kenneth R. Casner,16
+Campbell,01-14,Governor,,CTRY,Rebecca Bextel,42
+Campbell,01-14,Governor,,,Write-ins,4
+Campbell,01-14,Governor,,,Over Votes,0
+Campbell,01-14,Governor,,,Under Votes,8
+Campbell,01-14,Secretary of State,,REP,Robert Short,115
+Campbell,01-14,Secretary of State,,DEM,Bryan McCarty,31
+Campbell,01-14,Secretary of State,,CTRY,Tamara Trujillo,24
+Campbell,01-14,Secretary of State,,,Write-ins,0
+Campbell,01-14,Secretary of State,,,Over Votes,0
+Campbell,01-14,Secretary of State,,,Under Votes,7
+Campbell,01-14,State Auditor,,REP,Kristi Racines,147
+Campbell,01-14,State Auditor,,,Write-ins,2
+Campbell,01-14,State Auditor,,,Over Votes,0
+Campbell,01-14,State Auditor,,,Under Votes,28
+Campbell,01-14,State Treasurer,,REP,Curt Meier,145
+Campbell,01-14,State Treasurer,,,Write-ins,5
+Campbell,01-14,State Treasurer,,,Over Votes,0
+Campbell,01-14,State Treasurer,,,Under Votes,27
+Campbell,01-14,Superintendent of Public Instruction,,REP,Steve Harshman,132
+Campbell,01-14,Superintendent of Public Instruction,,DEM,Ana Cordova,33
+Campbell,01-14,Superintendent of Public Instruction,,,Write-ins,3
+Campbell,01-14,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-14,Superintendent of Public Instruction,,,Under Votes,9
+Campbell,01-14,State House,32,REP,Ken Clouston,144
+Campbell,01-14,State House,32,,Write-ins,5
+Campbell,01-14,State House,32,,Over Votes,0
+Campbell,01-14,State House,32,,Under Votes,28
+Campbell,01-14,Ballots Cast,,,Ballots Cast,177
+Campbell,01-14,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-14,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,30
+Campbell,01-14,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-14,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,28
+Campbell,01-14,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-14,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,29
+Campbell,01-14,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-14,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,10
+Campbell,01-14,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-14,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,24
+Campbell,01-14,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-14,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,28
+Campbell,01-15,U.S. Senate,,REP,Harriet Hageman,412
+Campbell,01-15,U.S. Senate,,DEM,James Byrd,162
+Campbell,01-15,U.S. Senate,,,Write-ins,4
+Campbell,01-15,U.S. Senate,,,Over Votes,0
+Campbell,01-15,U.S. Senate,,,Under Votes,24
+Campbell,01-15,U.S. House,,REP,Chuck Gray,347
+Campbell,01-15,U.S. House,,DEM,Lisa Kinney,158
+Campbell,01-15,U.S. House,,LIB,Shawn Johnson,34
+Campbell,01-15,U.S. House,,CTRY,Jeffrey Haggit,23
+Campbell,01-15,U.S. House,,,Write-ins,2
+Campbell,01-15,U.S. House,,,Over Votes,5
+Campbell,01-15,U.S. House,,,Under Votes,33
+Campbell,01-15,Governor,,REP,Eric Barlow,466
+Campbell,01-15,Governor,,DEM,Kenneth R. Casner,36
+Campbell,01-15,Governor,,CTRY,Rebecca Bextel,82
+Campbell,01-15,Governor,,,Write-ins,3
+Campbell,01-15,Governor,,,Over Votes,3
+Campbell,01-15,Governor,,,Under Votes,12
+Campbell,01-15,Secretary of State,,REP,Robert Short,417
+Campbell,01-15,Secretary of State,,DEM,Bryan McCarty,96
+Campbell,01-15,Secretary of State,,CTRY,Tamara Trujillo,44
+Campbell,01-15,Secretary of State,,,Write-ins,2
+Campbell,01-15,Secretary of State,,,Over Votes,0
+Campbell,01-15,Secretary of State,,,Under Votes,43
+Campbell,01-15,State Auditor,,REP,Kristi Racines,490
+Campbell,01-15,State Auditor,,,Write-ins,5
+Campbell,01-15,State Auditor,,,Over Votes,1
+Campbell,01-15,State Auditor,,,Under Votes,106
+Campbell,01-15,State Treasurer,,REP,Curt Meier,491
+Campbell,01-15,State Treasurer,,,Write-ins,7
+Campbell,01-15,State Treasurer,,,Over Votes,0
+Campbell,01-15,State Treasurer,,,Under Votes,104
+Campbell,01-15,Superintendent of Public Instruction,,REP,Steve Harshman,478
+Campbell,01-15,Superintendent of Public Instruction,,DEM,Ana Cordova,84
+Campbell,01-15,Superintendent of Public Instruction,,,Write-ins,4
+Campbell,01-15,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-15,Superintendent of Public Instruction,,,Under Votes,36
+Campbell,01-15,State House,32,REP,Ken Clouston,498
+Campbell,01-15,State House,32,,Write-ins,12
+Campbell,01-15,State House,32,,Over Votes,0
+Campbell,01-15,State House,32,,Under Votes,92
+Campbell,01-15,Ballots Cast,,,Ballots Cast,602
+Campbell,01-15,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-15,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,128
+Campbell,01-15,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-15,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,120
+Campbell,01-15,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-15,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,120
+Campbell,01-15,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-15,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,27
+Campbell,01-15,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Campbell,01-15,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,119
+Campbell,01-15,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-15,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,129
+Campbell,01-16,U.S. Senate,,REP,Harriet Hageman,273
+Campbell,01-16,U.S. Senate,,DEM,James Byrd,93
+Campbell,01-16,U.S. Senate,,,Write-ins,1
+Campbell,01-16,U.S. Senate,,,Over Votes,0
+Campbell,01-16,U.S. Senate,,,Under Votes,14
+Campbell,01-16,U.S. House,,REP,Chuck Gray,219
+Campbell,01-16,U.S. House,,DEM,Lisa Kinney,92
+Campbell,01-16,U.S. House,,LIB,Shawn Johnson,27
+Campbell,01-16,U.S. House,,CTRY,Jeffrey Haggit,10
+Campbell,01-16,U.S. House,,,Write-ins,1
+Campbell,01-16,U.S. House,,,Over Votes,3
+Campbell,01-16,U.S. House,,,Under Votes,29
+Campbell,01-16,Governor,,REP,Eric Barlow,320
+Campbell,01-16,Governor,,DEM,Kenneth R. Casner,18
+Campbell,01-16,Governor,,CTRY,Rebecca Bextel,38
+Campbell,01-16,Governor,,,Write-ins,1
+Campbell,01-16,Governor,,,Over Votes,0
+Campbell,01-16,Governor,,,Under Votes,4
+Campbell,01-16,Secretary of State,,REP,Robert Short,300
+Campbell,01-16,Secretary of State,,DEM,Bryan McCarty,42
+Campbell,01-16,Secretary of State,,CTRY,Tamara Trujillo,16
+Campbell,01-16,Secretary of State,,,Write-ins,1
+Campbell,01-16,Secretary of State,,,Over Votes,0
+Campbell,01-16,Secretary of State,,,Under Votes,22
+Campbell,01-16,State Auditor,,REP,Kristi Racines,329
+Campbell,01-16,State Auditor,,,Write-ins,2
+Campbell,01-16,State Auditor,,,Over Votes,0
+Campbell,01-16,State Auditor,,,Under Votes,50
+Campbell,01-16,State Treasurer,,REP,Curt Meier,329
+Campbell,01-16,State Treasurer,,,Write-ins,3
+Campbell,01-16,State Treasurer,,,Over Votes,0
+Campbell,01-16,State Treasurer,,,Under Votes,49
+Campbell,01-16,Superintendent of Public Instruction,,REP,Steve Harshman,315
+Campbell,01-16,Superintendent of Public Instruction,,DEM,Ana Cordova,54
+Campbell,01-16,Superintendent of Public Instruction,,,Write-ins,2
+Campbell,01-16,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-16,Superintendent of Public Instruction,,,Under Votes,10
+Campbell,01-16,State House,32,REP,Ken Clouston,333
+Campbell,01-16,State House,32,,Write-ins,7
+Campbell,01-16,State House,32,,Over Votes,0
+Campbell,01-16,State House,32,,Under Votes,41
+Campbell,01-16,Ballots Cast,,,Ballots Cast,381
+Campbell,01-16,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-16,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,60
+Campbell,01-16,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-16,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,56
+Campbell,01-16,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-16,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,55
+Campbell,01-16,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-16,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,7
+Campbell,01-16,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-16,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,54
+Campbell,01-16,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-16,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,57
+Campbell,01-17,U.S. Senate,,REP,Harriet Hageman,351
+Campbell,01-17,U.S. Senate,,DEM,James Byrd,62
+Campbell,01-17,U.S. Senate,,,Write-ins,1
+Campbell,01-17,U.S. Senate,,,Over Votes,0
+Campbell,01-17,U.S. Senate,,,Under Votes,11
+Campbell,01-17,U.S. House,,REP,Chuck Gray,300
+Campbell,01-17,U.S. House,,DEM,Lisa Kinney,61
+Campbell,01-17,U.S. House,,LIB,Shawn Johnson,31
+Campbell,01-17,U.S. House,,CTRY,Jeffrey Haggit,15
+Campbell,01-17,U.S. House,,,Write-ins,0
+Campbell,01-17,U.S. House,,,Over Votes,4
+Campbell,01-17,U.S. House,,,Under Votes,14
+Campbell,01-17,Governor,,REP,Eric Barlow,297
+Campbell,01-17,Governor,,DEM,Kenneth R. Casner,33
+Campbell,01-17,Governor,,CTRY,Rebecca Bextel,83
+Campbell,01-17,Governor,,,Write-ins,6
+Campbell,01-17,Governor,,,Over Votes,0
+Campbell,01-17,Governor,,,Under Votes,6
+Campbell,01-17,Secretary of State,,REP,Robert Short,332
+Campbell,01-17,Secretary of State,,DEM,Bryan McCarty,48
+Campbell,01-17,Secretary of State,,CTRY,Tamara Trujillo,26
+Campbell,01-17,Secretary of State,,,Write-ins,4
+Campbell,01-17,Secretary of State,,,Over Votes,0
+Campbell,01-17,Secretary of State,,,Under Votes,15
+Campbell,01-17,State Auditor,,REP,Kristi Racines,362
+Campbell,01-17,State Auditor,,,Write-ins,5
+Campbell,01-17,State Auditor,,,Over Votes,0
+Campbell,01-17,State Auditor,,,Under Votes,58
+Campbell,01-17,State Treasurer,,REP,Curt Meier,367
+Campbell,01-17,State Treasurer,,,Write-ins,7
+Campbell,01-17,State Treasurer,,,Over Votes,0
+Campbell,01-17,State Treasurer,,,Under Votes,51
+Campbell,01-17,Superintendent of Public Instruction,,REP,Steve Harshman,360
+Campbell,01-17,Superintendent of Public Instruction,,DEM,Ana Cordova,42
+Campbell,01-17,Superintendent of Public Instruction,,,Write-ins,4
+Campbell,01-17,Superintendent of Public Instruction,,,Over Votes,1
+Campbell,01-17,Superintendent of Public Instruction,,,Under Votes,18
+Campbell,01-17,State Senate,23,REP,Abby Angelos,366
+Campbell,01-17,State Senate,23,,Write-ins,3
+Campbell,01-17,State Senate,23,,Over Votes,0
+Campbell,01-17,State Senate,23,,Under Votes,56
+Campbell,01-17,State House,31,REP,Douglas Moore,332
+Campbell,01-17,State House,31,IND,Dave Hardesty,63
+Campbell,01-17,State House,31,,Write-ins,8
+Campbell,01-17,State House,31,,Over Votes,0
+Campbell,01-17,State House,31,,Under Votes,22
+Campbell,01-17,Ballots Cast,,,Ballots Cast,425
+Campbell,01-17,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-17,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,61
+Campbell,01-17,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-17,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,63
+Campbell,01-17,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-17,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,51
+Campbell,01-17,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-17,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,16
+Campbell,01-17,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-17,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,59
+Campbell,01-17,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-17,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,58
+Campbell,01-18,U.S. Senate,,REP,Harriet Hageman,259
+Campbell,01-18,U.S. Senate,,DEM,James Byrd,68
+Campbell,01-18,U.S. Senate,,,Write-ins,3
+Campbell,01-18,U.S. Senate,,,Over Votes,0
+Campbell,01-18,U.S. Senate,,,Under Votes,7
+Campbell,01-18,U.S. House,,REP,Chuck Gray,223
+Campbell,01-18,U.S. House,,DEM,Lisa Kinney,59
+Campbell,01-18,U.S. House,,LIB,Shawn Johnson,20
+Campbell,01-18,U.S. House,,CTRY,Jeffrey Haggit,15
+Campbell,01-18,U.S. House,,,Write-ins,3
+Campbell,01-18,U.S. House,,,Over Votes,4
+Campbell,01-18,U.S. House,,,Under Votes,13
+Campbell,01-18,Governor,,REP,Eric Barlow,242
+Campbell,01-18,Governor,,DEM,Kenneth R. Casner,18
+Campbell,01-18,Governor,,CTRY,Rebecca Bextel,67
+Campbell,01-18,Governor,,,Write-ins,3
+Campbell,01-18,Governor,,,Over Votes,1
+Campbell,01-18,Governor,,,Under Votes,6
+Campbell,01-18,Secretary of State,,REP,Robert Short,258
+Campbell,01-18,Secretary of State,,DEM,Bryan McCarty,30
+Campbell,01-18,Secretary of State,,CTRY,Tamara Trujillo,30
+Campbell,01-18,Secretary of State,,,Write-ins,3
+Campbell,01-18,Secretary of State,,,Over Votes,0
+Campbell,01-18,Secretary of State,,,Under Votes,16
+Campbell,01-18,State Auditor,,REP,Kristi Racines,296
+Campbell,01-18,State Auditor,,,Write-ins,1
+Campbell,01-18,State Auditor,,,Over Votes,0
+Campbell,01-18,State Auditor,,,Under Votes,40
+Campbell,01-18,State Treasurer,,REP,Curt Meier,294
+Campbell,01-18,State Treasurer,,,Write-ins,4
+Campbell,01-18,State Treasurer,,,Over Votes,1
+Campbell,01-18,State Treasurer,,,Under Votes,38
+Campbell,01-18,Superintendent of Public Instruction,,REP,Steve Harshman,286
+Campbell,01-18,Superintendent of Public Instruction,,DEM,Ana Cordova,31
+Campbell,01-18,Superintendent of Public Instruction,,,Write-ins,6
+Campbell,01-18,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-18,Superintendent of Public Instruction,,,Under Votes,14
+Campbell,01-18,State Senate,23,REP,Abby Angelos,274
+Campbell,01-18,State Senate,23,,Write-ins,14
+Campbell,01-18,State Senate,23,,Over Votes,0
+Campbell,01-18,State Senate,23,,Under Votes,49
+Campbell,01-18,State House,31,REP,Douglas Moore,262
+Campbell,01-18,State House,31,IND,Dave Hardesty,58
+Campbell,01-18,State House,31,,Write-ins,5
+Campbell,01-18,State House,31,,Over Votes,1
+Campbell,01-18,State House,31,,Under Votes,11
+Campbell,01-18,Ballots Cast,,,Ballots Cast,337
+Campbell,01-18,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Campbell,01-18,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,76
+Campbell,01-18,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-18,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,75
+Campbell,01-18,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-18,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,59
+Campbell,01-18,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-18,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,8
+Campbell,01-18,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-18,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,64
+Campbell,01-18,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-18,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,68
+Campbell,01-19,U.S. Senate,,REP,Harriet Hageman,371
+Campbell,01-19,U.S. Senate,,DEM,James Byrd,76
+Campbell,01-19,U.S. Senate,,,Write-ins,3
+Campbell,01-19,U.S. Senate,,,Over Votes,0
+Campbell,01-19,U.S. Senate,,,Under Votes,16
+Campbell,01-19,U.S. House,,REP,Chuck Gray,305
+Campbell,01-19,U.S. House,,DEM,Lisa Kinney,82
+Campbell,01-19,U.S. House,,LIB,Shawn Johnson,23
+Campbell,01-19,U.S. House,,CTRY,Jeffrey Haggit,24
+Campbell,01-19,U.S. House,,,Write-ins,1
+Campbell,01-19,U.S. House,,,Over Votes,2
+Campbell,01-19,U.S. House,,,Under Votes,29
+Campbell,01-19,Governor,,REP,Eric Barlow,356
+Campbell,01-19,Governor,,DEM,Kenneth R. Casner,20
+Campbell,01-19,Governor,,CTRY,Rebecca Bextel,80
+Campbell,01-19,Governor,,,Write-ins,2
+Campbell,01-19,Governor,,,Over Votes,0
+Campbell,01-19,Governor,,,Under Votes,8
+Campbell,01-19,Secretary of State,,REP,Robert Short,371
+Campbell,01-19,Secretary of State,,DEM,Bryan McCarty,35
+Campbell,01-19,Secretary of State,,CTRY,Tamara Trujillo,30
+Campbell,01-19,Secretary of State,,,Write-ins,1
+Campbell,01-19,Secretary of State,,,Over Votes,0
+Campbell,01-19,Secretary of State,,,Under Votes,29
+Campbell,01-19,State Auditor,,REP,Kristi Racines,390
+Campbell,01-19,State Auditor,,,Write-ins,2
+Campbell,01-19,State Auditor,,,Over Votes,0
+Campbell,01-19,State Auditor,,,Under Votes,74
+Campbell,01-19,State Treasurer,,REP,Curt Meier,383
+Campbell,01-19,State Treasurer,,,Write-ins,1
+Campbell,01-19,State Treasurer,,,Over Votes,0
+Campbell,01-19,State Treasurer,,,Under Votes,82
+Campbell,01-19,Superintendent of Public Instruction,,REP,Steve Harshman,398
+Campbell,01-19,Superintendent of Public Instruction,,DEM,Ana Cordova,41
+Campbell,01-19,Superintendent of Public Instruction,,,Write-ins,1
+Campbell,01-19,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-19,Superintendent of Public Instruction,,,Under Votes,26
+Campbell,01-19,State House,32,REP,Ken Clouston,393
+Campbell,01-19,State House,32,,Write-ins,3
+Campbell,01-19,State House,32,,Over Votes,0
+Campbell,01-19,State House,32,,Under Votes,70
+Campbell,01-19,Ballots Cast,,,Ballots Cast,466
+Campbell,01-19,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-19,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,78
+Campbell,01-19,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-19,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,73
+Campbell,01-19,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-19,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,71
+Campbell,01-19,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-19,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,21
+Campbell,01-19,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Campbell,01-19,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,74
+Campbell,01-19,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Campbell,01-19,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,82
+Campbell,01-20,U.S. Senate,,REP,Harriet Hageman,288
+Campbell,01-20,U.S. Senate,,DEM,James Byrd,66
+Campbell,01-20,U.S. Senate,,,Write-ins,1
+Campbell,01-20,U.S. Senate,,,Over Votes,0
+Campbell,01-20,U.S. Senate,,,Under Votes,8
+Campbell,01-20,U.S. House,,REP,Chuck Gray,239
+Campbell,01-20,U.S. House,,DEM,Lisa Kinney,58
+Campbell,01-20,U.S. House,,LIB,Shawn Johnson,28
+Campbell,01-20,U.S. House,,CTRY,Jeffrey Haggit,16
+Campbell,01-20,U.S. House,,,Write-ins,1
+Campbell,01-20,U.S. House,,,Over Votes,0
+Campbell,01-20,U.S. House,,,Under Votes,21
+Campbell,01-20,Governor,,REP,Eric Barlow,293
+Campbell,01-20,Governor,,DEM,Kenneth R. Casner,11
+Campbell,01-20,Governor,,CTRY,Rebecca Bextel,51
+Campbell,01-20,Governor,,,Write-ins,0
+Campbell,01-20,Governor,,,Over Votes,0
+Campbell,01-20,Governor,,,Under Votes,8
+Campbell,01-20,Secretary of State,,REP,Robert Short,287
+Campbell,01-20,Secretary of State,,DEM,Bryan McCarty,34
+Campbell,01-20,Secretary of State,,CTRY,Tamara Trujillo,22
+Campbell,01-20,Secretary of State,,,Write-ins,0
+Campbell,01-20,Secretary of State,,,Over Votes,0
+Campbell,01-20,Secretary of State,,,Under Votes,20
+Campbell,01-20,State Auditor,,REP,Kristi Racines,302
+Campbell,01-20,State Auditor,,,Write-ins,2
+Campbell,01-20,State Auditor,,,Over Votes,1
+Campbell,01-20,State Auditor,,,Under Votes,58
+Campbell,01-20,State Treasurer,,REP,Curt Meier,307
+Campbell,01-20,State Treasurer,,,Write-ins,4
+Campbell,01-20,State Treasurer,,,Over Votes,0
+Campbell,01-20,State Treasurer,,,Under Votes,52
+Campbell,01-20,Superintendent of Public Instruction,,REP,Steve Harshman,305
+Campbell,01-20,Superintendent of Public Instruction,,DEM,Ana Cordova,34
+Campbell,01-20,Superintendent of Public Instruction,,,Write-ins,5
+Campbell,01-20,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-20,Superintendent of Public Instruction,,,Under Votes,19
+Campbell,01-20,State House,32,REP,Ken Clouston,321
+Campbell,01-20,State House,32,,Write-ins,6
+Campbell,01-20,State House,32,,Over Votes,0
+Campbell,01-20,State House,32,,Under Votes,36
+Campbell,01-20,Ballots Cast,,,Ballots Cast,363
+Campbell,01-20,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-20,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,61
+Campbell,01-20,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-20,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,61
+Campbell,01-20,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-20,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,63
+Campbell,01-20,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-20,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,10
+Campbell,01-20,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-20,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,57
+Campbell,01-20,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-20,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,63
+Campbell,01-21,U.S. Senate,,REP,Harriet Hageman,236
+Campbell,01-21,U.S. Senate,,DEM,James Byrd,55
+Campbell,01-21,U.S. Senate,,,Write-ins,2
+Campbell,01-21,U.S. Senate,,,Over Votes,0
+Campbell,01-21,U.S. Senate,,,Under Votes,6
+Campbell,01-21,U.S. House,,REP,Chuck Gray,207
+Campbell,01-21,U.S. House,,DEM,Lisa Kinney,42
+Campbell,01-21,U.S. House,,LIB,Shawn Johnson,20
+Campbell,01-21,U.S. House,,CTRY,Jeffrey Haggit,18
+Campbell,01-21,U.S. House,,,Write-ins,0
+Campbell,01-21,U.S. House,,,Over Votes,3
+Campbell,01-21,U.S. House,,,Under Votes,9
+Campbell,01-21,Governor,,REP,Eric Barlow,208
+Campbell,01-21,Governor,,DEM,Kenneth R. Casner,25
+Campbell,01-21,Governor,,CTRY,Rebecca Bextel,64
+Campbell,01-21,Governor,,,Write-ins,1
+Campbell,01-21,Governor,,,Over Votes,0
+Campbell,01-21,Governor,,,Under Votes,1
+Campbell,01-21,Secretary of State,,REP,Robert Short,223
+Campbell,01-21,Secretary of State,,DEM,Bryan McCarty,34
+Campbell,01-21,Secretary of State,,CTRY,Tamara Trujillo,32
+Campbell,01-21,Secretary of State,,,Write-ins,0
+Campbell,01-21,Secretary of State,,,Over Votes,0
+Campbell,01-21,Secretary of State,,,Under Votes,10
+Campbell,01-21,State Auditor,,REP,Kristi Racines,262
+Campbell,01-21,State Auditor,,,Write-ins,0
+Campbell,01-21,State Auditor,,,Over Votes,0
+Campbell,01-21,State Auditor,,,Under Votes,37
+Campbell,01-21,State Treasurer,,REP,Curt Meier,263
+Campbell,01-21,State Treasurer,,,Write-ins,0
+Campbell,01-21,State Treasurer,,,Over Votes,0
+Campbell,01-21,State Treasurer,,,Under Votes,36
+Campbell,01-21,Superintendent of Public Instruction,,REP,Steve Harshman,253
+Campbell,01-21,Superintendent of Public Instruction,,DEM,Ana Cordova,39
+Campbell,01-21,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,01-21,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-21,Superintendent of Public Instruction,,,Under Votes,7
+Campbell,01-21,State Senate,23,REP,Abby Angelos,251
+Campbell,01-21,State Senate,23,,Write-ins,6
+Campbell,01-21,State Senate,23,,Over Votes,0
+Campbell,01-21,State Senate,23,,Under Votes,42
+Campbell,01-21,State House,31,REP,Douglas Moore,229
+Campbell,01-21,State House,31,IND,Dave Hardesty,56
+Campbell,01-21,State House,31,,Write-ins,2
+Campbell,01-21,State House,31,,Over Votes,0
+Campbell,01-21,State House,31,,Under Votes,12
+Campbell,01-21,Ballots Cast,,,Ballots Cast,299
+Campbell,01-21,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Campbell,01-21,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,35
+Campbell,01-21,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-21,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,35
+Campbell,01-21,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-21,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,28
+Campbell,01-21,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-21,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,12
+Campbell,01-21,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-21,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,33
+Campbell,01-21,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-21,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,32
+Campbell,01-22,U.S. Senate,,REP,Harriet Hageman,105
+Campbell,01-22,U.S. Senate,,DEM,James Byrd,18
+Campbell,01-22,U.S. Senate,,,Write-ins,0
+Campbell,01-22,U.S. Senate,,,Over Votes,0
+Campbell,01-22,U.S. Senate,,,Under Votes,1
+Campbell,01-22,U.S. House,,REP,Chuck Gray,91
+Campbell,01-22,U.S. House,,DEM,Lisa Kinney,19
+Campbell,01-22,U.S. House,,LIB,Shawn Johnson,5
+Campbell,01-22,U.S. House,,CTRY,Jeffrey Haggit,5
+Campbell,01-22,U.S. House,,,Write-ins,0
+Campbell,01-22,U.S. House,,,Over Votes,0
+Campbell,01-22,U.S. House,,,Under Votes,4
+Campbell,01-22,Governor,,REP,Eric Barlow,92
+Campbell,01-22,Governor,,DEM,Kenneth R. Casner,4
+Campbell,01-22,Governor,,CTRY,Rebecca Bextel,22
+Campbell,01-22,Governor,,,Write-ins,2
+Campbell,01-22,Governor,,,Over Votes,0
+Campbell,01-22,Governor,,,Under Votes,4
+Campbell,01-22,Secretary of State,,REP,Robert Short,95
+Campbell,01-22,Secretary of State,,DEM,Bryan McCarty,12
+Campbell,01-22,Secretary of State,,CTRY,Tamara Trujillo,13
+Campbell,01-22,Secretary of State,,,Write-ins,0
+Campbell,01-22,Secretary of State,,,Over Votes,0
+Campbell,01-22,Secretary of State,,,Under Votes,4
+Campbell,01-22,State Auditor,,REP,Kristi Racines,110
+Campbell,01-22,State Auditor,,,Write-ins,1
+Campbell,01-22,State Auditor,,,Over Votes,0
+Campbell,01-22,State Auditor,,,Under Votes,13
+Campbell,01-22,State Treasurer,,REP,Curt Meier,108
+Campbell,01-22,State Treasurer,,,Write-ins,3
+Campbell,01-22,State Treasurer,,,Over Votes,0
+Campbell,01-22,State Treasurer,,,Under Votes,13
+Campbell,01-22,Superintendent of Public Instruction,,REP,Steve Harshman,101
+Campbell,01-22,Superintendent of Public Instruction,,DEM,Ana Cordova,12
+Campbell,01-22,Superintendent of Public Instruction,,,Write-ins,4
+Campbell,01-22,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-22,Superintendent of Public Instruction,,,Under Votes,7
+Campbell,01-22,State Senate,23,REP,Abby Angelos,109
+Campbell,01-22,State Senate,23,,Write-ins,3
+Campbell,01-22,State Senate,23,,Over Votes,0
+Campbell,01-22,State Senate,23,,Under Votes,12
+Campbell,01-22,State House,31,REP,Douglas Moore,94
+Campbell,01-22,State House,31,IND,Dave Hardesty,20
+Campbell,01-22,State House,31,,Write-ins,5
+Campbell,01-22,State House,31,,Over Votes,0
+Campbell,01-22,State House,31,,Under Votes,5
+Campbell,01-22,Ballots Cast,,,Ballots Cast,124
+Campbell,01-22,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-22,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,17
+Campbell,01-22,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-22,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,18
+Campbell,01-22,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-22,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,18
+Campbell,01-22,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-22,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,2
+Campbell,01-22,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-22,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,18
+Campbell,01-22,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Campbell,01-22,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,19
+Campbell,01-23,U.S. Senate,,REP,Harriet Hageman,343
+Campbell,01-23,U.S. Senate,,DEM,James Byrd,116
+Campbell,01-23,U.S. Senate,,,Write-ins,0
+Campbell,01-23,U.S. Senate,,,Over Votes,0
+Campbell,01-23,U.S. Senate,,,Under Votes,14
+Campbell,01-23,U.S. House,,REP,Chuck Gray,273
+Campbell,01-23,U.S. House,,DEM,Lisa Kinney,113
+Campbell,01-23,U.S. House,,LIB,Shawn Johnson,36
+Campbell,01-23,U.S. House,,CTRY,Jeffrey Haggit,19
+Campbell,01-23,U.S. House,,,Write-ins,0
+Campbell,01-23,U.S. House,,,Over Votes,2
+Campbell,01-23,U.S. House,,,Under Votes,30
+Campbell,01-23,Governor,,REP,Eric Barlow,348
+Campbell,01-23,Governor,,DEM,Kenneth R. Casner,42
+Campbell,01-23,Governor,,CTRY,Rebecca Bextel,71
+Campbell,01-23,Governor,,,Write-ins,3
+Campbell,01-23,Governor,,,Over Votes,0
+Campbell,01-23,Governor,,,Under Votes,9
+Campbell,01-23,Secretary of State,,REP,Robert Short,341
+Campbell,01-23,Secretary of State,,DEM,Bryan McCarty,72
+Campbell,01-23,Secretary of State,,CTRY,Tamara Trujillo,26
+Campbell,01-23,Secretary of State,,,Write-ins,2
+Campbell,01-23,Secretary of State,,,Over Votes,0
+Campbell,01-23,Secretary of State,,,Under Votes,32
+Campbell,01-23,State Auditor,,REP,Kristi Racines,384
+Campbell,01-23,State Auditor,,,Write-ins,2
+Campbell,01-23,State Auditor,,,Over Votes,0
+Campbell,01-23,State Auditor,,,Under Votes,87
+Campbell,01-23,State Treasurer,,REP,Curt Meier,375
+Campbell,01-23,State Treasurer,,,Write-ins,8
+Campbell,01-23,State Treasurer,,,Over Votes,0
+Campbell,01-23,State Treasurer,,,Under Votes,90
+Campbell,01-23,Superintendent of Public Instruction,,REP,Steve Harshman,371
+Campbell,01-23,Superintendent of Public Instruction,,DEM,Ana Cordova,69
+Campbell,01-23,Superintendent of Public Instruction,,,Write-ins,6
+Campbell,01-23,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-23,Superintendent of Public Instruction,,,Under Votes,27
+Campbell,01-23,State Senate,23,REP,Abby Angelos,359
+Campbell,01-23,State Senate,23,,Write-ins,16
+Campbell,01-23,State Senate,23,,Over Votes,0
+Campbell,01-23,State Senate,23,,Under Votes,98
+Campbell,01-23,State House,31,REP,Douglas Moore,330
+Campbell,01-23,State House,31,IND,Dave Hardesty,94
+Campbell,01-23,State House,31,,Write-ins,7
+Campbell,01-23,State House,31,,Over Votes,1
+Campbell,01-23,State House,31,,Under Votes,41
+Campbell,01-23,Ballots Cast,,,Ballots Cast,473
+Campbell,01-23,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-23,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,107
+Campbell,01-23,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-23,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,106
+Campbell,01-23,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-23,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,94
+Campbell,01-23,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-23,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,23
+Campbell,01-23,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Campbell,01-23,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,112
+Campbell,01-23,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-23,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,109
+Campbell,01-24,U.S. Senate,,REP,Harriet Hageman,215
+Campbell,01-24,U.S. Senate,,DEM,James Byrd,66
+Campbell,01-24,U.S. Senate,,,Write-ins,0
+Campbell,01-24,U.S. Senate,,,Over Votes,0
+Campbell,01-24,U.S. Senate,,,Under Votes,3
+Campbell,01-24,U.S. House,,REP,Chuck Gray,173
+Campbell,01-24,U.S. House,,DEM,Lisa Kinney,58
+Campbell,01-24,U.S. House,,LIB,Shawn Johnson,19
+Campbell,01-24,U.S. House,,CTRY,Jeffrey Haggit,15
+Campbell,01-24,U.S. House,,,Write-ins,0
+Campbell,01-24,U.S. House,,,Over Votes,8
+Campbell,01-24,U.S. House,,,Under Votes,11
+Campbell,01-24,Governor,,REP,Eric Barlow,200
+Campbell,01-24,Governor,,DEM,Kenneth R. Casner,20
+Campbell,01-24,Governor,,CTRY,Rebecca Bextel,58
+Campbell,01-24,Governor,,,Write-ins,1
+Campbell,01-24,Governor,,,Over Votes,0
+Campbell,01-24,Governor,,,Under Votes,5
+Campbell,01-24,Secretary of State,,REP,Robert Short,204
+Campbell,01-24,Secretary of State,,DEM,Bryan McCarty,42
+Campbell,01-24,Secretary of State,,CTRY,Tamara Trujillo,24
+Campbell,01-24,Secretary of State,,,Write-ins,1
+Campbell,01-24,Secretary of State,,,Over Votes,0
+Campbell,01-24,Secretary of State,,,Under Votes,13
+Campbell,01-24,State Auditor,,REP,Kristi Racines,240
+Campbell,01-24,State Auditor,,,Write-ins,2
+Campbell,01-24,State Auditor,,,Over Votes,0
+Campbell,01-24,State Auditor,,,Under Votes,42
+Campbell,01-24,State Treasurer,,REP,Curt Meier,239
+Campbell,01-24,State Treasurer,,,Write-ins,3
+Campbell,01-24,State Treasurer,,,Over Votes,0
+Campbell,01-24,State Treasurer,,,Under Votes,42
+Campbell,01-24,Superintendent of Public Instruction,,REP,Steve Harshman,235
+Campbell,01-24,Superintendent of Public Instruction,,DEM,Ana Cordova,37
+Campbell,01-24,Superintendent of Public Instruction,,,Write-ins,1
+Campbell,01-24,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-24,Superintendent of Public Instruction,,,Under Votes,11
+Campbell,01-24,State Senate,23,REP,Abby Angelos,225
+Campbell,01-24,State Senate,23,,Write-ins,14
+Campbell,01-24,State Senate,23,,Over Votes,0
+Campbell,01-24,State Senate,23,,Under Votes,45
+Campbell,01-24,State House,31,REP,Douglas Moore,219
+Campbell,01-24,State House,31,IND,Dave Hardesty,52
+Campbell,01-24,State House,31,,Write-ins,1
+Campbell,01-24,State House,31,,Over Votes,1
+Campbell,01-24,State House,31,,Under Votes,11
+Campbell,01-24,Ballots Cast,,,Ballots Cast,284
+Campbell,01-24,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-24,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,43
+Campbell,01-24,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-24,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,39
+Campbell,01-24,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-24,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,35
+Campbell,01-24,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-24,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,5
+Campbell,01-24,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-24,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,34
+Campbell,01-24,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-24,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,36
+Campbell,01-25,U.S. Senate,,REP,Harriet Hageman,373
+Campbell,01-25,U.S. Senate,,DEM,James Byrd,88
+Campbell,01-25,U.S. Senate,,,Write-ins,1
+Campbell,01-25,U.S. Senate,,,Over Votes,0
+Campbell,01-25,U.S. Senate,,,Under Votes,16
+Campbell,01-25,U.S. House,,REP,Chuck Gray,299
+Campbell,01-25,U.S. House,,DEM,Lisa Kinney,86
+Campbell,01-25,U.S. House,,LIB,Shawn Johnson,35
+Campbell,01-25,U.S. House,,CTRY,Jeffrey Haggit,13
+Campbell,01-25,U.S. House,,,Write-ins,1
+Campbell,01-25,U.S. House,,,Over Votes,6
+Campbell,01-25,U.S. House,,,Under Votes,38
+Campbell,01-25,Governor,,REP,Eric Barlow,385
+Campbell,01-25,Governor,,DEM,Kenneth R. Casner,10
+Campbell,01-25,Governor,,CTRY,Rebecca Bextel,78
+Campbell,01-25,Governor,,,Write-ins,1
+Campbell,01-25,Governor,,,Over Votes,0
+Campbell,01-25,Governor,,,Under Votes,4
+Campbell,01-25,Secretary of State,,REP,Robert Short,377
+Campbell,01-25,Secretary of State,,DEM,Bryan McCarty,39
+Campbell,01-25,Secretary of State,,CTRY,Tamara Trujillo,32
+Campbell,01-25,Secretary of State,,,Write-ins,0
+Campbell,01-25,Secretary of State,,,Over Votes,0
+Campbell,01-25,Secretary of State,,,Under Votes,30
+Campbell,01-25,State Auditor,,REP,Kristi Racines,392
+Campbell,01-25,State Auditor,,,Write-ins,1
+Campbell,01-25,State Auditor,,,Over Votes,0
+Campbell,01-25,State Auditor,,,Under Votes,85
+Campbell,01-25,State Treasurer,,REP,Curt Meier,386
+Campbell,01-25,State Treasurer,,,Write-ins,3
+Campbell,01-25,State Treasurer,,,Over Votes,0
+Campbell,01-25,State Treasurer,,,Under Votes,89
+Campbell,01-25,Superintendent of Public Instruction,,REP,Steve Harshman,410
+Campbell,01-25,Superintendent of Public Instruction,,DEM,Ana Cordova,37
+Campbell,01-25,Superintendent of Public Instruction,,,Write-ins,2
+Campbell,01-25,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-25,Superintendent of Public Instruction,,,Under Votes,29
+Campbell,01-25,State House,32,REP,Ken Clouston,412
+Campbell,01-25,State House,32,,Write-ins,3
+Campbell,01-25,State House,32,,Over Votes,0
+Campbell,01-25,State House,32,,Under Votes,63
+Campbell,01-25,Ballots Cast,,,Ballots Cast,478
+Campbell,01-25,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-25,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,115
+Campbell,01-25,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-25,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,102
+Campbell,01-25,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-25,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,102
+Campbell,01-25,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-25,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Campbell,01-25,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Campbell,01-25,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,107
+Campbell,01-25,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,1
+Campbell,01-25,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,115
+Campbell,01-26,U.S. Senate,,REP,Harriet Hageman,141
+Campbell,01-26,U.S. Senate,,DEM,James Byrd,40
+Campbell,01-26,U.S. Senate,,,Write-ins,1
+Campbell,01-26,U.S. Senate,,,Over Votes,0
+Campbell,01-26,U.S. Senate,,,Under Votes,5
+Campbell,01-26,U.S. House,,REP,Chuck Gray,115
+Campbell,01-26,U.S. House,,DEM,Lisa Kinney,40
+Campbell,01-26,U.S. House,,LIB,Shawn Johnson,8
+Campbell,01-26,U.S. House,,CTRY,Jeffrey Haggit,9
+Campbell,01-26,U.S. House,,,Write-ins,2
+Campbell,01-26,U.S. House,,,Over Votes,1
+Campbell,01-26,U.S. House,,,Under Votes,12
+Campbell,01-26,Governor,,REP,Eric Barlow,149
+Campbell,01-26,Governor,,DEM,Kenneth R. Casner,15
+Campbell,01-26,Governor,,CTRY,Rebecca Bextel,21
+Campbell,01-26,Governor,,,Write-ins,1
+Campbell,01-26,Governor,,,Over Votes,0
+Campbell,01-26,Governor,,,Under Votes,1
+Campbell,01-26,Secretary of State,,REP,Robert Short,141
+Campbell,01-26,Secretary of State,,DEM,Bryan McCarty,27
+Campbell,01-26,Secretary of State,,CTRY,Tamara Trujillo,8
+Campbell,01-26,Secretary of State,,,Write-ins,0
+Campbell,01-26,Secretary of State,,,Over Votes,0
+Campbell,01-26,Secretary of State,,,Under Votes,11
+Campbell,01-26,State Auditor,,REP,Kristi Racines,162
+Campbell,01-26,State Auditor,,,Write-ins,3
+Campbell,01-26,State Auditor,,,Over Votes,0
+Campbell,01-26,State Auditor,,,Under Votes,22
+Campbell,01-26,State Treasurer,,REP,Curt Meier,164
+Campbell,01-26,State Treasurer,,,Write-ins,2
+Campbell,01-26,State Treasurer,,,Over Votes,0
+Campbell,01-26,State Treasurer,,,Under Votes,21
+Campbell,01-26,Superintendent of Public Instruction,,REP,Steve Harshman,150
+Campbell,01-26,Superintendent of Public Instruction,,DEM,Ana Cordova,26
+Campbell,01-26,Superintendent of Public Instruction,,,Write-ins,2
+Campbell,01-26,Superintendent of Public Instruction,,,Over Votes,1
+Campbell,01-26,Superintendent of Public Instruction,,,Under Votes,8
+Campbell,01-26,State Senate,23,REP,Abby Angelos,147
+Campbell,01-26,State Senate,23,,Write-ins,9
+Campbell,01-26,State Senate,23,,Over Votes,0
+Campbell,01-26,State Senate,23,,Under Votes,31
+Campbell,01-26,State House,3,REP,Earl Collier,147
+Campbell,01-26,State House,3,,Write-ins,4
+Campbell,01-26,State House,3,,Over Votes,0
+Campbell,01-26,State House,3,,Under Votes,36
+Campbell,01-26,Ballots Cast,,,Ballots Cast,187
+Campbell,01-26,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-26,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,42
+Campbell,01-26,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-26,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,40
+Campbell,01-26,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-26,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,36
+Campbell,01-26,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,01-26,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,9
+Campbell,01-26,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-26,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,39
+Campbell,01-26,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-26,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,37
+Campbell,01-27,U.S. Senate,,REP,Harriet Hageman,416
+Campbell,01-27,U.S. Senate,,DEM,James Byrd,79
+Campbell,01-27,U.S. Senate,,,Write-ins,0
+Campbell,01-27,U.S. Senate,,,Over Votes,0
+Campbell,01-27,U.S. Senate,,,Under Votes,8
+Campbell,01-27,U.S. House,,REP,Chuck Gray,361
+Campbell,01-27,U.S. House,,DEM,Lisa Kinney,74
+Campbell,01-27,U.S. House,,LIB,Shawn Johnson,25
+Campbell,01-27,U.S. House,,CTRY,Jeffrey Haggit,15
+Campbell,01-27,U.S. House,,,Write-ins,2
+Campbell,01-27,U.S. House,,,Over Votes,7
+Campbell,01-27,U.S. House,,,Under Votes,19
+Campbell,01-27,Governor,,REP,Eric Barlow,365
+Campbell,01-27,Governor,,DEM,Kenneth R. Casner,17
+Campbell,01-27,Governor,,CTRY,Rebecca Bextel,108
+Campbell,01-27,Governor,,,Write-ins,3
+Campbell,01-27,Governor,,,Over Votes,0
+Campbell,01-27,Governor,,,Under Votes,10
+Campbell,01-27,Secretary of State,,REP,Robert Short,402
+Campbell,01-27,Secretary of State,,DEM,Bryan McCarty,39
+Campbell,01-27,Secretary of State,,CTRY,Tamara Trujillo,39
+Campbell,01-27,Secretary of State,,,Write-ins,1
+Campbell,01-27,Secretary of State,,,Over Votes,0
+Campbell,01-27,Secretary of State,,,Under Votes,22
+Campbell,01-27,State Auditor,,REP,Kristi Racines,438
+Campbell,01-27,State Auditor,,,Write-ins,4
+Campbell,01-27,State Auditor,,,Over Votes,0
+Campbell,01-27,State Auditor,,,Under Votes,61
+Campbell,01-27,State Treasurer,,REP,Curt Meier,434
+Campbell,01-27,State Treasurer,,,Write-ins,4
+Campbell,01-27,State Treasurer,,,Over Votes,0
+Campbell,01-27,State Treasurer,,,Under Votes,65
+Campbell,01-27,Superintendent of Public Instruction,,REP,Steve Harshman,419
+Campbell,01-27,Superintendent of Public Instruction,,DEM,Ana Cordova,54
+Campbell,01-27,Superintendent of Public Instruction,,,Write-ins,5
+Campbell,01-27,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,01-27,Superintendent of Public Instruction,,,Under Votes,25
+Campbell,01-27,State Senate,23,REP,Abby Angelos,421
+Campbell,01-27,State Senate,23,,Write-ins,13
+Campbell,01-27,State Senate,23,,Over Votes,0
+Campbell,01-27,State Senate,23,,Under Votes,69
+Campbell,01-27,State House,3,REP,Earl Collier,409
+Campbell,01-27,State House,3,,Write-ins,14
+Campbell,01-27,State House,3,,Over Votes,0
+Campbell,01-27,State House,3,,Under Votes,80
+Campbell,01-27,Ballots Cast,,,Ballots Cast,503
+Campbell,01-27,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,01-27,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,93
+Campbell,01-27,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,01-27,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,94
+Campbell,01-27,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,01-27,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,73
+Campbell,01-27,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,01-27,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,17
+Campbell,01-27,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,01-27,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,79
+Campbell,01-27,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,01-27,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,75
+Campbell,02-01,U.S. Senate,,REP,Harriet Hageman,193
+Campbell,02-01,U.S. Senate,,DEM,James Byrd,23
+Campbell,02-01,U.S. Senate,,,Write-ins,0
+Campbell,02-01,U.S. Senate,,,Over Votes,0
+Campbell,02-01,U.S. Senate,,,Under Votes,4
+Campbell,02-01,U.S. House,,REP,Chuck Gray,168
+Campbell,02-01,U.S. House,,DEM,Lisa Kinney,19
+Campbell,02-01,U.S. House,,LIB,Shawn Johnson,15
+Campbell,02-01,U.S. House,,CTRY,Jeffrey Haggit,9
+Campbell,02-01,U.S. House,,,Write-ins,1
+Campbell,02-01,U.S. House,,,Over Votes,1
+Campbell,02-01,U.S. House,,,Under Votes,7
+Campbell,02-01,Governor,,REP,Eric Barlow,139
+Campbell,02-01,Governor,,DEM,Kenneth R. Casner,5
+Campbell,02-01,Governor,,CTRY,Rebecca Bextel,68
+Campbell,02-01,Governor,,,Write-ins,1
+Campbell,02-01,Governor,,,Over Votes,0
+Campbell,02-01,Governor,,,Under Votes,7
+Campbell,02-01,Secretary of State,,REP,Robert Short,178
+Campbell,02-01,Secretary of State,,DEM,Bryan McCarty,8
+Campbell,02-01,Secretary of State,,CTRY,Tamara Trujillo,19
+Campbell,02-01,Secretary of State,,,Write-ins,1
+Campbell,02-01,Secretary of State,,,Over Votes,0
+Campbell,02-01,Secretary of State,,,Under Votes,14
+Campbell,02-01,State Auditor,,REP,Kristi Racines,188
+Campbell,02-01,State Auditor,,,Write-ins,0
+Campbell,02-01,State Auditor,,,Over Votes,0
+Campbell,02-01,State Auditor,,,Under Votes,32
+Campbell,02-01,State Treasurer,,REP,Curt Meier,185
+Campbell,02-01,State Treasurer,,,Write-ins,1
+Campbell,02-01,State Treasurer,,,Over Votes,1
+Campbell,02-01,State Treasurer,,,Under Votes,33
+Campbell,02-01,Superintendent of Public Instruction,,REP,Steve Harshman,188
+Campbell,02-01,Superintendent of Public Instruction,,DEM,Ana Cordova,18
+Campbell,02-01,Superintendent of Public Instruction,,,Write-ins,1
+Campbell,02-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,02-01,Superintendent of Public Instruction,,,Under Votes,13
+Campbell,02-01,State Senate,1,REP,Ogden Driskill,174
+Campbell,02-01,State Senate,1,,Write-ins,10
+Campbell,02-01,State Senate,1,,Over Votes,0
+Campbell,02-01,State Senate,1,,Under Votes,36
+Campbell,02-01,State House,52,REP,Ronda Boller,189
+Campbell,02-01,State House,52,,Write-ins,3
+Campbell,02-01,State House,52,,Over Votes,0
+Campbell,02-01,State House,52,,Under Votes,28
+Campbell,02-01,Ballots Cast,,,Ballots Cast,220
+Campbell,02-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,02-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,45
+Campbell,02-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,02-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,45
+Campbell,02-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,02-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,35
+Campbell,02-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,02-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,12
+Campbell,02-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,02-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,39
+Campbell,02-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,02-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,39
+Campbell,03-01,U.S. Senate,,REP,Harriet Hageman,458
+Campbell,03-01,U.S. Senate,,DEM,James Byrd,55
+Campbell,03-01,U.S. Senate,,,Write-ins,1
+Campbell,03-01,U.S. Senate,,,Over Votes,1
+Campbell,03-01,U.S. Senate,,,Under Votes,7
+Campbell,03-01,U.S. House,,REP,Chuck Gray,380
+Campbell,03-01,U.S. House,,DEM,Lisa Kinney,56
+Campbell,03-01,U.S. House,,LIB,Shawn Johnson,27
+Campbell,03-01,U.S. House,,CTRY,Jeffrey Haggit,21
+Campbell,03-01,U.S. House,,,Write-ins,4
+Campbell,03-01,U.S. House,,,Over Votes,4
+Campbell,03-01,U.S. House,,,Under Votes,30
+Campbell,03-01,Governor,,REP,Eric Barlow,338
+Campbell,03-01,Governor,,DEM,Kenneth R. Casner,11
+Campbell,03-01,Governor,,CTRY,Rebecca Bextel,158
+Campbell,03-01,Governor,,,Write-ins,5
+Campbell,03-01,Governor,,,Over Votes,0
+Campbell,03-01,Governor,,,Under Votes,10
+Campbell,03-01,Secretary of State,,REP,Robert Short,412
+Campbell,03-01,Secretary of State,,DEM,Bryan McCarty,34
+Campbell,03-01,Secretary of State,,CTRY,Tamara Trujillo,42
+Campbell,03-01,Secretary of State,,,Write-ins,3
+Campbell,03-01,Secretary of State,,,Over Votes,1
+Campbell,03-01,Secretary of State,,,Under Votes,30
+Campbell,03-01,State Auditor,,REP,Kristi Racines,459
+Campbell,03-01,State Auditor,,,Write-ins,2
+Campbell,03-01,State Auditor,,,Over Votes,0
+Campbell,03-01,State Auditor,,,Under Votes,61
+Campbell,03-01,State Treasurer,,REP,Curt Meier,451
+Campbell,03-01,State Treasurer,,,Write-ins,3
+Campbell,03-01,State Treasurer,,,Over Votes,0
+Campbell,03-01,State Treasurer,,,Under Votes,68
+Campbell,03-01,Superintendent of Public Instruction,,REP,Steve Harshman,456
+Campbell,03-01,Superintendent of Public Instruction,,DEM,Ana Cordova,29
+Campbell,03-01,Superintendent of Public Instruction,,,Write-ins,4
+Campbell,03-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,03-01,Superintendent of Public Instruction,,,Under Votes,33
+Campbell,03-01,State Senate,23,REP,Abby Angelos,448
+Campbell,03-01,State Senate,23,,Write-ins,9
+Campbell,03-01,State Senate,23,,Over Votes,0
+Campbell,03-01,State Senate,23,,Under Votes,65
+Campbell,03-01,State House,3,REP,Earl Collier,438
+Campbell,03-01,State House,3,,Write-ins,4
+Campbell,03-01,State House,3,,Over Votes,1
+Campbell,03-01,State House,3,,Under Votes,79
+Campbell,03-01,Ballots Cast,,,Ballots Cast,522
+Campbell,03-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,03-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,108
+Campbell,03-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,03-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,107
+Campbell,03-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,03-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,101
+Campbell,03-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,03-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,25
+Campbell,03-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,03-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,104
+Campbell,03-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,03-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,109
+Campbell,04-01,U.S. Senate,,REP,Harriet Hageman,522
+Campbell,04-01,U.S. Senate,,DEM,James Byrd,49
+Campbell,04-01,U.S. Senate,,,Write-ins,3
+Campbell,04-01,U.S. Senate,,,Over Votes,0
+Campbell,04-01,U.S. Senate,,,Under Votes,7
+Campbell,04-01,U.S. House,,REP,Chuck Gray,440
+Campbell,04-01,U.S. House,,DEM,Lisa Kinney,49
+Campbell,04-01,U.S. House,,LIB,Shawn Johnson,31
+Campbell,04-01,U.S. House,,CTRY,Jeffrey Haggit,30
+Campbell,04-01,U.S. House,,,Write-ins,3
+Campbell,04-01,U.S. House,,,Over Votes,2
+Campbell,04-01,U.S. House,,,Under Votes,26
+Campbell,04-01,Governor,,REP,Eric Barlow,402
+Campbell,04-01,Governor,,DEM,Kenneth R. Casner,13
+Campbell,04-01,Governor,,CTRY,Rebecca Bextel,155
+Campbell,04-01,Governor,,,Write-ins,1
+Campbell,04-01,Governor,,,Over Votes,0
+Campbell,04-01,Governor,,,Under Votes,10
+Campbell,04-01,Secretary of State,,REP,Robert Short,458
+Campbell,04-01,Secretary of State,,DEM,Bryan McCarty,29
+Campbell,04-01,Secretary of State,,CTRY,Tamara Trujillo,63
+Campbell,04-01,Secretary of State,,,Write-ins,0
+Campbell,04-01,Secretary of State,,,Over Votes,1
+Campbell,04-01,Secretary of State,,,Under Votes,30
+Campbell,04-01,State Auditor,,REP,Kristi Racines,523
+Campbell,04-01,State Auditor,,,Write-ins,0
+Campbell,04-01,State Auditor,,,Over Votes,0
+Campbell,04-01,State Auditor,,,Under Votes,58
+Campbell,04-01,State Treasurer,,REP,Curt Meier,514
+Campbell,04-01,State Treasurer,,,Write-ins,8
+Campbell,04-01,State Treasurer,,,Over Votes,0
+Campbell,04-01,State Treasurer,,,Under Votes,59
+Campbell,04-01,Superintendent of Public Instruction,,REP,Steve Harshman,505
+Campbell,04-01,Superintendent of Public Instruction,,DEM,Ana Cordova,41
+Campbell,04-01,Superintendent of Public Instruction,,,Write-ins,3
+Campbell,04-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,04-01,Superintendent of Public Instruction,,,Under Votes,32
+Campbell,04-01,State Senate,1,REP,Ogden Driskill,460
+Campbell,04-01,State Senate,1,,Write-ins,41
+Campbell,04-01,State Senate,1,,Over Votes,1
+Campbell,04-01,State Senate,1,,Under Votes,79
+Campbell,04-01,State House,52,REP,Ronda Boller,525
+Campbell,04-01,State House,52,,Write-ins,9
+Campbell,04-01,State House,52,,Over Votes,0
+Campbell,04-01,State House,52,,Under Votes,47
+Campbell,04-01,Ballots Cast,,,Ballots Cast,581
+Campbell,04-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Campbell,04-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,106
+Campbell,04-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,04-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,103
+Campbell,04-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,04-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,94
+Campbell,04-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,04-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,30
+Campbell,04-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,04-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,95
+Campbell,04-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,04-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,99
+Campbell,06-01,U.S. Senate,,REP,Harriet Hageman,249
+Campbell,06-01,U.S. Senate,,DEM,James Byrd,29
+Campbell,06-01,U.S. Senate,,,Write-ins,0
+Campbell,06-01,U.S. Senate,,,Over Votes,0
+Campbell,06-01,U.S. Senate,,,Under Votes,8
+Campbell,06-01,U.S. House,,REP,Chuck Gray,207
+Campbell,06-01,U.S. House,,DEM,Lisa Kinney,32
+Campbell,06-01,U.S. House,,LIB,Shawn Johnson,21
+Campbell,06-01,U.S. House,,CTRY,Jeffrey Haggit,13
+Campbell,06-01,U.S. House,,,Write-ins,0
+Campbell,06-01,U.S. House,,,Over Votes,0
+Campbell,06-01,U.S. House,,,Under Votes,13
+Campbell,06-01,Governor,,REP,Eric Barlow,201
+Campbell,06-01,Governor,,DEM,Kenneth R. Casner,10
+Campbell,06-01,Governor,,CTRY,Rebecca Bextel,66
+Campbell,06-01,Governor,,,Write-ins,0
+Campbell,06-01,Governor,,,Over Votes,0
+Campbell,06-01,Governor,,,Under Votes,9
+Campbell,06-01,Secretary of State,,REP,Robert Short,224
+Campbell,06-01,Secretary of State,,DEM,Bryan McCarty,19
+Campbell,06-01,Secretary of State,,CTRY,Tamara Trujillo,22
+Campbell,06-01,Secretary of State,,,Write-ins,0
+Campbell,06-01,Secretary of State,,,Over Votes,0
+Campbell,06-01,Secretary of State,,,Under Votes,21
+Campbell,06-01,State Auditor,,REP,Kristi Racines,250
+Campbell,06-01,State Auditor,,,Write-ins,1
+Campbell,06-01,State Auditor,,,Over Votes,0
+Campbell,06-01,State Auditor,,,Under Votes,35
+Campbell,06-01,State Treasurer,,REP,Curt Meier,249
+Campbell,06-01,State Treasurer,,,Write-ins,1
+Campbell,06-01,State Treasurer,,,Over Votes,0
+Campbell,06-01,State Treasurer,,,Under Votes,36
+Campbell,06-01,Superintendent of Public Instruction,,REP,Steve Harshman,246
+Campbell,06-01,Superintendent of Public Instruction,,DEM,Ana Cordova,25
+Campbell,06-01,Superintendent of Public Instruction,,,Write-ins,1
+Campbell,06-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,06-01,Superintendent of Public Instruction,,,Under Votes,14
+Campbell,06-01,State Senate,1,REP,Ogden Driskill,231
+Campbell,06-01,State Senate,1,,Write-ins,11
+Campbell,06-01,State Senate,1,,Over Votes,0
+Campbell,06-01,State Senate,1,,Under Votes,44
+Campbell,06-01,State House,52,REP,Ronda Boller,244
+Campbell,06-01,State House,52,,Write-ins,2
+Campbell,06-01,State House,52,,Over Votes,0
+Campbell,06-01,State House,52,,Under Votes,40
+Campbell,06-01,Ballots Cast,,,Ballots Cast,286
+Campbell,06-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,06-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,60
+Campbell,06-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,06-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,59
+Campbell,06-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,06-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,52
+Campbell,06-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,06-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,15
+Campbell,06-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,06-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,48
+Campbell,06-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,06-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,53
+Campbell,07-01,U.S. Senate,,REP,Harriet Hageman,121
+Campbell,07-01,U.S. Senate,,DEM,James Byrd,18
+Campbell,07-01,U.S. Senate,,,Write-ins,2
+Campbell,07-01,U.S. Senate,,,Over Votes,0
+Campbell,07-01,U.S. Senate,,,Under Votes,3
+Campbell,07-01,U.S. House,,REP,Chuck Gray,105
+Campbell,07-01,U.S. House,,DEM,Lisa Kinney,18
+Campbell,07-01,U.S. House,,LIB,Shawn Johnson,5
+Campbell,07-01,U.S. House,,CTRY,Jeffrey Haggit,12
+Campbell,07-01,U.S. House,,,Write-ins,0
+Campbell,07-01,U.S. House,,,Over Votes,0
+Campbell,07-01,U.S. House,,,Under Votes,4
+Campbell,07-01,Governor,,REP,Eric Barlow,79
+Campbell,07-01,Governor,,DEM,Kenneth R. Casner,5
+Campbell,07-01,Governor,,CTRY,Rebecca Bextel,49
+Campbell,07-01,Governor,,,Write-ins,1
+Campbell,07-01,Governor,,,Over Votes,0
+Campbell,07-01,Governor,,,Under Votes,10
+Campbell,07-01,Secretary of State,,REP,Robert Short,104
+Campbell,07-01,Secretary of State,,DEM,Bryan McCarty,11
+Campbell,07-01,Secretary of State,,CTRY,Tamara Trujillo,11
+Campbell,07-01,Secretary of State,,,Write-ins,0
+Campbell,07-01,Secretary of State,,,Over Votes,0
+Campbell,07-01,Secretary of State,,,Under Votes,18
+Campbell,07-01,State Auditor,,REP,Kristi Racines,120
+Campbell,07-01,State Auditor,,,Write-ins,0
+Campbell,07-01,State Auditor,,,Over Votes,0
+Campbell,07-01,State Auditor,,,Under Votes,24
+Campbell,07-01,State Treasurer,,REP,Curt Meier,120
+Campbell,07-01,State Treasurer,,,Write-ins,0
+Campbell,07-01,State Treasurer,,,Over Votes,0
+Campbell,07-01,State Treasurer,,,Under Votes,24
+Campbell,07-01,Superintendent of Public Instruction,,REP,Steve Harshman,119
+Campbell,07-01,Superintendent of Public Instruction,,DEM,Ana Cordova,13
+Campbell,07-01,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,07-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,07-01,Superintendent of Public Instruction,,,Under Votes,12
+Campbell,07-01,State Senate,1,REP,Ogden Driskill,110
+Campbell,07-01,State Senate,1,,Write-ins,5
+Campbell,07-01,State Senate,1,,Over Votes,1
+Campbell,07-01,State Senate,1,,Under Votes,28
+Campbell,07-01,State House,52,REP,Ronda Boller,118
+Campbell,07-01,State House,52,,Write-ins,3
+Campbell,07-01,State House,52,,Over Votes,0
+Campbell,07-01,State House,52,,Under Votes,23
+Campbell,07-01,Ballots Cast,,,Ballots Cast,144
+Campbell,07-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,07-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,36
+Campbell,07-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,07-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,38
+Campbell,07-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,07-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,31
+Campbell,07-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,07-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,5
+Campbell,07-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,07-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,32
+Campbell,07-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,07-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,34
+Campbell,08-01,U.S. Senate,,REP,Harriet Hageman,81
+Campbell,08-01,U.S. Senate,,DEM,James Byrd,9
+Campbell,08-01,U.S. Senate,,,Write-ins,0
+Campbell,08-01,U.S. Senate,,,Over Votes,0
+Campbell,08-01,U.S. Senate,,,Under Votes,2
+Campbell,08-01,U.S. House,,REP,Chuck Gray,56
+Campbell,08-01,U.S. House,,DEM,Lisa Kinney,11
+Campbell,08-01,U.S. House,,LIB,Shawn Johnson,7
+Campbell,08-01,U.S. House,,CTRY,Jeffrey Haggit,7
+Campbell,08-01,U.S. House,,,Write-ins,1
+Campbell,08-01,U.S. House,,,Over Votes,2
+Campbell,08-01,U.S. House,,,Under Votes,8
+Campbell,08-01,Governor,,REP,Eric Barlow,70
+Campbell,08-01,Governor,,DEM,Kenneth R. Casner,1
+Campbell,08-01,Governor,,CTRY,Rebecca Bextel,15
+Campbell,08-01,Governor,,,Write-ins,1
+Campbell,08-01,Governor,,,Over Votes,0
+Campbell,08-01,Governor,,,Under Votes,5
+Campbell,08-01,Secretary of State,,REP,Robert Short,74
+Campbell,08-01,Secretary of State,,DEM,Bryan McCarty,5
+Campbell,08-01,Secretary of State,,CTRY,Tamara Trujillo,5
+Campbell,08-01,Secretary of State,,,Write-ins,0
+Campbell,08-01,Secretary of State,,,Over Votes,0
+Campbell,08-01,Secretary of State,,,Under Votes,8
+Campbell,08-01,State Auditor,,REP,Kristi Racines,79
+Campbell,08-01,State Auditor,,,Write-ins,0
+Campbell,08-01,State Auditor,,,Over Votes,0
+Campbell,08-01,State Auditor,,,Under Votes,13
+Campbell,08-01,State Treasurer,,REP,Curt Meier,80
+Campbell,08-01,State Treasurer,,,Write-ins,0
+Campbell,08-01,State Treasurer,,,Over Votes,0
+Campbell,08-01,State Treasurer,,,Under Votes,12
+Campbell,08-01,Superintendent of Public Instruction,,REP,Steve Harshman,81
+Campbell,08-01,Superintendent of Public Instruction,,DEM,Ana Cordova,5
+Campbell,08-01,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,08-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,08-01,Superintendent of Public Instruction,,,Under Votes,6
+Campbell,08-01,State Senate,1,REP,Ogden Driskill,69
+Campbell,08-01,State Senate,1,,Write-ins,5
+Campbell,08-01,State Senate,1,,Over Votes,0
+Campbell,08-01,State Senate,1,,Under Votes,18
+Campbell,08-01,State House,52,REP,Ronda Boller,80
+Campbell,08-01,State House,52,,Write-ins,0
+Campbell,08-01,State House,52,,Over Votes,1
+Campbell,08-01,State House,52,,Under Votes,11
+Campbell,08-01,Ballots Cast,,,Ballots Cast,92
+Campbell,08-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,08-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,27
+Campbell,08-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,08-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,26
+Campbell,08-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,08-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,27
+Campbell,08-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,08-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,2
+Campbell,08-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,08-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,24
+Campbell,08-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,08-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,26
+Campbell,09-01,U.S. Senate,,REP,Harriet Hageman,23
+Campbell,09-01,U.S. Senate,,DEM,James Byrd,4
+Campbell,09-01,U.S. Senate,,,Write-ins,0
+Campbell,09-01,U.S. Senate,,,Over Votes,0
+Campbell,09-01,U.S. Senate,,,Under Votes,1
+Campbell,09-01,U.S. House,,REP,Chuck Gray,17
+Campbell,09-01,U.S. House,,DEM,Lisa Kinney,5
+Campbell,09-01,U.S. House,,LIB,Shawn Johnson,2
+Campbell,09-01,U.S. House,,CTRY,Jeffrey Haggit,2
+Campbell,09-01,U.S. House,,,Write-ins,0
+Campbell,09-01,U.S. House,,,Over Votes,0
+Campbell,09-01,U.S. House,,,Under Votes,2
+Campbell,09-01,Governor,,REP,Eric Barlow,22
+Campbell,09-01,Governor,,DEM,Kenneth R. Casner,0
+Campbell,09-01,Governor,,CTRY,Rebecca Bextel,5
+Campbell,09-01,Governor,,,Write-ins,0
+Campbell,09-01,Governor,,,Over Votes,0
+Campbell,09-01,Governor,,,Under Votes,1
+Campbell,09-01,Secretary of State,,REP,Robert Short,23
+Campbell,09-01,Secretary of State,,DEM,Bryan McCarty,1
+Campbell,09-01,Secretary of State,,CTRY,Tamara Trujillo,2
+Campbell,09-01,Secretary of State,,,Write-ins,0
+Campbell,09-01,Secretary of State,,,Over Votes,0
+Campbell,09-01,Secretary of State,,,Under Votes,2
+Campbell,09-01,State Auditor,,REP,Kristi Racines,23
+Campbell,09-01,State Auditor,,,Write-ins,0
+Campbell,09-01,State Auditor,,,Over Votes,0
+Campbell,09-01,State Auditor,,,Under Votes,5
+Campbell,09-01,State Treasurer,,REP,Curt Meier,23
+Campbell,09-01,State Treasurer,,,Write-ins,0
+Campbell,09-01,State Treasurer,,,Over Votes,0
+Campbell,09-01,State Treasurer,,,Under Votes,5
+Campbell,09-01,Superintendent of Public Instruction,,REP,Steve Harshman,24
+Campbell,09-01,Superintendent of Public Instruction,,DEM,Ana Cordova,3
+Campbell,09-01,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,09-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,09-01,Superintendent of Public Instruction,,,Under Votes,1
+Campbell,09-01,State House,32,REP,Ken Clouston,23
+Campbell,09-01,State House,32,,Write-ins,2
+Campbell,09-01,State House,32,,Over Votes,0
+Campbell,09-01,State House,32,,Under Votes,3
+Campbell,09-01,Ballots Cast,,,Ballots Cast,28
+Campbell,09-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,09-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,5
+Campbell,09-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,09-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,5
+Campbell,09-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,09-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,5
+Campbell,09-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,09-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,1
+Campbell,09-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,09-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,5
+Campbell,09-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,09-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,6
+Campbell,13-01,U.S. Senate,,REP,Harriet Hageman,156
+Campbell,13-01,U.S. Senate,,DEM,James Byrd,11
+Campbell,13-01,U.S. Senate,,,Write-ins,4
+Campbell,13-01,U.S. Senate,,,Over Votes,0
+Campbell,13-01,U.S. Senate,,,Under Votes,2
+Campbell,13-01,U.S. House,,REP,Chuck Gray,126
+Campbell,13-01,U.S. House,,DEM,Lisa Kinney,17
+Campbell,13-01,U.S. House,,LIB,Shawn Johnson,5
+Campbell,13-01,U.S. House,,CTRY,Jeffrey Haggit,6
+Campbell,13-01,U.S. House,,,Write-ins,3
+Campbell,13-01,U.S. House,,,Over Votes,1
+Campbell,13-01,U.S. House,,,Under Votes,15
+Campbell,13-01,Governor,,REP,Eric Barlow,119
+Campbell,13-01,Governor,,DEM,Kenneth R. Casner,1
+Campbell,13-01,Governor,,CTRY,Rebecca Bextel,47
+Campbell,13-01,Governor,,,Write-ins,1
+Campbell,13-01,Governor,,,Over Votes,0
+Campbell,13-01,Governor,,,Under Votes,5
+Campbell,13-01,Secretary of State,,REP,Robert Short,145
+Campbell,13-01,Secretary of State,,DEM,Bryan McCarty,2
+Campbell,13-01,Secretary of State,,CTRY,Tamara Trujillo,11
+Campbell,13-01,Secretary of State,,,Write-ins,0
+Campbell,13-01,Secretary of State,,,Over Votes,0
+Campbell,13-01,Secretary of State,,,Under Votes,15
+Campbell,13-01,State Auditor,,REP,Kristi Racines,149
+Campbell,13-01,State Auditor,,,Write-ins,1
+Campbell,13-01,State Auditor,,,Over Votes,0
+Campbell,13-01,State Auditor,,,Under Votes,23
+Campbell,13-01,State Treasurer,,REP,Curt Meier,150
+Campbell,13-01,State Treasurer,,,Write-ins,0
+Campbell,13-01,State Treasurer,,,Over Votes,0
+Campbell,13-01,State Treasurer,,,Under Votes,23
+Campbell,13-01,Superintendent of Public Instruction,,REP,Steve Harshman,154
+Campbell,13-01,Superintendent of Public Instruction,,DEM,Ana Cordova,1
+Campbell,13-01,Superintendent of Public Instruction,,,Write-ins,1
+Campbell,13-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,13-01,Superintendent of Public Instruction,,,Under Votes,17
+Campbell,13-01,State Senate,23,REP,Abby Angelos,146
+Campbell,13-01,State Senate,23,,Write-ins,5
+Campbell,13-01,State Senate,23,,Over Votes,0
+Campbell,13-01,State Senate,23,,Under Votes,22
+Campbell,13-01,State House,3,REP,Earl Collier,140
+Campbell,13-01,State House,3,,Write-ins,5
+Campbell,13-01,State House,3,,Over Votes,0
+Campbell,13-01,State House,3,,Under Votes,28
+Campbell,13-01,Ballots Cast,,,Ballots Cast,173
+Campbell,13-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,13-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,42
+Campbell,13-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,13-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,40
+Campbell,13-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,13-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,37
+Campbell,13-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,13-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,9
+Campbell,13-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Campbell,13-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,39
+Campbell,13-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,13-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,40
+Campbell,14-01,U.S. Senate,,REP,Harriet Hageman,327
+Campbell,14-01,U.S. Senate,,DEM,James Byrd,57
+Campbell,14-01,U.S. Senate,,,Write-ins,1
+Campbell,14-01,U.S. Senate,,,Over Votes,0
+Campbell,14-01,U.S. Senate,,,Under Votes,6
+Campbell,14-01,U.S. House,,REP,Chuck Gray,283
+Campbell,14-01,U.S. House,,DEM,Lisa Kinney,47
+Campbell,14-01,U.S. House,,LIB,Shawn Johnson,24
+Campbell,14-01,U.S. House,,CTRY,Jeffrey Haggit,18
+Campbell,14-01,U.S. House,,,Write-ins,2
+Campbell,14-01,U.S. House,,,Over Votes,3
+Campbell,14-01,U.S. House,,,Under Votes,14
+Campbell,14-01,Governor,,REP,Eric Barlow,275
+Campbell,14-01,Governor,,DEM,Kenneth R. Casner,22
+Campbell,14-01,Governor,,CTRY,Rebecca Bextel,90
+Campbell,14-01,Governor,,,Write-ins,1
+Campbell,14-01,Governor,,,Over Votes,0
+Campbell,14-01,Governor,,,Under Votes,3
+Campbell,14-01,Secretary of State,,REP,Robert Short,306
+Campbell,14-01,Secretary of State,,DEM,Bryan McCarty,33
+Campbell,14-01,Secretary of State,,CTRY,Tamara Trujillo,38
+Campbell,14-01,Secretary of State,,,Write-ins,1
+Campbell,14-01,Secretary of State,,,Over Votes,0
+Campbell,14-01,Secretary of State,,,Under Votes,13
+Campbell,14-01,State Auditor,,REP,Kristi Racines,351
+Campbell,14-01,State Auditor,,,Write-ins,5
+Campbell,14-01,State Auditor,,,Over Votes,0
+Campbell,14-01,State Auditor,,,Under Votes,35
+Campbell,14-01,State Treasurer,,REP,Curt Meier,351
+Campbell,14-01,State Treasurer,,,Write-ins,5
+Campbell,14-01,State Treasurer,,,Over Votes,0
+Campbell,14-01,State Treasurer,,,Under Votes,35
+Campbell,14-01,Superintendent of Public Instruction,,REP,Steve Harshman,340
+Campbell,14-01,Superintendent of Public Instruction,,DEM,Ana Cordova,39
+Campbell,14-01,Superintendent of Public Instruction,,,Write-ins,1
+Campbell,14-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,14-01,Superintendent of Public Instruction,,,Under Votes,11
+Campbell,14-01,State Senate,23,REP,Abby Angelos,336
+Campbell,14-01,State Senate,23,,Write-ins,15
+Campbell,14-01,State Senate,23,,Over Votes,0
+Campbell,14-01,State Senate,23,,Under Votes,40
+Campbell,14-01,State House,3,REP,Earl Collier,311
+Campbell,14-01,State House,3,,Write-ins,33
+Campbell,14-01,State House,3,,Over Votes,0
+Campbell,14-01,State House,3,,Under Votes,47
+Campbell,14-01,Ballots Cast,,,Ballots Cast,391
+Campbell,14-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,14-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,52
+Campbell,14-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,14-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,53
+Campbell,14-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,14-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,47
+Campbell,14-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,14-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,16
+Campbell,14-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,14-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,54
+Campbell,14-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,14-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,50
+Campbell,14-02,U.S. Senate,,REP,Harriet Hageman,226
+Campbell,14-02,U.S. Senate,,DEM,James Byrd,18
+Campbell,14-02,U.S. Senate,,,Write-ins,1
+Campbell,14-02,U.S. Senate,,,Over Votes,0
+Campbell,14-02,U.S. Senate,,,Under Votes,1
+Campbell,14-02,U.S. House,,REP,Chuck Gray,198
+Campbell,14-02,U.S. House,,DEM,Lisa Kinney,12
+Campbell,14-02,U.S. House,,LIB,Shawn Johnson,11
+Campbell,14-02,U.S. House,,CTRY,Jeffrey Haggit,9
+Campbell,14-02,U.S. House,,,Write-ins,2
+Campbell,14-02,U.S. House,,,Over Votes,4
+Campbell,14-02,U.S. House,,,Under Votes,10
+Campbell,14-02,Governor,,REP,Eric Barlow,183
+Campbell,14-02,Governor,,DEM,Kenneth R. Casner,5
+Campbell,14-02,Governor,,CTRY,Rebecca Bextel,49
+Campbell,14-02,Governor,,,Write-ins,4
+Campbell,14-02,Governor,,,Over Votes,0
+Campbell,14-02,Governor,,,Under Votes,5
+Campbell,14-02,Secretary of State,,REP,Robert Short,204
+Campbell,14-02,Secretary of State,,DEM,Bryan McCarty,13
+Campbell,14-02,Secretary of State,,CTRY,Tamara Trujillo,21
+Campbell,14-02,Secretary of State,,,Write-ins,0
+Campbell,14-02,Secretary of State,,,Over Votes,0
+Campbell,14-02,Secretary of State,,,Under Votes,8
+Campbell,14-02,State Auditor,,REP,Kristi Racines,222
+Campbell,14-02,State Auditor,,,Write-ins,3
+Campbell,14-02,State Auditor,,,Over Votes,0
+Campbell,14-02,State Auditor,,,Under Votes,21
+Campbell,14-02,State Treasurer,,REP,Curt Meier,216
+Campbell,14-02,State Treasurer,,,Write-ins,3
+Campbell,14-02,State Treasurer,,,Over Votes,0
+Campbell,14-02,State Treasurer,,,Under Votes,27
+Campbell,14-02,Superintendent of Public Instruction,,REP,Steve Harshman,226
+Campbell,14-02,Superintendent of Public Instruction,,DEM,Ana Cordova,11
+Campbell,14-02,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,14-02,Superintendent of Public Instruction,,,Over Votes,1
+Campbell,14-02,Superintendent of Public Instruction,,,Under Votes,8
+Campbell,14-02,State Senate,23,REP,Abby Angelos,222
+Campbell,14-02,State Senate,23,,Write-ins,11
+Campbell,14-02,State Senate,23,,Over Votes,0
+Campbell,14-02,State Senate,23,,Under Votes,13
+Campbell,14-02,State House,3,REP,Earl Collier,203
+Campbell,14-02,State House,3,,Write-ins,17
+Campbell,14-02,State House,3,,Over Votes,0
+Campbell,14-02,State House,3,,Under Votes,26
+Campbell,14-02,Ballots Cast,,,Ballots Cast,246
+Campbell,14-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,14-02,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,57
+Campbell,14-02,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,14-02,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,52
+Campbell,14-02,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,14-02,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,49
+Campbell,14-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,14-02,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,14
+Campbell,14-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,14-02,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,46
+Campbell,14-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,14-02,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,52
+Campbell,18-01,U.S. Senate,,REP,Harriet Hageman,241
+Campbell,18-01,U.S. Senate,,DEM,James Byrd,37
+Campbell,18-01,U.S. Senate,,,Write-ins,0
+Campbell,18-01,U.S. Senate,,,Over Votes,0
+Campbell,18-01,U.S. Senate,,,Under Votes,3
+Campbell,18-01,U.S. House,,REP,Chuck Gray,213
+Campbell,18-01,U.S. House,,DEM,Lisa Kinney,33
+Campbell,18-01,U.S. House,,LIB,Shawn Johnson,9
+Campbell,18-01,U.S. House,,CTRY,Jeffrey Haggit,16
+Campbell,18-01,U.S. House,,,Write-ins,1
+Campbell,18-01,U.S. House,,,Over Votes,0
+Campbell,18-01,U.S. House,,,Under Votes,9
+Campbell,18-01,Governor,,REP,Eric Barlow,183
+Campbell,18-01,Governor,,DEM,Kenneth R. Casner,13
+Campbell,18-01,Governor,,CTRY,Rebecca Bextel,79
+Campbell,18-01,Governor,,,Write-ins,0
+Campbell,18-01,Governor,,,Over Votes,0
+Campbell,18-01,Governor,,,Under Votes,6
+Campbell,18-01,Secretary of State,,REP,Robert Short,219
+Campbell,18-01,Secretary of State,,DEM,Bryan McCarty,25
+Campbell,18-01,Secretary of State,,CTRY,Tamara Trujillo,28
+Campbell,18-01,Secretary of State,,,Write-ins,0
+Campbell,18-01,Secretary of State,,,Over Votes,1
+Campbell,18-01,Secretary of State,,,Under Votes,8
+Campbell,18-01,State Auditor,,REP,Kristi Racines,250
+Campbell,18-01,State Auditor,,,Write-ins,2
+Campbell,18-01,State Auditor,,,Over Votes,0
+Campbell,18-01,State Auditor,,,Under Votes,29
+Campbell,18-01,State Treasurer,,REP,Curt Meier,250
+Campbell,18-01,State Treasurer,,,Write-ins,3
+Campbell,18-01,State Treasurer,,,Over Votes,0
+Campbell,18-01,State Treasurer,,,Under Votes,28
+Campbell,18-01,Superintendent of Public Instruction,,REP,Steve Harshman,234
+Campbell,18-01,Superintendent of Public Instruction,,DEM,Ana Cordova,31
+Campbell,18-01,Superintendent of Public Instruction,,,Write-ins,1
+Campbell,18-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,18-01,Superintendent of Public Instruction,,,Under Votes,15
+Campbell,18-01,State Senate,1,REP,Ogden Driskill,242
+Campbell,18-01,State Senate,1,,Write-ins,9
+Campbell,18-01,State Senate,1,,Over Votes,0
+Campbell,18-01,State Senate,1,,Under Votes,30
+Campbell,18-01,State House,52,REP,Ronda Boller,244
+Campbell,18-01,State House,52,,Write-ins,9
+Campbell,18-01,State House,52,,Over Votes,0
+Campbell,18-01,State House,52,,Under Votes,28
+Campbell,18-01,Ballots Cast,,,Ballots Cast,281
+Campbell,18-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,18-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,45
+Campbell,18-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,18-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,44
+Campbell,18-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,18-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,37
+Campbell,18-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,18-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,10
+Campbell,18-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,18-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,38
+Campbell,18-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,18-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,40
+Campbell,19-01,U.S. Senate,,REP,Harriet Hageman,184
+Campbell,19-01,U.S. Senate,,DEM,James Byrd,25
+Campbell,19-01,U.S. Senate,,,Write-ins,0
+Campbell,19-01,U.S. Senate,,,Over Votes,0
+Campbell,19-01,U.S. Senate,,,Under Votes,4
+Campbell,19-01,U.S. House,,REP,Chuck Gray,157
+Campbell,19-01,U.S. House,,DEM,Lisa Kinney,25
+Campbell,19-01,U.S. House,,LIB,Shawn Johnson,8
+Campbell,19-01,U.S. House,,CTRY,Jeffrey Haggit,11
+Campbell,19-01,U.S. House,,,Write-ins,1
+Campbell,19-01,U.S. House,,,Over Votes,1
+Campbell,19-01,U.S. House,,,Under Votes,10
+Campbell,19-01,Governor,,REP,Eric Barlow,145
+Campbell,19-01,Governor,,DEM,Kenneth R. Casner,12
+Campbell,19-01,Governor,,CTRY,Rebecca Bextel,50
+Campbell,19-01,Governor,,,Write-ins,0
+Campbell,19-01,Governor,,,Over Votes,0
+Campbell,19-01,Governor,,,Under Votes,6
+Campbell,19-01,Secretary of State,,REP,Robert Short,170
+Campbell,19-01,Secretary of State,,DEM,Bryan McCarty,16
+Campbell,19-01,Secretary of State,,CTRY,Tamara Trujillo,19
+Campbell,19-01,Secretary of State,,,Write-ins,0
+Campbell,19-01,Secretary of State,,,Over Votes,0
+Campbell,19-01,Secretary of State,,,Under Votes,8
+Campbell,19-01,State Auditor,,REP,Kristi Racines,189
+Campbell,19-01,State Auditor,,,Write-ins,0
+Campbell,19-01,State Auditor,,,Over Votes,0
+Campbell,19-01,State Auditor,,,Under Votes,24
+Campbell,19-01,State Treasurer,,REP,Curt Meier,186
+Campbell,19-01,State Treasurer,,,Write-ins,0
+Campbell,19-01,State Treasurer,,,Over Votes,0
+Campbell,19-01,State Treasurer,,,Under Votes,27
+Campbell,19-01,Superintendent of Public Instruction,,REP,Steve Harshman,179
+Campbell,19-01,Superintendent of Public Instruction,,DEM,Ana Cordova,20
+Campbell,19-01,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,19-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,19-01,Superintendent of Public Instruction,,,Under Votes,14
+Campbell,19-01,State Senate,23,REP,Abby Angelos,189
+Campbell,19-01,State Senate,23,,Write-ins,1
+Campbell,19-01,State Senate,23,,Over Votes,0
+Campbell,19-01,State Senate,23,,Under Votes,23
+Campbell,19-01,State House,3,REP,Earl Collier,185
+Campbell,19-01,State House,3,,Write-ins,2
+Campbell,19-01,State House,3,,Over Votes,0
+Campbell,19-01,State House,3,,Under Votes,26
+Campbell,19-01,Ballots Cast,,,Ballots Cast,213
+Campbell,19-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,19-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,41
+Campbell,19-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,19-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,43
+Campbell,19-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,19-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,45
+Campbell,19-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,19-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,10
+Campbell,19-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,19-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,39
+Campbell,19-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,19-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,40
+Campbell,22-01,U.S. Senate,,REP,Harriet Hageman,253
+Campbell,22-01,U.S. Senate,,DEM,James Byrd,57
+Campbell,22-01,U.S. Senate,,,Write-ins,2
+Campbell,22-01,U.S. Senate,,,Over Votes,0
+Campbell,22-01,U.S. Senate,,,Under Votes,7
+Campbell,22-01,U.S. House,,REP,Chuck Gray,220
+Campbell,22-01,U.S. House,,DEM,Lisa Kinney,56
+Campbell,22-01,U.S. House,,LIB,Shawn Johnson,17
+Campbell,22-01,U.S. House,,CTRY,Jeffrey Haggit,12
+Campbell,22-01,U.S. House,,,Write-ins,5
+Campbell,22-01,U.S. House,,,Over Votes,0
+Campbell,22-01,U.S. House,,,Under Votes,9
+Campbell,22-01,Governor,,REP,Eric Barlow,223
+Campbell,22-01,Governor,,DEM,Kenneth R. Casner,16
+Campbell,22-01,Governor,,CTRY,Rebecca Bextel,63
+Campbell,22-01,Governor,,,Write-ins,5
+Campbell,22-01,Governor,,,Over Votes,0
+Campbell,22-01,Governor,,,Under Votes,12
+Campbell,22-01,Secretary of State,,REP,Robert Short,245
+Campbell,22-01,Secretary of State,,DEM,Bryan McCarty,32
+Campbell,22-01,Secretary of State,,CTRY,Tamara Trujillo,29
+Campbell,22-01,Secretary of State,,,Write-ins,1
+Campbell,22-01,Secretary of State,,,Over Votes,1
+Campbell,22-01,Secretary of State,,,Under Votes,11
+Campbell,22-01,State Auditor,,REP,Kristi Racines,283
+Campbell,22-01,State Auditor,,,Write-ins,0
+Campbell,22-01,State Auditor,,,Over Votes,0
+Campbell,22-01,State Auditor,,,Under Votes,36
+Campbell,22-01,State Treasurer,,REP,Curt Meier,287
+Campbell,22-01,State Treasurer,,,Write-ins,1
+Campbell,22-01,State Treasurer,,,Over Votes,0
+Campbell,22-01,State Treasurer,,,Under Votes,31
+Campbell,22-01,Superintendent of Public Instruction,,REP,Steve Harshman,276
+Campbell,22-01,Superintendent of Public Instruction,,DEM,Ana Cordova,31
+Campbell,22-01,Superintendent of Public Instruction,,,Write-ins,1
+Campbell,22-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,22-01,Superintendent of Public Instruction,,,Under Votes,11
+Campbell,22-01,State Senate,1,REP,Ogden Driskill,266
+Campbell,22-01,State Senate,1,,Write-ins,10
+Campbell,22-01,State Senate,1,,Over Votes,0
+Campbell,22-01,State Senate,1,,Under Votes,43
+Campbell,22-01,State House,52,REP,Ronda Boller,276
+Campbell,22-01,State House,52,,Write-ins,2
+Campbell,22-01,State House,52,,Over Votes,0
+Campbell,22-01,State House,52,,Under Votes,41
+Campbell,22-01,Ballots Cast,,,Ballots Cast,319
+Campbell,22-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,22-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,48
+Campbell,22-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,22-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,49
+Campbell,22-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,22-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,41
+Campbell,22-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,22-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,6
+Campbell,22-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,22-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,47
+Campbell,22-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,22-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,43
+Campbell,23-01,U.S. Senate,,REP,Harriet Hageman,433
+Campbell,23-01,U.S. Senate,,DEM,James Byrd,50
+Campbell,23-01,U.S. Senate,,,Write-ins,2
+Campbell,23-01,U.S. Senate,,,Over Votes,0
+Campbell,23-01,U.S. Senate,,,Under Votes,12
+Campbell,23-01,U.S. House,,REP,Chuck Gray,368
+Campbell,23-01,U.S. House,,DEM,Lisa Kinney,42
+Campbell,23-01,U.S. House,,LIB,Shawn Johnson,40
+Campbell,23-01,U.S. House,,CTRY,Jeffrey Haggit,17
+Campbell,23-01,U.S. House,,,Write-ins,1
+Campbell,23-01,U.S. House,,,Over Votes,4
+Campbell,23-01,U.S. House,,,Under Votes,25
+Campbell,23-01,Governor,,REP,Eric Barlow,366
+Campbell,23-01,Governor,,DEM,Kenneth R. Casner,9
+Campbell,23-01,Governor,,CTRY,Rebecca Bextel,104
+Campbell,23-01,Governor,,,Write-ins,1
+Campbell,23-01,Governor,,,Over Votes,2
+Campbell,23-01,Governor,,,Under Votes,15
+Campbell,23-01,Secretary of State,,REP,Robert Short,412
+Campbell,23-01,Secretary of State,,DEM,Bryan McCarty,20
+Campbell,23-01,Secretary of State,,CTRY,Tamara Trujillo,35
+Campbell,23-01,Secretary of State,,,Write-ins,2
+Campbell,23-01,Secretary of State,,,Over Votes,0
+Campbell,23-01,Secretary of State,,,Under Votes,28
+Campbell,23-01,State Auditor,,REP,Kristi Racines,435
+Campbell,23-01,State Auditor,,,Write-ins,0
+Campbell,23-01,State Auditor,,,Over Votes,0
+Campbell,23-01,State Auditor,,,Under Votes,62
+Campbell,23-01,State Treasurer,,REP,Curt Meier,423
+Campbell,23-01,State Treasurer,,,Write-ins,4
+Campbell,23-01,State Treasurer,,,Over Votes,0
+Campbell,23-01,State Treasurer,,,Under Votes,70
+Campbell,23-01,Superintendent of Public Instruction,,REP,Steve Harshman,438
+Campbell,23-01,Superintendent of Public Instruction,,DEM,Ana Cordova,26
+Campbell,23-01,Superintendent of Public Instruction,,,Write-ins,5
+Campbell,23-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,23-01,Superintendent of Public Instruction,,,Under Votes,28
+Campbell,23-01,State Senate,23,REP,Abby Angelos,417
+Campbell,23-01,State Senate,23,,Write-ins,12
+Campbell,23-01,State Senate,23,,Over Votes,0
+Campbell,23-01,State Senate,23,,Under Votes,68
+Campbell,23-01,State House,3,REP,Earl Collier,409
+Campbell,23-01,State House,3,,Write-ins,7
+Campbell,23-01,State House,3,,Over Votes,0
+Campbell,23-01,State House,3,,Under Votes,81
+Campbell,23-01,Ballots Cast,,,Ballots Cast,497
+Campbell,23-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,23-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,112
+Campbell,23-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,23-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,114
+Campbell,23-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,23-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,91
+Campbell,23-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Campbell,23-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,11
+Campbell,23-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,23-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,92
+Campbell,23-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,23-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,96
+Campbell,24-01,U.S. Senate,,REP,Harriet Hageman,45
+Campbell,24-01,U.S. Senate,,DEM,James Byrd,9
+Campbell,24-01,U.S. Senate,,,Write-ins,0
+Campbell,24-01,U.S. Senate,,,Over Votes,0
+Campbell,24-01,U.S. Senate,,,Under Votes,0
+Campbell,24-01,U.S. House,,REP,Chuck Gray,39
+Campbell,24-01,U.S. House,,DEM,Lisa Kinney,8
+Campbell,24-01,U.S. House,,LIB,Shawn Johnson,2
+Campbell,24-01,U.S. House,,CTRY,Jeffrey Haggit,2
+Campbell,24-01,U.S. House,,,Write-ins,1
+Campbell,24-01,U.S. House,,,Over Votes,0
+Campbell,24-01,U.S. House,,,Under Votes,2
+Campbell,24-01,Governor,,REP,Eric Barlow,41
+Campbell,24-01,Governor,,DEM,Kenneth R. Casner,2
+Campbell,24-01,Governor,,CTRY,Rebecca Bextel,11
+Campbell,24-01,Governor,,,Write-ins,0
+Campbell,24-01,Governor,,,Over Votes,0
+Campbell,24-01,Governor,,,Under Votes,0
+Campbell,24-01,Secretary of State,,REP,Robert Short,39
+Campbell,24-01,Secretary of State,,DEM,Bryan McCarty,6
+Campbell,24-01,Secretary of State,,CTRY,Tamara Trujillo,8
+Campbell,24-01,Secretary of State,,,Write-ins,0
+Campbell,24-01,Secretary of State,,,Over Votes,0
+Campbell,24-01,Secretary of State,,,Under Votes,1
+Campbell,24-01,State Auditor,,REP,Kristi Racines,50
+Campbell,24-01,State Auditor,,,Write-ins,0
+Campbell,24-01,State Auditor,,,Over Votes,0
+Campbell,24-01,State Auditor,,,Under Votes,4
+Campbell,24-01,State Treasurer,,REP,Curt Meier,49
+Campbell,24-01,State Treasurer,,,Write-ins,0
+Campbell,24-01,State Treasurer,,,Over Votes,0
+Campbell,24-01,State Treasurer,,,Under Votes,5
+Campbell,24-01,Superintendent of Public Instruction,,REP,Steve Harshman,46
+Campbell,24-01,Superintendent of Public Instruction,,DEM,Ana Cordova,8
+Campbell,24-01,Superintendent of Public Instruction,,,Write-ins,0
+Campbell,24-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,24-01,Superintendent of Public Instruction,,,Under Votes,0
+Campbell,24-01,State Senate,23,REP,Abby Angelos,47
+Campbell,24-01,State Senate,23,,Write-ins,1
+Campbell,24-01,State Senate,23,,Over Votes,0
+Campbell,24-01,State Senate,23,,Under Votes,6
+Campbell,24-01,State House,3,REP,Earl Collier,46
+Campbell,24-01,State House,3,,Write-ins,1
+Campbell,24-01,State House,3,,Over Votes,0
+Campbell,24-01,State House,3,,Under Votes,7
+Campbell,24-01,Ballots Cast,,,Ballots Cast,54
+Campbell,24-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,24-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,11
+Campbell,24-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,24-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,11
+Campbell,24-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,24-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,8
+Campbell,24-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,24-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,1
+Campbell,24-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,24-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,10
+Campbell,24-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,24-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,10
+Campbell,26-01,U.S. Senate,,REP,Harriet Hageman,62
+Campbell,26-01,U.S. Senate,,DEM,James Byrd,14
+Campbell,26-01,U.S. Senate,,,Write-ins,0
+Campbell,26-01,U.S. Senate,,,Over Votes,0
+Campbell,26-01,U.S. Senate,,,Under Votes,0
+Campbell,26-01,U.S. House,,REP,Chuck Gray,53
+Campbell,26-01,U.S. House,,DEM,Lisa Kinney,14
+Campbell,26-01,U.S. House,,LIB,Shawn Johnson,5
+Campbell,26-01,U.S. House,,CTRY,Jeffrey Haggit,1
+Campbell,26-01,U.S. House,,,Write-ins,0
+Campbell,26-01,U.S. House,,,Over Votes,0
+Campbell,26-01,U.S. House,,,Under Votes,3
+Campbell,26-01,Governor,,REP,Eric Barlow,48
+Campbell,26-01,Governor,,DEM,Kenneth R. Casner,7
+Campbell,26-01,Governor,,CTRY,Rebecca Bextel,20
+Campbell,26-01,Governor,,,Write-ins,0
+Campbell,26-01,Governor,,,Over Votes,0
+Campbell,26-01,Governor,,,Under Votes,1
+Campbell,26-01,Secretary of State,,REP,Robert Short,52
+Campbell,26-01,Secretary of State,,DEM,Bryan McCarty,9
+Campbell,26-01,Secretary of State,,CTRY,Tamara Trujillo,12
+Campbell,26-01,Secretary of State,,,Write-ins,0
+Campbell,26-01,Secretary of State,,,Over Votes,0
+Campbell,26-01,Secretary of State,,,Under Votes,3
+Campbell,26-01,State Auditor,,REP,Kristi Racines,62
+Campbell,26-01,State Auditor,,,Write-ins,0
+Campbell,26-01,State Auditor,,,Over Votes,0
+Campbell,26-01,State Auditor,,,Under Votes,14
+Campbell,26-01,State Treasurer,,REP,Curt Meier,59
+Campbell,26-01,State Treasurer,,,Write-ins,1
+Campbell,26-01,State Treasurer,,,Over Votes,0
+Campbell,26-01,State Treasurer,,,Under Votes,16
+Campbell,26-01,Superintendent of Public Instruction,,REP,Steve Harshman,55
+Campbell,26-01,Superintendent of Public Instruction,,DEM,Ana Cordova,13
+Campbell,26-01,Superintendent of Public Instruction,,,Write-ins,2
+Campbell,26-01,Superintendent of Public Instruction,,,Over Votes,0
+Campbell,26-01,Superintendent of Public Instruction,,,Under Votes,6
+Campbell,26-01,State Senate,23,REP,Abby Angelos,58
+Campbell,26-01,State Senate,23,,Write-ins,2
+Campbell,26-01,State Senate,23,,Over Votes,0
+Campbell,26-01,State Senate,23,,Under Votes,16
+Campbell,26-01,State House,31,REP,Douglas Moore,55
+Campbell,26-01,State House,31,IND,Dave Hardesty,15
+Campbell,26-01,State House,31,,Write-ins,2
+Campbell,26-01,State House,31,,Over Votes,0
+Campbell,26-01,State House,31,,Under Votes,4
+Campbell,26-01,Ballots Cast,,,Ballots Cast,76
+Campbell,26-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Campbell,26-01,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,27
+Campbell,26-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Campbell,26-01,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,27
+Campbell,26-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Campbell,26-01,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,23
+Campbell,26-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Campbell,26-01,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,4
+Campbell,26-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Campbell,26-01,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,21
+Campbell,26-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Campbell,26-01,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,24

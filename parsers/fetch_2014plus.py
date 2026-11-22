@@ -34,6 +34,7 @@ DOWNLOADS = [
     ("20240820", "2024", "primary", "https://sos.wyo.gov/Elections/Docs/2024/Results/Primary/2024_Wyoming_Primary_Results.zip"),
     ("20241105", "2024", "general", "https://sos.wyo.gov/Elections/Docs/2024/Results/General/2024_Wyoming_General_Results.zip"),
     ("20260818", "2026", "primary", "https://sos.wyo.gov/Elections/Docs/2026/Results/Primary/2026_Wyoming_Primary_Results.zip"),
+    ("20261103", "2026", "general", "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Results.zip"),
 ]
 
 

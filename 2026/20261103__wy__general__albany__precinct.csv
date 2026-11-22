@@ -1,0 +1,604 @@
+county,precinct,office,district,party,candidate,votes
+Albany,13-1,U.S. Senate,,REP,Harriet Hageman,403
+Albany,13-1,U.S. Senate,,DEM,James Byrd,820
+Albany,13-1,U.S. Senate,,,Write-ins,7
+Albany,13-1,U.S. Senate,,,Over Votes,0
+Albany,13-1,U.S. Senate,,,Under Votes,14
+Albany,13-1,U.S. House,,REP,Chuck Gray,321
+Albany,13-1,U.S. House,,DEM,Lisa Kinney,803
+Albany,13-1,U.S. House,,LIB,Shawn Johnson,74
+Albany,13-1,U.S. House,,CTRY,Jeffrey Haggit,18
+Albany,13-1,U.S. House,,,Write-ins,2
+Albany,13-1,U.S. House,,,Over Votes,7
+Albany,13-1,U.S. House,,,Under Votes,19
+Albany,13-1,Governor,,REP,Eric Barlow,792
+Albany,13-1,Governor,,DEM,Kenneth R. Casner,323
+Albany,13-1,Governor,,CTRY,Rebecca Bextel,114
+Albany,13-1,Governor,,,Write-ins,4
+Albany,13-1,Governor,,,Over Votes,0
+Albany,13-1,Governor,,,Under Votes,11
+Albany,13-1,Secretary of State,,REP,Robert Short,551
+Albany,13-1,Secretary of State,,DEM,Bryan McCarty,582
+Albany,13-1,Secretary of State,,CTRY,Tamara Trujillo,66
+Albany,13-1,Secretary of State,,,Write-ins,1
+Albany,13-1,Secretary of State,,,Over Votes,1
+Albany,13-1,Secretary of State,,,Under Votes,43
+Albany,13-1,State Auditor,,REP,Kristi Racines,858
+Albany,13-1,State Auditor,,,Write-ins,36
+Albany,13-1,State Auditor,,,Over Votes,0
+Albany,13-1,State Auditor,,,Under Votes,350
+Albany,13-1,State Treasurer,,REP,Curt Meier,852
+Albany,13-1,State Treasurer,,,Write-ins,39
+Albany,13-1,State Treasurer,,,Over Votes,0
+Albany,13-1,State Treasurer,,,Under Votes,353
+Albany,13-1,Superintendent of Public Instruction,,REP,Steve Harshman,601
+Albany,13-1,Superintendent of Public Instruction,,DEM,Ana Cordova,588
+Albany,13-1,Superintendent of Public Instruction,,,Write-ins,6
+Albany,13-1,Superintendent of Public Instruction,,,Over Votes,1
+Albany,13-1,Superintendent of Public Instruction,,,Under Votes,48
+Albany,13-1,State Senate,9,DEM,Chris Rothfuss,909
+Albany,13-1,State Senate,9,,Write-ins,58
+Albany,13-1,State Senate,9,,Over Votes,0
+Albany,13-1,State Senate,9,,Under Votes,277
+Albany,13-1,State House,13,REP,Shane Swett,400
+Albany,13-1,State House,13,DEM,Ken Chestek,802
+Albany,13-1,State House,13,,Write-ins,3
+Albany,13-1,State House,13,,Over Votes,1
+Albany,13-1,State House,13,,Under Votes,38
+Albany,13-1,Ballots Cast,,,Ballots Cast,1244
+Albany,13-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Albany,13-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,300
+Albany,13-1,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,13-1,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,280
+Albany,13-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,4
+Albany,13-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,41
+Albany,13-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Albany,13-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,254
+Albany,13-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,13-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,273
+Albany,13-2,U.S. Senate,,REP,Harriet Hageman,59
+Albany,13-2,U.S. Senate,,DEM,James Byrd,214
+Albany,13-2,U.S. Senate,,,Write-ins,0
+Albany,13-2,U.S. Senate,,,Over Votes,0
+Albany,13-2,U.S. Senate,,,Under Votes,1
+Albany,13-2,U.S. House,,REP,Chuck Gray,44
+Albany,13-2,U.S. House,,DEM,Lisa Kinney,205
+Albany,13-2,U.S. House,,LIB,Shawn Johnson,19
+Albany,13-2,U.S. House,,CTRY,Jeffrey Haggit,2
+Albany,13-2,U.S. House,,,Write-ins,0
+Albany,13-2,U.S. House,,,Over Votes,1
+Albany,13-2,U.S. House,,,Under Votes,3
+Albany,13-2,Governor,,REP,Eric Barlow,154
+Albany,13-2,Governor,,DEM,Kenneth R. Casner,106
+Albany,13-2,Governor,,CTRY,Rebecca Bextel,9
+Albany,13-2,Governor,,,Write-ins,0
+Albany,13-2,Governor,,,Over Votes,0
+Albany,13-2,Governor,,,Under Votes,5
+Albany,13-2,Secretary of State,,REP,Robert Short,92
+Albany,13-2,Secretary of State,,DEM,Bryan McCarty,160
+Albany,13-2,Secretary of State,,CTRY,Tamara Trujillo,11
+Albany,13-2,Secretary of State,,,Write-ins,1
+Albany,13-2,Secretary of State,,,Over Votes,0
+Albany,13-2,Secretary of State,,,Under Votes,10
+Albany,13-2,State Auditor,,REP,Kristi Racines,176
+Albany,13-2,State Auditor,,,Write-ins,9
+Albany,13-2,State Auditor,,,Over Votes,0
+Albany,13-2,State Auditor,,,Under Votes,89
+Albany,13-2,State Treasurer,,REP,Curt Meier,177
+Albany,13-2,State Treasurer,,,Write-ins,12
+Albany,13-2,State Treasurer,,,Over Votes,0
+Albany,13-2,State Treasurer,,,Under Votes,85
+Albany,13-2,Superintendent of Public Instruction,,REP,Steve Harshman,96
+Albany,13-2,Superintendent of Public Instruction,,DEM,Ana Cordova,166
+Albany,13-2,Superintendent of Public Instruction,,,Write-ins,0
+Albany,13-2,Superintendent of Public Instruction,,,Over Votes,0
+Albany,13-2,Superintendent of Public Instruction,,,Under Votes,12
+Albany,13-2,State Senate,9,DEM,Chris Rothfuss,219
+Albany,13-2,State Senate,9,,Write-ins,5
+Albany,13-2,State Senate,9,,Over Votes,0
+Albany,13-2,State Senate,9,,Under Votes,50
+Albany,13-2,State House,13,REP,Shane Swett,59
+Albany,13-2,State House,13,DEM,Ken Chestek,208
+Albany,13-2,State House,13,,Write-ins,1
+Albany,13-2,State House,13,,Over Votes,0
+Albany,13-2,State House,13,,Under Votes,6
+Albany,13-2,Ballots Cast,,,Ballots Cast,274
+Albany,13-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Albany,13-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,74
+Albany,13-2,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,13-2,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,70
+Albany,13-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Albany,13-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,20
+Albany,13-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Albany,13-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,65
+Albany,13-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,13-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,65
+Albany,13-3,U.S. Senate,,REP,Harriet Hageman,392
+Albany,13-3,U.S. Senate,,DEM,James Byrd,690
+Albany,13-3,U.S. Senate,,,Write-ins,8
+Albany,13-3,U.S. Senate,,,Over Votes,1
+Albany,13-3,U.S. Senate,,,Under Votes,17
+Albany,13-3,U.S. House,,REP,Chuck Gray,329
+Albany,13-3,U.S. House,,DEM,Lisa Kinney,654
+Albany,13-3,U.S. House,,LIB,Shawn Johnson,76
+Albany,13-3,U.S. House,,CTRY,Jeffrey Haggit,21
+Albany,13-3,U.S. House,,,Write-ins,3
+Albany,13-3,U.S. House,,,Over Votes,5
+Albany,13-3,U.S. House,,,Under Votes,20
+Albany,13-3,Governor,,REP,Eric Barlow,685
+Albany,13-3,Governor,,DEM,Kenneth R. Casner,312
+Albany,13-3,Governor,,CTRY,Rebecca Bextel,91
+Albany,13-3,Governor,,,Write-ins,8
+Albany,13-3,Governor,,,Over Votes,0
+Albany,13-3,Governor,,,Under Votes,12
+Albany,13-3,Secretary of State,,REP,Robert Short,512
+Albany,13-3,Secretary of State,,DEM,Bryan McCarty,503
+Albany,13-3,Secretary of State,,CTRY,Tamara Trujillo,49
+Albany,13-3,Secretary of State,,,Write-ins,1
+Albany,13-3,Secretary of State,,,Over Votes,1
+Albany,13-3,Secretary of State,,,Under Votes,42
+Albany,13-3,State Auditor,,REP,Kristi Racines,772
+Albany,13-3,State Auditor,,,Write-ins,20
+Albany,13-3,State Auditor,,,Over Votes,0
+Albany,13-3,State Auditor,,,Under Votes,316
+Albany,13-3,State Treasurer,,REP,Curt Meier,775
+Albany,13-3,State Treasurer,,,Write-ins,25
+Albany,13-3,State Treasurer,,,Over Votes,0
+Albany,13-3,State Treasurer,,,Under Votes,308
+Albany,13-3,Superintendent of Public Instruction,,REP,Steve Harshman,569
+Albany,13-3,Superintendent of Public Instruction,,DEM,Ana Cordova,495
+Albany,13-3,Superintendent of Public Instruction,,,Write-ins,6
+Albany,13-3,Superintendent of Public Instruction,,,Over Votes,0
+Albany,13-3,Superintendent of Public Instruction,,,Under Votes,38
+Albany,13-3,State Senate,9,DEM,Chris Rothfuss,785
+Albany,13-3,State Senate,9,,Write-ins,63
+Albany,13-3,State Senate,9,,Over Votes,0
+Albany,13-3,State Senate,9,,Under Votes,260
+Albany,13-3,State House,13,REP,Shane Swett,391
+Albany,13-3,State House,13,DEM,Ken Chestek,672
+Albany,13-3,State House,13,,Write-ins,3
+Albany,13-3,State House,13,,Over Votes,0
+Albany,13-3,State House,13,,Under Votes,42
+Albany,13-3,Ballots Cast,,,Ballots Cast,1108
+Albany,13-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,1
+Albany,13-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,298
+Albany,13-3,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,13-3,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,269
+Albany,13-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Albany,13-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,52
+Albany,13-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Albany,13-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,276
+Albany,13-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,13-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,274
+Albany,14-0,U.S. Senate,,REP,Harriet Hageman,395
+Albany,14-0,U.S. Senate,,DEM,James Byrd,150
+Albany,14-0,U.S. Senate,,,Write-ins,5
+Albany,14-0,U.S. Senate,,,Over Votes,0
+Albany,14-0,U.S. Senate,,,Under Votes,7
+Albany,14-0,U.S. House,,REP,Chuck Gray,332
+Albany,14-0,U.S. House,,DEM,Lisa Kinney,156
+Albany,14-0,U.S. House,,LIB,Shawn Johnson,21
+Albany,14-0,U.S. House,,CTRY,Jeffrey Haggit,20
+Albany,14-0,U.S. House,,,Write-ins,7
+Albany,14-0,U.S. House,,,Over Votes,2
+Albany,14-0,U.S. House,,,Under Votes,19
+Albany,14-0,Governor,,REP,Eric Barlow,382
+Albany,14-0,Governor,,DEM,Kenneth R. Casner,58
+Albany,14-0,Governor,,CTRY,Rebecca Bextel,107
+Albany,14-0,Governor,,,Write-ins,5
+Albany,14-0,Governor,,,Over Votes,0
+Albany,14-0,Governor,,,Under Votes,5
+Albany,14-0,Secretary of State,,REP,Robert Short,407
+Albany,14-0,Secretary of State,,DEM,Bryan McCarty,97
+Albany,14-0,Secretary of State,,CTRY,Tamara Trujillo,33
+Albany,14-0,Secretary of State,,,Write-ins,0
+Albany,14-0,Secretary of State,,,Over Votes,0
+Albany,14-0,Secretary of State,,,Under Votes,20
+Albany,14-0,State Auditor,,REP,Kristi Racines,463
+Albany,14-0,State Auditor,,,Write-ins,3
+Albany,14-0,State Auditor,,,Over Votes,0
+Albany,14-0,State Auditor,,,Under Votes,91
+Albany,14-0,State Treasurer,,REP,Curt Meier,467
+Albany,14-0,State Treasurer,,,Write-ins,5
+Albany,14-0,State Treasurer,,,Over Votes,0
+Albany,14-0,State Treasurer,,,Under Votes,85
+Albany,14-0,Superintendent of Public Instruction,,REP,Steve Harshman,423
+Albany,14-0,Superintendent of Public Instruction,,DEM,Ana Cordova,110
+Albany,14-0,Superintendent of Public Instruction,,,Write-ins,2
+Albany,14-0,Superintendent of Public Instruction,,,Over Votes,0
+Albany,14-0,Superintendent of Public Instruction,,,Under Votes,22
+Albany,14-0,State House,14,REP,Emily Study,341
+Albany,14-0,State House,14,DEM,Trey Sherwood,206
+Albany,14-0,State House,14,,Write-ins,1
+Albany,14-0,State House,14,,Over Votes,0
+Albany,14-0,State House,14,,Under Votes,9
+Albany,14-0,Ballots Cast,,,Ballots Cast,557
+Albany,14-0,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Albany,14-0,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,119
+Albany,14-0,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,14-0,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,116
+Albany,14-0,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,1
+Albany,14-0,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Albany,14-0,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Albany,14-0,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,101
+Albany,14-0,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,14-0,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,111
+Albany,14-2,U.S. Senate,,REP,Harriet Hageman,107
+Albany,14-2,U.S. Senate,,DEM,James Byrd,207
+Albany,14-2,U.S. Senate,,,Write-ins,1
+Albany,14-2,U.S. Senate,,,Over Votes,0
+Albany,14-2,U.S. Senate,,,Under Votes,7
+Albany,14-2,U.S. House,,REP,Chuck Gray,90
+Albany,14-2,U.S. House,,DEM,Lisa Kinney,192
+Albany,14-2,U.S. House,,LIB,Shawn Johnson,25
+Albany,14-2,U.S. House,,CTRY,Jeffrey Haggit,10
+Albany,14-2,U.S. House,,,Write-ins,0
+Albany,14-2,U.S. House,,,Over Votes,3
+Albany,14-2,U.S. House,,,Under Votes,2
+Albany,14-2,Governor,,REP,Eric Barlow,160
+Albany,14-2,Governor,,DEM,Kenneth R. Casner,125
+Albany,14-2,Governor,,CTRY,Rebecca Bextel,33
+Albany,14-2,Governor,,,Write-ins,0
+Albany,14-2,Governor,,,Over Votes,0
+Albany,14-2,Governor,,,Under Votes,4
+Albany,14-2,Secretary of State,,REP,Robert Short,114
+Albany,14-2,Secretary of State,,DEM,Bryan McCarty,178
+Albany,14-2,Secretary of State,,CTRY,Tamara Trujillo,18
+Albany,14-2,Secretary of State,,,Write-ins,1
+Albany,14-2,Secretary of State,,,Over Votes,0
+Albany,14-2,Secretary of State,,,Under Votes,11
+Albany,14-2,State Auditor,,REP,Kristi Racines,207
+Albany,14-2,State Auditor,,,Write-ins,5
+Albany,14-2,State Auditor,,,Over Votes,0
+Albany,14-2,State Auditor,,,Under Votes,110
+Albany,14-2,State Treasurer,,REP,Curt Meier,203
+Albany,14-2,State Treasurer,,,Write-ins,7
+Albany,14-2,State Treasurer,,,Over Votes,0
+Albany,14-2,State Treasurer,,,Under Votes,112
+Albany,14-2,Superintendent of Public Instruction,,REP,Steve Harshman,128
+Albany,14-2,Superintendent of Public Instruction,,DEM,Ana Cordova,183
+Albany,14-2,Superintendent of Public Instruction,,,Write-ins,1
+Albany,14-2,Superintendent of Public Instruction,,,Over Votes,0
+Albany,14-2,Superintendent of Public Instruction,,,Under Votes,10
+Albany,14-2,State House,14,REP,Emily Study,97
+Albany,14-2,State House,14,DEM,Trey Sherwood,211
+Albany,14-2,State House,14,,Write-ins,3
+Albany,14-2,State House,14,,Over Votes,0
+Albany,14-2,State House,14,,Under Votes,11
+Albany,14-2,Ballots Cast,,,Ballots Cast,322
+Albany,14-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Albany,14-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,58
+Albany,14-2,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,14-2,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,60
+Albany,14-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,2
+Albany,14-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,15
+Albany,14-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Albany,14-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,47
+Albany,14-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,14-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,51
+Albany,14-3,U.S. Senate,,REP,Harriet Hageman,1069
+Albany,14-3,U.S. Senate,,DEM,James Byrd,1747
+Albany,14-3,U.S. Senate,,,Write-ins,16
+Albany,14-3,U.S. Senate,,,Over Votes,0
+Albany,14-3,U.S. Senate,,,Under Votes,31
+Albany,14-3,U.S. House,,REP,Chuck Gray,857
+Albany,14-3,U.S. House,,DEM,Lisa Kinney,1751
+Albany,14-3,U.S. House,,LIB,Shawn Johnson,148
+Albany,14-3,U.S. House,,CTRY,Jeffrey Haggit,38
+Albany,14-3,U.S. House,,,Write-ins,17
+Albany,14-3,U.S. House,,,Over Votes,12
+Albany,14-3,U.S. House,,,Under Votes,40
+Albany,14-3,Governor,,REP,Eric Barlow,1968
+Albany,14-3,Governor,,DEM,Kenneth R. Casner,650
+Albany,14-3,Governor,,CTRY,Rebecca Bextel,199
+Albany,14-3,Governor,,,Write-ins,11
+Albany,14-3,Governor,,,Over Votes,2
+Albany,14-3,Governor,,,Under Votes,33
+Albany,14-3,Secretary of State,,REP,Robert Short,1464
+Albany,14-3,Secretary of State,,DEM,Bryan McCarty,1222
+Albany,14-3,Secretary of State,,CTRY,Tamara Trujillo,92
+Albany,14-3,Secretary of State,,,Write-ins,5
+Albany,14-3,Secretary of State,,,Over Votes,0
+Albany,14-3,Secretary of State,,,Under Votes,80
+Albany,14-3,State Auditor,,REP,Kristi Racines,2063
+Albany,14-3,State Auditor,,,Write-ins,53
+Albany,14-3,State Auditor,,,Over Votes,1
+Albany,14-3,State Auditor,,,Under Votes,746
+Albany,14-3,State Treasurer,,REP,Curt Meier,2073
+Albany,14-3,State Treasurer,,,Write-ins,59
+Albany,14-3,State Treasurer,,,Over Votes,0
+Albany,14-3,State Treasurer,,,Under Votes,731
+Albany,14-3,Superintendent of Public Instruction,,REP,Steve Harshman,1633
+Albany,14-3,Superintendent of Public Instruction,,DEM,Ana Cordova,1127
+Albany,14-3,Superintendent of Public Instruction,,,Write-ins,12
+Albany,14-3,Superintendent of Public Instruction,,,Over Votes,0
+Albany,14-3,Superintendent of Public Instruction,,,Under Votes,91
+Albany,14-3,State House,14,REP,Emily Study,961
+Albany,14-3,State House,14,DEM,Trey Sherwood,1851
+Albany,14-3,State House,14,,Write-ins,7
+Albany,14-3,State House,14,,Over Votes,0
+Albany,14-3,State House,14,,Under Votes,44
+Albany,14-3,Ballots Cast,,,Ballots Cast,2863
+Albany,14-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Albany,14-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,636
+Albany,14-3,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,14-3,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,606
+Albany,14-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,2
+Albany,14-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,78
+Albany,14-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,2
+Albany,14-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,522
+Albany,14-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,4
+Albany,14-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,570
+Albany,45-1,U.S. Senate,,REP,Harriet Hageman,405
+Albany,45-1,U.S. Senate,,DEM,James Byrd,1333
+Albany,45-1,U.S. Senate,,,Write-ins,18
+Albany,45-1,U.S. Senate,,,Over Votes,0
+Albany,45-1,U.S. Senate,,,Under Votes,22
+Albany,45-1,U.S. House,,REP,Chuck Gray,325
+Albany,45-1,U.S. House,,DEM,Lisa Kinney,1294
+Albany,45-1,U.S. House,,LIB,Shawn Johnson,100
+Albany,45-1,U.S. House,,CTRY,Jeffrey Haggit,24
+Albany,45-1,U.S. House,,,Write-ins,6
+Albany,45-1,U.S. House,,,Over Votes,8
+Albany,45-1,U.S. House,,,Under Votes,21
+Albany,45-1,Governor,,REP,Eric Barlow,1068
+Albany,45-1,Governor,,DEM,Kenneth R. Casner,548
+Albany,45-1,Governor,,CTRY,Rebecca Bextel,132
+Albany,45-1,Governor,,,Write-ins,6
+Albany,45-1,Governor,,,Over Votes,1
+Albany,45-1,Governor,,,Under Votes,23
+Albany,45-1,Secretary of State,,REP,Robert Short,665
+Albany,45-1,Secretary of State,,DEM,Bryan McCarty,980
+Albany,45-1,Secretary of State,,CTRY,Tamara Trujillo,75
+Albany,45-1,Secretary of State,,,Write-ins,3
+Albany,45-1,Secretary of State,,,Over Votes,0
+Albany,45-1,Secretary of State,,,Under Votes,55
+Albany,45-1,State Auditor,,REP,Kristi Racines,1096
+Albany,45-1,State Auditor,,,Write-ins,62
+Albany,45-1,State Auditor,,,Over Votes,0
+Albany,45-1,State Auditor,,,Under Votes,620
+Albany,45-1,State Treasurer,,REP,Curt Meier,1108
+Albany,45-1,State Treasurer,,,Write-ins,58
+Albany,45-1,State Treasurer,,,Over Votes,1
+Albany,45-1,State Treasurer,,,Under Votes,611
+Albany,45-1,Superintendent of Public Instruction,,REP,Steve Harshman,723
+Albany,45-1,Superintendent of Public Instruction,,DEM,Ana Cordova,990
+Albany,45-1,Superintendent of Public Instruction,,,Write-ins,12
+Albany,45-1,Superintendent of Public Instruction,,,Over Votes,0
+Albany,45-1,Superintendent of Public Instruction,,,Under Votes,53
+Albany,45-1,State Senate,9,DEM,Chris Rothfuss,1440
+Albany,45-1,State Senate,9,,Write-ins,70
+Albany,45-1,State Senate,9,,Over Votes,0
+Albany,45-1,State Senate,9,,Under Votes,268
+Albany,45-1,State House,45,REP,Ross Davenport,446
+Albany,45-1,State House,45,DEM,Karlee Provenza,1285
+Albany,45-1,State House,45,,Write-ins,5
+Albany,45-1,State House,45,,Over Votes,0
+Albany,45-1,State House,45,,Under Votes,42
+Albany,45-1,Ballots Cast,,,Ballots Cast,1778
+Albany,45-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,2
+Albany,45-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,473
+Albany,45-1,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,45-1,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,459
+Albany,45-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Albany,45-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,54
+Albany,45-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,4
+Albany,45-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,404
+Albany,45-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,45-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,417
+Albany,45-2,U.S. Senate,,REP,Harriet Hageman,295
+Albany,45-2,U.S. Senate,,DEM,James Byrd,1031
+Albany,45-2,U.S. Senate,,,Write-ins,11
+Albany,45-2,U.S. Senate,,,Over Votes,0
+Albany,45-2,U.S. Senate,,,Under Votes,18
+Albany,45-2,U.S. House,,REP,Chuck Gray,242
+Albany,45-2,U.S. House,,DEM,Lisa Kinney,987
+Albany,45-2,U.S. House,,LIB,Shawn Johnson,68
+Albany,45-2,U.S. House,,CTRY,Jeffrey Haggit,21
+Albany,45-2,U.S. House,,,Write-ins,5
+Albany,45-2,U.S. House,,,Over Votes,10
+Albany,45-2,U.S. House,,,Under Votes,22
+Albany,45-2,Governor,,REP,Eric Barlow,728
+Albany,45-2,Governor,,DEM,Kenneth R. Casner,508
+Albany,45-2,Governor,,CTRY,Rebecca Bextel,96
+Albany,45-2,Governor,,,Write-ins,8
+Albany,45-2,Governor,,,Over Votes,0
+Albany,45-2,Governor,,,Under Votes,15
+Albany,45-2,Secretary of State,,REP,Robert Short,447
+Albany,45-2,Secretary of State,,DEM,Bryan McCarty,802
+Albany,45-2,Secretary of State,,CTRY,Tamara Trujillo,65
+Albany,45-2,Secretary of State,,,Write-ins,4
+Albany,45-2,Secretary of State,,,Over Votes,1
+Albany,45-2,Secretary of State,,,Under Votes,36
+Albany,45-2,State Auditor,,REP,Kristi Racines,851
+Albany,45-2,State Auditor,,,Write-ins,38
+Albany,45-2,State Auditor,,,Over Votes,0
+Albany,45-2,State Auditor,,,Under Votes,466
+Albany,45-2,State Treasurer,,REP,Curt Meier,846
+Albany,45-2,State Treasurer,,,Write-ins,40
+Albany,45-2,State Treasurer,,,Over Votes,0
+Albany,45-2,State Treasurer,,,Under Votes,469
+Albany,45-2,Superintendent of Public Instruction,,REP,Steve Harshman,456
+Albany,45-2,Superintendent of Public Instruction,,DEM,Ana Cordova,841
+Albany,45-2,Superintendent of Public Instruction,,,Write-ins,9
+Albany,45-2,Superintendent of Public Instruction,,,Over Votes,0
+Albany,45-2,Superintendent of Public Instruction,,,Under Votes,49
+Albany,45-2,State Senate,9,DEM,Chris Rothfuss,1079
+Albany,45-2,State Senate,9,,Write-ins,40
+Albany,45-2,State Senate,9,,Over Votes,1
+Albany,45-2,State Senate,9,,Under Votes,235
+Albany,45-2,State House,45,REP,Ross Davenport,324
+Albany,45-2,State House,45,DEM,Karlee Provenza,990
+Albany,45-2,State House,45,,Write-ins,5
+Albany,45-2,State House,45,,Over Votes,0
+Albany,45-2,State House,45,,Under Votes,36
+Albany,45-2,Ballots Cast,,,Ballots Cast,1355
+Albany,45-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Albany,45-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,362
+Albany,45-2,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,45-2,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,358
+Albany,45-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,2
+Albany,45-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,68
+Albany,45-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Albany,45-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,323
+Albany,45-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,45-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,340
+Albany,46-0,U.S. Senate,,REP,Harriet Hageman,1632
+Albany,46-0,U.S. Senate,,DEM,James Byrd,780
+Albany,46-0,U.S. Senate,,,Write-ins,21
+Albany,46-0,U.S. Senate,,,Over Votes,0
+Albany,46-0,U.S. Senate,,,Under Votes,35
+Albany,46-0,U.S. House,,REP,Chuck Gray,1384
+Albany,46-0,U.S. House,,DEM,Lisa Kinney,759
+Albany,46-0,U.S. House,,LIB,Shawn Johnson,158
+Albany,46-0,U.S. House,,CTRY,Jeffrey Haggit,78
+Albany,46-0,U.S. House,,,Write-ins,13
+Albany,46-0,U.S. House,,,Over Votes,26
+Albany,46-0,U.S. House,,,Under Votes,50
+Albany,46-0,Governor,,REP,Eric Barlow,1633
+Albany,46-0,Governor,,DEM,Kenneth R. Casner,333
+Albany,46-0,Governor,,CTRY,Rebecca Bextel,439
+Albany,46-0,Governor,,,Write-ins,22
+Albany,46-0,Governor,,,Over Votes,1
+Albany,46-0,Governor,,,Under Votes,40
+Albany,46-0,Secretary of State,,REP,Robert Short,1674
+Albany,46-0,Secretary of State,,DEM,Bryan McCarty,532
+Albany,46-0,Secretary of State,,CTRY,Tamara Trujillo,166
+Albany,46-0,Secretary of State,,,Write-ins,8
+Albany,46-0,Secretary of State,,,Over Votes,3
+Albany,46-0,Secretary of State,,,Under Votes,85
+Albany,46-0,State Auditor,,REP,Kristi Racines,2024
+Albany,46-0,State Auditor,,,Write-ins,31
+Albany,46-0,State Auditor,,,Over Votes,0
+Albany,46-0,State Auditor,,,Under Votes,413
+Albany,46-0,State Treasurer,,REP,Curt Meier,2041
+Albany,46-0,State Treasurer,,,Write-ins,35
+Albany,46-0,State Treasurer,,,Over Votes,0
+Albany,46-0,State Treasurer,,,Under Votes,392
+Albany,46-0,Superintendent of Public Instruction,,REP,Steve Harshman,1827
+Albany,46-0,Superintendent of Public Instruction,,DEM,Ana Cordova,540
+Albany,46-0,Superintendent of Public Instruction,,,Write-ins,26
+Albany,46-0,Superintendent of Public Instruction,,,Over Votes,0
+Albany,46-0,Superintendent of Public Instruction,,,Under Votes,75
+Albany,46-0,State House,46,REP,Cam Wright,1901
+Albany,46-0,State House,46,DEM,Gary Wilken,491
+Albany,46-0,State House,46,,Write-ins,16
+Albany,46-0,State House,46,,Over Votes,1
+Albany,46-0,State House,46,,Under Votes,59
+Albany,46-0,Ballots Cast,,,Ballots Cast,2468
+Albany,46-0,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Albany,46-0,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,565
+Albany,46-0,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,46-0,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,537
+Albany,46-0,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,3
+Albany,46-0,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,76
+Albany,46-0,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Albany,46-0,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,485
+Albany,46-0,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,46-0,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,524
+Albany,46-1,U.S. Senate,,REP,Harriet Hageman,408
+Albany,46-1,U.S. Senate,,DEM,James Byrd,344
+Albany,46-1,U.S. Senate,,,Write-ins,3
+Albany,46-1,U.S. Senate,,,Over Votes,0
+Albany,46-1,U.S. Senate,,,Under Votes,17
+Albany,46-1,U.S. House,,REP,Chuck Gray,329
+Albany,46-1,U.S. House,,DEM,Lisa Kinney,341
+Albany,46-1,U.S. House,,LIB,Shawn Johnson,49
+Albany,46-1,U.S. House,,CTRY,Jeffrey Haggit,20
+Albany,46-1,U.S. House,,,Write-ins,0
+Albany,46-1,U.S. House,,,Over Votes,9
+Albany,46-1,U.S. House,,,Under Votes,24
+Albany,46-1,Governor,,REP,Eric Barlow,492
+Albany,46-1,Governor,,DEM,Kenneth R. Casner,154
+Albany,46-1,Governor,,CTRY,Rebecca Bextel,107
+Albany,46-1,Governor,,,Write-ins,4
+Albany,46-1,Governor,,,Over Votes,2
+Albany,46-1,Governor,,,Under Votes,13
+Albany,46-1,Secretary of State,,REP,Robert Short,438
+Albany,46-1,Secretary of State,,DEM,Bryan McCarty,242
+Albany,46-1,Secretary of State,,CTRY,Tamara Trujillo,59
+Albany,46-1,Secretary of State,,,Write-ins,0
+Albany,46-1,Secretary of State,,,Over Votes,0
+Albany,46-1,Secretary of State,,,Under Votes,33
+Albany,46-1,State Auditor,,REP,Kristi Racines,585
+Albany,46-1,State Auditor,,,Write-ins,13
+Albany,46-1,State Auditor,,,Over Votes,0
+Albany,46-1,State Auditor,,,Under Votes,174
+Albany,46-1,State Treasurer,,REP,Curt Meier,589
+Albany,46-1,State Treasurer,,,Write-ins,16
+Albany,46-1,State Treasurer,,,Over Votes,1
+Albany,46-1,State Treasurer,,,Under Votes,166
+Albany,46-1,Superintendent of Public Instruction,,REP,Steve Harshman,480
+Albany,46-1,Superintendent of Public Instruction,,DEM,Ana Cordova,252
+Albany,46-1,Superintendent of Public Instruction,,,Write-ins,8
+Albany,46-1,Superintendent of Public Instruction,,,Over Votes,0
+Albany,46-1,Superintendent of Public Instruction,,,Under Votes,32
+Albany,46-1,State House,46,REP,Cam Wright,510
+Albany,46-1,State House,46,DEM,Gary Wilken,224
+Albany,46-1,State House,46,,Write-ins,11
+Albany,46-1,State House,46,,Over Votes,0
+Albany,46-1,State House,46,,Under Votes,27
+Albany,46-1,Ballots Cast,,,Ballots Cast,772
+Albany,46-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Albany,46-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,156
+Albany,46-1,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,46-1,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,157
+Albany,46-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Albany,46-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,29
+Albany,46-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Albany,46-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,135
+Albany,46-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,46-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,148
+Albany,46-2,U.S. Senate,,REP,Harriet Hageman,285
+Albany,46-2,U.S. Senate,,DEM,James Byrd,362
+Albany,46-2,U.S. Senate,,,Write-ins,2
+Albany,46-2,U.S. Senate,,,Over Votes,1
+Albany,46-2,U.S. Senate,,,Under Votes,17
+Albany,46-2,U.S. House,,REP,Chuck Gray,242
+Albany,46-2,U.S. House,,DEM,Lisa Kinney,327
+Albany,46-2,U.S. House,,LIB,Shawn Johnson,46
+Albany,46-2,U.S. House,,CTRY,Jeffrey Haggit,21
+Albany,46-2,U.S. House,,,Write-ins,2
+Albany,46-2,U.S. House,,,Over Votes,5
+Albany,46-2,U.S. House,,,Under Votes,24
+Albany,46-2,Governor,,REP,Eric Barlow,380
+Albany,46-2,Governor,,DEM,Kenneth R. Casner,181
+Albany,46-2,Governor,,CTRY,Rebecca Bextel,84
+Albany,46-2,Governor,,,Write-ins,3
+Albany,46-2,Governor,,,Over Votes,0
+Albany,46-2,Governor,,,Under Votes,19
+Albany,46-2,Secretary of State,,REP,Robert Short,326
+Albany,46-2,Secretary of State,,DEM,Bryan McCarty,265
+Albany,46-2,Secretary of State,,CTRY,Tamara Trujillo,48
+Albany,46-2,Secretary of State,,,Write-ins,1
+Albany,46-2,Secretary of State,,,Over Votes,0
+Albany,46-2,Secretary of State,,,Under Votes,27
+Albany,46-2,State Auditor,,REP,Kristi Racines,492
+Albany,46-2,State Auditor,,,Write-ins,11
+Albany,46-2,State Auditor,,,Over Votes,1
+Albany,46-2,State Auditor,,,Under Votes,163
+Albany,46-2,State Treasurer,,REP,Curt Meier,490
+Albany,46-2,State Treasurer,,,Write-ins,12
+Albany,46-2,State Treasurer,,,Over Votes,0
+Albany,46-2,State Treasurer,,,Under Votes,165
+Albany,46-2,Superintendent of Public Instruction,,REP,Steve Harshman,354
+Albany,46-2,Superintendent of Public Instruction,,DEM,Ana Cordova,271
+Albany,46-2,Superintendent of Public Instruction,,,Write-ins,7
+Albany,46-2,Superintendent of Public Instruction,,,Over Votes,0
+Albany,46-2,Superintendent of Public Instruction,,,Under Votes,35
+Albany,46-2,State House,46,REP,Cam Wright,376
+Albany,46-2,State House,46,DEM,Gary Wilken,257
+Albany,46-2,State House,46,,Write-ins,4
+Albany,46-2,State House,46,,Over Votes,1
+Albany,46-2,State House,46,,Under Votes,29
+Albany,46-2,Ballots Cast,,,Ballots Cast,667
+Albany,46-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Albany,46-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,114
+Albany,46-2,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Over Votes,0
+Albany,46-2,"Circuit Court Judge, Second Judicial District Robert J. Sanford",,,Under Votes,104
+Albany,46-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,3
+Albany,46-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,24
+Albany,46-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,1
+Albany,46-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,100
+Albany,46-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Albany,46-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,102

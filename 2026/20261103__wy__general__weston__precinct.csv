@@ -1,0 +1,465 @@
+county,precinct,office,district,party,candidate,votes
+Weston,1-1,U.S. Senate,,REP,Harriet Hageman,435
+Weston,1-1,U.S. Senate,,DEM,James Byrd,85
+Weston,1-1,U.S. Senate,,,Write-ins,2
+Weston,1-1,U.S. Senate,,,Over Votes,0
+Weston,1-1,U.S. Senate,,,Under Votes,11
+Weston,1-1,U.S. House,,REP,Chuck Gray,317
+Weston,1-1,U.S. House,,DEM,Lisa Kinney,100
+Weston,1-1,U.S. House,,LIB,Shawn Johnson,40
+Weston,1-1,U.S. House,,CTRY,Jeffrey Haggit,32
+Weston,1-1,U.S. House,,,Write-ins,1
+Weston,1-1,U.S. House,,,Over Votes,6
+Weston,1-1,U.S. House,,,Under Votes,37
+Weston,1-1,Governor,,REP,Eric Barlow,395
+Weston,1-1,Governor,,DEM,Kenneth R. Casner,26
+Weston,1-1,Governor,,CTRY,Rebecca Bextel,99
+Weston,1-1,Governor,,,Write-ins,3
+Weston,1-1,Governor,,,Over Votes,0
+Weston,1-1,Governor,,,Under Votes,10
+Weston,1-1,Secretary of State,,REP,Robert Short,433
+Weston,1-1,Secretary of State,,DEM,Bryan McCarty,45
+Weston,1-1,Secretary of State,,CTRY,Tamara Trujillo,37
+Weston,1-1,Secretary of State,,,Write-ins,0
+Weston,1-1,Secretary of State,,,Over Votes,0
+Weston,1-1,Secretary of State,,,Under Votes,18
+Weston,1-1,State Auditor,,REP,Kristi Racines,476
+Weston,1-1,State Auditor,,,Write-ins,7
+Weston,1-1,State Auditor,,,Over Votes,0
+Weston,1-1,State Auditor,,,Under Votes,50
+Weston,1-1,State Treasurer,,REP,Curt Meier,477
+Weston,1-1,State Treasurer,,,Write-ins,11
+Weston,1-1,State Treasurer,,,Over Votes,0
+Weston,1-1,State Treasurer,,,Under Votes,45
+Weston,1-1,Superintendent of Public Instruction,,REP,Steve Harshman,452
+Weston,1-1,Superintendent of Public Instruction,,DEM,Ana Cordova,48
+Weston,1-1,Superintendent of Public Instruction,,,Write-ins,9
+Weston,1-1,Superintendent of Public Instruction,,,Over Votes,0
+Weston,1-1,Superintendent of Public Instruction,,,Under Votes,24
+Weston,1-1,State Senate,3,REP,Cheri E Steinmetz,455
+Weston,1-1,State Senate,3,,Write-ins,13
+Weston,1-1,State Senate,3,,Over Votes,0
+Weston,1-1,State Senate,3,,Under Votes,65
+Weston,1-1,State House,2,REP,JD Williams,458
+Weston,1-1,State House,2,,Write-ins,19
+Weston,1-1,State House,2,,Over Votes,0
+Weston,1-1,State House,2,,Under Votes,56
+Weston,1-1,Ballots Cast,,,Ballots Cast,533
+Weston,1-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Weston,1-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,100
+Weston,1-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Weston,1-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,98
+Weston,1-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Weston,1-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,95
+Weston,1-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Weston,1-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,15
+Weston,1-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Weston,1-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,89
+Weston,1-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Weston,1-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,95
+Weston,1-2,U.S. Senate,,REP,Harriet Hageman,341
+Weston,1-2,U.S. Senate,,DEM,James Byrd,59
+Weston,1-2,U.S. Senate,,,Write-ins,2
+Weston,1-2,U.S. Senate,,,Over Votes,0
+Weston,1-2,U.S. Senate,,,Under Votes,10
+Weston,1-2,U.S. House,,REP,Chuck Gray,286
+Weston,1-2,U.S. House,,DEM,Lisa Kinney,55
+Weston,1-2,U.S. House,,LIB,Shawn Johnson,30
+Weston,1-2,U.S. House,,CTRY,Jeffrey Haggit,15
+Weston,1-2,U.S. House,,,Write-ins,2
+Weston,1-2,U.S. House,,,Over Votes,2
+Weston,1-2,U.S. House,,,Under Votes,22
+Weston,1-2,Governor,,REP,Eric Barlow,321
+Weston,1-2,Governor,,DEM,Kenneth R. Casner,29
+Weston,1-2,Governor,,CTRY,Rebecca Bextel,54
+Weston,1-2,Governor,,,Write-ins,4
+Weston,1-2,Governor,,,Over Votes,0
+Weston,1-2,Governor,,,Under Votes,4
+Weston,1-2,Secretary of State,,REP,Robert Short,342
+Weston,1-2,Secretary of State,,DEM,Bryan McCarty,36
+Weston,1-2,Secretary of State,,CTRY,Tamara Trujillo,17
+Weston,1-2,Secretary of State,,,Write-ins,2
+Weston,1-2,Secretary of State,,,Over Votes,0
+Weston,1-2,Secretary of State,,,Under Votes,15
+Weston,1-2,State Auditor,,REP,Kristi Racines,357
+Weston,1-2,State Auditor,,,Write-ins,1
+Weston,1-2,State Auditor,,,Over Votes,0
+Weston,1-2,State Auditor,,,Under Votes,54
+Weston,1-2,State Treasurer,,REP,Curt Meier,364
+Weston,1-2,State Treasurer,,,Write-ins,2
+Weston,1-2,State Treasurer,,,Over Votes,0
+Weston,1-2,State Treasurer,,,Under Votes,46
+Weston,1-2,Superintendent of Public Instruction,,REP,Steve Harshman,352
+Weston,1-2,Superintendent of Public Instruction,,DEM,Ana Cordova,34
+Weston,1-2,Superintendent of Public Instruction,,,Write-ins,1
+Weston,1-2,Superintendent of Public Instruction,,,Over Votes,0
+Weston,1-2,Superintendent of Public Instruction,,,Under Votes,25
+Weston,1-2,State Senate,1,REP,Ogden Driskill,326
+Weston,1-2,State Senate,1,,Write-ins,21
+Weston,1-2,State Senate,1,,Over Votes,0
+Weston,1-2,State Senate,1,,Under Votes,65
+Weston,1-2,State House,1,REP,Troy Claycomb,352
+Weston,1-2,State House,1,,Write-ins,10
+Weston,1-2,State House,1,,Over Votes,0
+Weston,1-2,State House,1,,Under Votes,50
+Weston,1-2,Ballots Cast,,,Ballots Cast,412
+Weston,1-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Weston,1-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,81
+Weston,1-2,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Weston,1-2,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,77
+Weston,1-2,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Weston,1-2,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,77
+Weston,1-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Weston,1-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,16
+Weston,1-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Weston,1-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,68
+Weston,1-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Weston,1-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,76
+Weston,2-1,U.S. Senate,,REP,Harriet Hageman,97
+Weston,2-1,U.S. Senate,,DEM,James Byrd,10
+Weston,2-1,U.S. Senate,,,Write-ins,2
+Weston,2-1,U.S. Senate,,,Over Votes,0
+Weston,2-1,U.S. Senate,,,Under Votes,7
+Weston,2-1,U.S. House,,REP,Chuck Gray,86
+Weston,2-1,U.S. House,,DEM,Lisa Kinney,11
+Weston,2-1,U.S. House,,LIB,Shawn Johnson,10
+Weston,2-1,U.S. House,,CTRY,Jeffrey Haggit,4
+Weston,2-1,U.S. House,,,Write-ins,0
+Weston,2-1,U.S. House,,,Over Votes,1
+Weston,2-1,U.S. House,,,Under Votes,4
+Weston,2-1,Governor,,REP,Eric Barlow,69
+Weston,2-1,Governor,,DEM,Kenneth R. Casner,5
+Weston,2-1,Governor,,CTRY,Rebecca Bextel,38
+Weston,2-1,Governor,,,Write-ins,2
+Weston,2-1,Governor,,,Over Votes,0
+Weston,2-1,Governor,,,Under Votes,2
+Weston,2-1,Secretary of State,,REP,Robert Short,88
+Weston,2-1,Secretary of State,,DEM,Bryan McCarty,5
+Weston,2-1,Secretary of State,,CTRY,Tamara Trujillo,14
+Weston,2-1,Secretary of State,,,Write-ins,1
+Weston,2-1,Secretary of State,,,Over Votes,0
+Weston,2-1,Secretary of State,,,Under Votes,8
+Weston,2-1,State Auditor,,REP,Kristi Racines,94
+Weston,2-1,State Auditor,,,Write-ins,1
+Weston,2-1,State Auditor,,,Over Votes,0
+Weston,2-1,State Auditor,,,Under Votes,21
+Weston,2-1,State Treasurer,,REP,Curt Meier,92
+Weston,2-1,State Treasurer,,,Write-ins,0
+Weston,2-1,State Treasurer,,,Over Votes,0
+Weston,2-1,State Treasurer,,,Under Votes,24
+Weston,2-1,Superintendent of Public Instruction,,REP,Steve Harshman,93
+Weston,2-1,Superintendent of Public Instruction,,DEM,Ana Cordova,12
+Weston,2-1,Superintendent of Public Instruction,,,Write-ins,1
+Weston,2-1,Superintendent of Public Instruction,,,Over Votes,0
+Weston,2-1,Superintendent of Public Instruction,,,Under Votes,10
+Weston,2-1,State Senate,1,REP,Ogden Driskill,83
+Weston,2-1,State Senate,1,,Write-ins,9
+Weston,2-1,State Senate,1,,Over Votes,0
+Weston,2-1,State Senate,1,,Under Votes,24
+Weston,2-1,State House,1,REP,Troy Claycomb,94
+Weston,2-1,State House,1,,Write-ins,1
+Weston,2-1,State House,1,,Over Votes,0
+Weston,2-1,State House,1,,Under Votes,21
+Weston,2-1,Ballots Cast,,,Ballots Cast,116
+Weston,2-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Weston,2-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,17
+Weston,2-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Weston,2-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,16
+Weston,2-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Weston,2-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,16
+Weston,2-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Weston,2-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,6
+Weston,2-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Weston,2-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,13
+Weston,2-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Weston,2-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,15
+Weston,3-1,U.S. Senate,,REP,Harriet Hageman,191
+Weston,3-1,U.S. Senate,,DEM,James Byrd,22
+Weston,3-1,U.S. Senate,,,Write-ins,0
+Weston,3-1,U.S. Senate,,,Over Votes,0
+Weston,3-1,U.S. Senate,,,Under Votes,5
+Weston,3-1,U.S. House,,REP,Chuck Gray,133
+Weston,3-1,U.S. House,,DEM,Lisa Kinney,27
+Weston,3-1,U.S. House,,LIB,Shawn Johnson,28
+Weston,3-1,U.S. House,,CTRY,Jeffrey Haggit,12
+Weston,3-1,U.S. House,,,Write-ins,3
+Weston,3-1,U.S. House,,,Over Votes,0
+Weston,3-1,U.S. House,,,Under Votes,15
+Weston,3-1,Governor,,REP,Eric Barlow,170
+Weston,3-1,Governor,,DEM,Kenneth R. Casner,5
+Weston,3-1,Governor,,CTRY,Rebecca Bextel,36
+Weston,3-1,Governor,,,Write-ins,2
+Weston,3-1,Governor,,,Over Votes,0
+Weston,3-1,Governor,,,Under Votes,5
+Weston,3-1,Secretary of State,,REP,Robert Short,189
+Weston,3-1,Secretary of State,,DEM,Bryan McCarty,11
+Weston,3-1,Secretary of State,,CTRY,Tamara Trujillo,14
+Weston,3-1,Secretary of State,,,Write-ins,0
+Weston,3-1,Secretary of State,,,Over Votes,0
+Weston,3-1,Secretary of State,,,Under Votes,4
+Weston,3-1,State Auditor,,REP,Kristi Racines,196
+Weston,3-1,State Auditor,,,Write-ins,0
+Weston,3-1,State Auditor,,,Over Votes,0
+Weston,3-1,State Auditor,,,Under Votes,22
+Weston,3-1,State Treasurer,,REP,Curt Meier,194
+Weston,3-1,State Treasurer,,,Write-ins,0
+Weston,3-1,State Treasurer,,,Over Votes,0
+Weston,3-1,State Treasurer,,,Under Votes,24
+Weston,3-1,Superintendent of Public Instruction,,REP,Steve Harshman,190
+Weston,3-1,Superintendent of Public Instruction,,DEM,Ana Cordova,13
+Weston,3-1,Superintendent of Public Instruction,,,Write-ins,0
+Weston,3-1,Superintendent of Public Instruction,,,Over Votes,0
+Weston,3-1,Superintendent of Public Instruction,,,Under Votes,15
+Weston,3-1,State Senate,1,REP,Ogden Driskill,188
+Weston,3-1,State Senate,1,,Write-ins,2
+Weston,3-1,State Senate,1,,Over Votes,0
+Weston,3-1,State Senate,1,,Under Votes,28
+Weston,3-1,State House,1,REP,Troy Claycomb,189
+Weston,3-1,State House,1,,Write-ins,0
+Weston,3-1,State House,1,,Over Votes,0
+Weston,3-1,State House,1,,Under Votes,29
+Weston,3-1,Ballots Cast,,,Ballots Cast,218
+Weston,3-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Weston,3-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,46
+Weston,3-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Weston,3-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,44
+Weston,3-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Weston,3-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,44
+Weston,3-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Weston,3-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,7
+Weston,3-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Weston,3-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,36
+Weston,3-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Weston,3-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,43
+Weston,4-1,U.S. Senate,,REP,Harriet Hageman,322
+Weston,4-1,U.S. Senate,,DEM,James Byrd,42
+Weston,4-1,U.S. Senate,,,Write-ins,1
+Weston,4-1,U.S. Senate,,,Over Votes,0
+Weston,4-1,U.S. Senate,,,Under Votes,9
+Weston,4-1,U.S. House,,REP,Chuck Gray,232
+Weston,4-1,U.S. House,,DEM,Lisa Kinney,39
+Weston,4-1,U.S. House,,LIB,Shawn Johnson,41
+Weston,4-1,U.S. House,,CTRY,Jeffrey Haggit,31
+Weston,4-1,U.S. House,,,Write-ins,0
+Weston,4-1,U.S. House,,,Over Votes,2
+Weston,4-1,U.S. House,,,Under Votes,29
+Weston,4-1,Governor,,REP,Eric Barlow,310
+Weston,4-1,Governor,,DEM,Kenneth R. Casner,15
+Weston,4-1,Governor,,CTRY,Rebecca Bextel,40
+Weston,4-1,Governor,,,Write-ins,3
+Weston,4-1,Governor,,,Over Votes,0
+Weston,4-1,Governor,,,Under Votes,6
+Weston,4-1,Secretary of State,,REP,Robert Short,316
+Weston,4-1,Secretary of State,,DEM,Bryan McCarty,27
+Weston,4-1,Secretary of State,,CTRY,Tamara Trujillo,21
+Weston,4-1,Secretary of State,,,Write-ins,0
+Weston,4-1,Secretary of State,,,Over Votes,0
+Weston,4-1,Secretary of State,,,Under Votes,10
+Weston,4-1,State Auditor,,REP,Kristi Racines,344
+Weston,4-1,State Auditor,,,Write-ins,0
+Weston,4-1,State Auditor,,,Over Votes,0
+Weston,4-1,State Auditor,,,Under Votes,30
+Weston,4-1,State Treasurer,,REP,Curt Meier,343
+Weston,4-1,State Treasurer,,,Write-ins,0
+Weston,4-1,State Treasurer,,,Over Votes,0
+Weston,4-1,State Treasurer,,,Under Votes,31
+Weston,4-1,Superintendent of Public Instruction,,REP,Steve Harshman,340
+Weston,4-1,Superintendent of Public Instruction,,DEM,Ana Cordova,21
+Weston,4-1,Superintendent of Public Instruction,,,Write-ins,0
+Weston,4-1,Superintendent of Public Instruction,,,Over Votes,0
+Weston,4-1,Superintendent of Public Instruction,,,Under Votes,13
+Weston,4-1,State Senate,1,REP,Ogden Driskill,339
+Weston,4-1,State Senate,1,,Write-ins,6
+Weston,4-1,State Senate,1,,Over Votes,0
+Weston,4-1,State Senate,1,,Under Votes,29
+Weston,4-1,State House,1,REP,Troy Claycomb,352
+Weston,4-1,State House,1,,Write-ins,1
+Weston,4-1,State House,1,,Over Votes,0
+Weston,4-1,State House,1,,Under Votes,21
+Weston,4-1,Ballots Cast,,,Ballots Cast,374
+Weston,4-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Weston,4-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,68
+Weston,4-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Weston,4-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,68
+Weston,4-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Weston,4-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,68
+Weston,4-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Weston,4-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,16
+Weston,4-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Weston,4-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,66
+Weston,4-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Weston,4-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,66
+Weston,5-1,U.S. Senate,,REP,Harriet Hageman,237
+Weston,5-1,U.S. Senate,,DEM,James Byrd,54
+Weston,5-1,U.S. Senate,,,Write-ins,3
+Weston,5-1,U.S. Senate,,,Over Votes,1
+Weston,5-1,U.S. Senate,,,Under Votes,13
+Weston,5-1,U.S. House,,REP,Chuck Gray,186
+Weston,5-1,U.S. House,,DEM,Lisa Kinney,58
+Weston,5-1,U.S. House,,LIB,Shawn Johnson,25
+Weston,5-1,U.S. House,,CTRY,Jeffrey Haggit,14
+Weston,5-1,U.S. House,,,Write-ins,3
+Weston,5-1,U.S. House,,,Over Votes,3
+Weston,5-1,U.S. House,,,Under Votes,19
+Weston,5-1,Governor,,REP,Eric Barlow,202
+Weston,5-1,Governor,,DEM,Kenneth R. Casner,21
+Weston,5-1,Governor,,CTRY,Rebecca Bextel,72
+Weston,5-1,Governor,,,Write-ins,1
+Weston,5-1,Governor,,,Over Votes,0
+Weston,5-1,Governor,,,Under Votes,12
+Weston,5-1,Secretary of State,,REP,Robert Short,228
+Weston,5-1,Secretary of State,,DEM,Bryan McCarty,32
+Weston,5-1,Secretary of State,,CTRY,Tamara Trujillo,27
+Weston,5-1,Secretary of State,,,Write-ins,0
+Weston,5-1,Secretary of State,,,Over Votes,0
+Weston,5-1,Secretary of State,,,Under Votes,21
+Weston,5-1,State Auditor,,REP,Kristi Racines,255
+Weston,5-1,State Auditor,,,Write-ins,3
+Weston,5-1,State Auditor,,,Over Votes,0
+Weston,5-1,State Auditor,,,Under Votes,50
+Weston,5-1,State Treasurer,,REP,Curt Meier,251
+Weston,5-1,State Treasurer,,,Write-ins,1
+Weston,5-1,State Treasurer,,,Over Votes,0
+Weston,5-1,State Treasurer,,,Under Votes,56
+Weston,5-1,Superintendent of Public Instruction,,REP,Steve Harshman,241
+Weston,5-1,Superintendent of Public Instruction,,DEM,Ana Cordova,35
+Weston,5-1,Superintendent of Public Instruction,,,Write-ins,2
+Weston,5-1,Superintendent of Public Instruction,,,Over Votes,0
+Weston,5-1,Superintendent of Public Instruction,,,Under Votes,30
+Weston,5-1,State Senate,3,REP,Cheri E Steinmetz,250
+Weston,5-1,State Senate,3,,Write-ins,6
+Weston,5-1,State Senate,3,,Over Votes,0
+Weston,5-1,State Senate,3,,Under Votes,52
+Weston,5-1,State House,2,REP,JD Williams,242
+Weston,5-1,State House,2,,Write-ins,4
+Weston,5-1,State House,2,,Over Votes,2
+Weston,5-1,State House,2,,Under Votes,60
+Weston,5-1,Ballots Cast,,,Ballots Cast,308
+Weston,5-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Weston,5-1,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,64
+Weston,5-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Weston,5-1,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,64
+Weston,5-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Weston,5-1,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,59
+Weston,5-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Weston,5-1,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,9
+Weston,5-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Weston,5-1,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,58
+Weston,5-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Weston,5-1,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,62
+Weston,5-2,U.S. Senate,,REP,Harriet Hageman,217
+Weston,5-2,U.S. Senate,,DEM,James Byrd,57
+Weston,5-2,U.S. Senate,,,Write-ins,1
+Weston,5-2,U.S. Senate,,,Over Votes,0
+Weston,5-2,U.S. Senate,,,Under Votes,9
+Weston,5-2,U.S. House,,REP,Chuck Gray,172
+Weston,5-2,U.S. House,,DEM,Lisa Kinney,38
+Weston,5-2,U.S. House,,LIB,Shawn Johnson,34
+Weston,5-2,U.S. House,,CTRY,Jeffrey Haggit,24
+Weston,5-2,U.S. House,,,Write-ins,1
+Weston,5-2,U.S. House,,,Over Votes,2
+Weston,5-2,U.S. House,,,Under Votes,13
+Weston,5-2,Governor,,REP,Eric Barlow,202
+Weston,5-2,Governor,,DEM,Kenneth R. Casner,20
+Weston,5-2,Governor,,CTRY,Rebecca Bextel,56
+Weston,5-2,Governor,,,Write-ins,1
+Weston,5-2,Governor,,,Over Votes,0
+Weston,5-2,Governor,,,Under Votes,5
+Weston,5-2,Secretary of State,,REP,Robert Short,218
+Weston,5-2,Secretary of State,,DEM,Bryan McCarty,31
+Weston,5-2,Secretary of State,,CTRY,Tamara Trujillo,24
+Weston,5-2,Secretary of State,,,Write-ins,0
+Weston,5-2,Secretary of State,,,Over Votes,1
+Weston,5-2,Secretary of State,,,Under Votes,10
+Weston,5-2,State Auditor,,REP,Kristi Racines,255
+Weston,5-2,State Auditor,,,Write-ins,3
+Weston,5-2,State Auditor,,,Over Votes,0
+Weston,5-2,State Auditor,,,Under Votes,26
+Weston,5-2,State Treasurer,,REP,Curt Meier,250
+Weston,5-2,State Treasurer,,,Write-ins,3
+Weston,5-2,State Treasurer,,,Over Votes,0
+Weston,5-2,State Treasurer,,,Under Votes,31
+Weston,5-2,Superintendent of Public Instruction,,REP,Steve Harshman,239
+Weston,5-2,Superintendent of Public Instruction,,DEM,Ana Cordova,38
+Weston,5-2,Superintendent of Public Instruction,,,Write-ins,0
+Weston,5-2,Superintendent of Public Instruction,,,Over Votes,0
+Weston,5-2,Superintendent of Public Instruction,,,Under Votes,7
+Weston,5-2,State Senate,3,REP,Cheri E Steinmetz,239
+Weston,5-2,State Senate,3,,Write-ins,4
+Weston,5-2,State Senate,3,,Over Votes,1
+Weston,5-2,State Senate,3,,Under Votes,40
+Weston,5-2,State House,2,REP,JD Williams,249
+Weston,5-2,State House,2,,Write-ins,5
+Weston,5-2,State House,2,,Over Votes,0
+Weston,5-2,State House,2,,Under Votes,30
+Weston,5-2,Ballots Cast,,,Ballots Cast,284
+Weston,5-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Weston,5-2,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,39
+Weston,5-2,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Weston,5-2,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,37
+Weston,5-2,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Weston,5-2,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,34
+Weston,5-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Weston,5-2,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,7
+Weston,5-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Weston,5-2,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,27
+Weston,5-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Weston,5-2,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,32
+Weston,5-3,U.S. Senate,,REP,Harriet Hageman,237
+Weston,5-3,U.S. Senate,,DEM,James Byrd,66
+Weston,5-3,U.S. Senate,,,Write-ins,3
+Weston,5-3,U.S. Senate,,,Over Votes,0
+Weston,5-3,U.S. Senate,,,Under Votes,3
+Weston,5-3,U.S. House,,REP,Chuck Gray,195
+Weston,5-3,U.S. House,,DEM,Lisa Kinney,53
+Weston,5-3,U.S. House,,LIB,Shawn Johnson,18
+Weston,5-3,U.S. House,,CTRY,Jeffrey Haggit,25
+Weston,5-3,U.S. House,,,Write-ins,1
+Weston,5-3,U.S. House,,,Over Votes,4
+Weston,5-3,U.S. House,,,Under Votes,13
+Weston,5-3,Governor,,REP,Eric Barlow,234
+Weston,5-3,Governor,,DEM,Kenneth R. Casner,27
+Weston,5-3,Governor,,CTRY,Rebecca Bextel,44
+Weston,5-3,Governor,,,Write-ins,1
+Weston,5-3,Governor,,,Over Votes,0
+Weston,5-3,Governor,,,Under Votes,3
+Weston,5-3,Secretary of State,,REP,Robert Short,232
+Weston,5-3,Secretary of State,,DEM,Bryan McCarty,36
+Weston,5-3,Secretary of State,,CTRY,Tamara Trujillo,33
+Weston,5-3,Secretary of State,,,Write-ins,0
+Weston,5-3,Secretary of State,,,Over Votes,0
+Weston,5-3,Secretary of State,,,Under Votes,8
+Weston,5-3,State Auditor,,REP,Kristi Racines,272
+Weston,5-3,State Auditor,,,Write-ins,2
+Weston,5-3,State Auditor,,,Over Votes,0
+Weston,5-3,State Auditor,,,Under Votes,35
+Weston,5-3,State Treasurer,,REP,Curt Meier,266
+Weston,5-3,State Treasurer,,,Write-ins,2
+Weston,5-3,State Treasurer,,,Over Votes,0
+Weston,5-3,State Treasurer,,,Under Votes,41
+Weston,5-3,Superintendent of Public Instruction,,REP,Steve Harshman,255
+Weston,5-3,Superintendent of Public Instruction,,DEM,Ana Cordova,39
+Weston,5-3,Superintendent of Public Instruction,,,Write-ins,0
+Weston,5-3,Superintendent of Public Instruction,,,Over Votes,0
+Weston,5-3,Superintendent of Public Instruction,,,Under Votes,15
+Weston,5-3,State Senate,3,REP,Cheri E Steinmetz,263
+Weston,5-3,State Senate,3,,Write-ins,3
+Weston,5-3,State Senate,3,,Over Votes,0
+Weston,5-3,State Senate,3,,Under Votes,43
+Weston,5-3,State House,2,REP,JD Williams,259
+Weston,5-3,State House,2,,Write-ins,8
+Weston,5-3,State House,2,,Over Votes,0
+Weston,5-3,State House,2,,Under Votes,42
+Weston,5-3,Ballots Cast,,,Ballots Cast,309
+Weston,5-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Over Votes,0
+Weston,5-3,"Chancery Court Judge, Wyoming Chancery Court Ben Burningham",,,Under Votes,44
+Weston,5-3,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Over Votes,0
+Weston,5-3,"Circuit Court Judge, Sixth Judicial District Greg R. Steward",,,Under Votes,41
+Weston,5-3,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Over Votes,0
+Weston,5-3,"District Court Judge, Sixth Judicial District Michael J. McGrady",,,Under Votes,41
+Weston,5-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Over Votes,0
+Weston,5-3,Statewide Ballot Proposition Proposed Initiative Proposition Number One,,,Under Votes,13
+Weston,5-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Over Votes,0
+Weston,5-3,"Supreme Court Justice, Wyoming Supreme Court Bridget Hill",,,Under Votes,35
+Weston,5-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Over Votes,0
+Weston,5-3,"Supreme Court Justice, Wyoming Supreme Court Robert C. Jarosh",,,Under Votes,39
