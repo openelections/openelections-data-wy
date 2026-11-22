@@ -361,7 +361,12 @@ FAMILY_D_PARTY_OVERRIDES: dict[str, dict[str, dict[int, str]]] = {
 
 # Source name typos to correct at parse time (county sheets disagree with the
 # certified Statewide Candidates Summary PDF). Keyed by election date.
-FAMILY_D_CANDIDATE_RENAMES: dict[str, dict[str, str]] = {
+# Two shapes:
+#   {"Bad Name": "Good Name"}                        -- rename everywhere.
+#   {county: {office-substring: {"Bad": "Good"}}}    -- rename only rows in that
+#      county whose office contains the substring (used where a label is valid
+#      elsewhere in the same sheet, e.g. a retention "Yes" column).
+FAMILY_D_CANDIDATE_RENAMES: dict[str, dict] = {
     # Sheridan's per-county sheet misspells the HD 40 candidate (Johnson's
     # sheet and the certified summary both spell it "Connolly").
     # Weston's per-county sheet drops the middle initial from the SD 3
@@ -370,6 +375,14 @@ FAMILY_D_CANDIDATE_RENAMES: dict[str, dict[str, str]] = {
     "20260818": {
         "Marilyn Connoly": "Marilyn Connolly",
         "Cheri Steinmetz": "Cheri E Steinmetz",
+    },
+    # Sweetwater's sheet labels the first Amendment A column "Yes" (source
+    # typo; every other county labels it "For" and the certified Amendment
+    # summary calls the option For/Against).
+    "20221108": {
+        "Sweetwater": {
+            "Constitutional Amendment A": {"Yes": "For"},
+        },
     },
 }
 
@@ -398,6 +411,9 @@ def family_d_cfg(election_type: str, county: str) -> LayoutCfg:
         total_row_labels=frozenset({"total", "totals", "official totals"}),
         county=county,
         election_type=election_type,
+        # Family D general sheets carry judicial retention (Yes/No) blocks and
+        # ballot propositions (For/Against); emit them.
+        include_ballot_issues=True,
     )
 
 
@@ -479,9 +495,20 @@ def parse_family_d(spec: ElectionSpec) -> dict[str, list[Row]]:
     renames = FAMILY_D_CANDIDATE_RENAMES.get(spec.date)
     if renames:
         for county, rows in list(per_county.items()):
-            if any(r.candidate in renames for r in rows):
-                per_county[county] = [replace(r, candidate=renames[r.candidate]) if r.candidate in renames else r
-                                      for r in rows]
+            # Flat shape: rename matching candidates everywhere.
+            flat = {k: v for k, v in renames.items() if isinstance(k, str) and isinstance(v, str)}
+            # Nested shape: {county: {office-substring: {old: new}}}.
+            per_off = county in renames if isinstance(renames.get(county), dict) else None
+            def _apply(r: Row) -> Row:
+                if r.candidate in flat:
+                    return replace(r, candidate=flat[r.candidate])
+                if per_off:
+                    for key, mapping in renames[county].items():
+                        if key in r.office and r.candidate in mapping:
+                            return replace(r, candidate=mapping[r.candidate])
+                return r
+            if flat or per_off:
+                per_county[county] = [_apply(r) for r in rows]
     return per_county
 
 
